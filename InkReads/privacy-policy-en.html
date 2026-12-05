@@ -7,40 +7,41 @@
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
+            line-height: 1.65;
+            color: #242622;
+            background-color: #f6f3ec;
             max-width: 800px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 24px 20px;
         }
         h1 {
-            font-size: 2em;
-            color: #333;
-            border-bottom: 1px solid #eaecef;
-            padding-bottom: 0.3em;
+            font-size: 1.9em;
+            color: #1c1d1a;
+            border-bottom: 1px solid rgba(28, 29, 26, 0.12);
+            padding-bottom: 0.35em;
         }
         h2 {
-            font-size: 1.5em;
-            color: #333;
-            margin-top: 24px;
-            margin-bottom: 16px;
+            font-size: 1.38em;
+            color: #1c1d1a;
+            margin-top: 26px;
+            margin-bottom: 14px;
             font-weight: 600;
         }
         h3 {
-            font-size: 1.25em;
-            color: #333;
+            font-size: 1.12em;
+            color: #1c1d1a;
             margin-top: 20px;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             font-weight: 600;
         }
         p {
             margin-top: 0;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
         ul {
-            padding-left: 2em;
+            padding-left: 1.6em;
             margin-top: 0;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
         li {
             margin-bottom: 8px;
@@ -48,108 +49,156 @@
         strong {
             font-weight: 600;
         }
+        a {
+            color: #1e4335;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.9em;
+        }
         hr {
             height: 1px;
-            background-color: #eaecef;
+            background-color: rgba(28, 29, 26, 0.12);
             border: none;
             margin: 24px 0;
         }
         .effective-date {
             font-style: italic;
-            color: #666;
+            color: #66635b;
             margin-bottom: 20px;
         }
         .footer {
-            margin-top: 40px;
-            color: #666;
+            margin-top: 32px;
+            color: #66635b;
             font-style: italic;
         }
         @media (prefers-color-scheme: dark) {
             body {
-                background-color: #1a1a1a;
-                color: #e6e6e6;
+                background-color: #141613;
+                color: #e6e4de;
             }
             h1, h2, h3 {
-                color: #e6e6e6;
-                border-color: #333;
+                color: #f3f1ea;
+                border-color: rgba(234, 231, 223, 0.14);
+            }
+            a {
+                color: #74b097;
             }
             hr {
-                background-color: #333;
+                background-color: rgba(234, 231, 223, 0.14);
             }
             .effective-date, .footer {
-                color: #999;
+                color: #9e9b92;
             }
         }
-    </style>
-<link rel="stylesheet" href="language.css"><script src="language.js" defer></script></head>
+    
+        .policy-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+        .policy-toolbar a { color: #1e4335; text-decoration: none; }
+        .language-switch { display: inline-flex; align-items: center; gap: 8px; }
+        .language-switch a[aria-current="page"] { font-weight: 600; }
+</style>
+<link rel="stylesheet" href="language.css"><script src="language.js" defer></script>
+</head>
+<body>
+<div class="policy-toolbar"><a href="index-en.html">← Back to InkReads</a><div class="language-switch" role="group" aria-label="Language"><a href="privacy-policy.html" lang="zh-CN" hreflang="zh-CN">中文</a><span aria-hidden="true">/</span><a href="privacy-policy-en.html" lang="en" hreflang="en" aria-current="page">English</a></div></div>
 
-<body><div class="policy-toolbar"><a href="index-en.html">← Back to InkReads</a><div class="language-switch" role="group" aria-label="Language"><a href="privacy-policy.html" lang="zh-CN" hreflang="zh-CN">中文</a><span aria-hidden="true">/</span><a href="privacy-policy-en.html" lang="en" hreflang="en" aria-current="page">English</a></div></div>
-<h1>InkReads Privacy Policy</h1>
-<p class="effective-date">Last updated: December 2, 2026</p>
-<p>Welcome to InkReads (the “App”), a <strong>local-first</strong> reading and note-taking app. Notes, books, and related content stay on your device. The App has no account system and no servers of its own. To support the App, it uses Google AdMob for <strong>app open ads</strong> and a <strong>Settings banner ad</strong>, so the device makes necessary network requests to show ads. This policy explains the data the App actually handles, how it handles it, and your control over it, in line with the current version’s behavior.</p>
-<h2>1. Data handled by the App</h2>
-<h3>1.1 Content you create (stored locally on your device)</h3>
-<ul>
-<li><strong>Notes:</strong> Text, images, tags, and associated book information you create.</li>
-<li><strong>Books:</strong> Book metadata you add (title, author, reading status, rating, and progress), covers, and imported local files (PDF, TXT, HTML, and Markdown).</li>
-<li><strong>Topic notebooks:</strong> Topic notebooks you organize on device (source copies of excerpts and ideas).</li>
-<li><strong>Reading bookmarks:</strong> Reading positions you add in local books.</li>
-<li><strong>Sharing history:</strong> Records saved on your device after you generate quote cards.</li>
-<li><strong>Templates and settings:</strong> Card templates, fonts, themes, notifications, and other preferences.</li>
-</ul>
-<p>This data is stored locally using Apple’s Core Data framework and the App’s documents directory. It is shared within the App through an App Group directory, for example for reading progress. <strong>The App does not upload this content to its own servers and does not provide it to the advertising SDK.</strong></p>
-<h3>1.2 Information the App does not actively collect</h3>
-<ul>
-<li>The App does <strong>not actively collect</strong> location information, and does not use note text, images, or book files for advertising or analytics.</li>
-<li>The App does <strong>not integrate</strong> third-party analytics or crash-reporting SDKs, and does <strong>not collect</strong> product-analytics metrics such as frequency of use, time spent, or feature event tracking.</li>
-<li>The App has <strong>no servers of its own</strong> and does not sync your notes or books to a developer-controlled remote service.</li>
-</ul>
-<h3>1.3 Advertising and networking (third party)</h3>
-<ul>
-<li>The App uses <strong>Google AdMob / Google Mobile Ads SDK</strong> to show app open ads and a Settings banner ad. Ad requests use the network and may involve device and ad-related technical information processed by Google under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. Depending on ad settings and your choices, this can include IP addresses, coarse location, device identifiers, advertising data, app interactions, and performance or diagnostic information to deliver and measure ads, among other purposes.</li>
-<li>The Settings banner can be closed in the App; after closing, it will not show again for the rest of that calendar day. The main reading and note-taking flows do not embed banner ads.</li>
-<li>In applicable regions, the App displays an advertising consent form through Google User Messaging Platform (UMP). From version 1.9.2, the App requests ads only when UMP allows it. Reading and note-taking remain available.</li>
-<li>The App currently does <strong>not actively present</strong> an App Tracking Transparency (ATT) tracking authorization prompt.</li>
-</ul>
-<h3>1.4 Diagnostic information collected by Apple’s system mechanisms</h3>
-<ul>
-<li><strong>Aggregate quality metrics:</strong> Apple collects aggregate metrics such as crashes and hangs through system mechanisms (MetricKit). The developer can only view aggregate information such as counts and versions in App Store Connect. These metrics do not include note text, images, book files, or backup content. The App does not forward them to any other server.</li>
-<li><strong>Issue reports:</strong> Only when you use the App’s feedback feature and choose to include diagnostics does the App generate a diagnostic summary you can preview line by line (app version, build version, system version, device category, and aggregate quality counts). You can review all content and cancel before sending. You choose how to send it through the system share sheet; the App does not send feedback automatically.</li>
-</ul>
-<h3>1.5 Permissions</h3>
-<p>The App requests these permissions only when you actively use the corresponding feature:</p>
-<ul>
-<li><strong>Camera:</strong> Take a photo for a book cover or a note illustration.</li>
-<li><strong>Photos:</strong> Choose book covers, note images, or card backgrounds, and save cards to Photos.</li>
-<li><strong>Notifications:</strong> Reading reminders. You can turn them off in system settings at any time.</li>
-</ul>
-<p>The App does not request other permissions such as location, microphone, contacts, or health access.</p>
-<h2>2. How data is used</h2>
-<p>Your notes, books, and local settings are used only to provide features on your device: creating and editing notes, local reading and saving progress, organizing topic notebooks, displaying statistics, generating quote cards, and exporting and restoring backups. The advertising SDK is used only to show ads and <strong>must not</strong> receive your note text, images, or book file content.</p>
-<h2>3. Storage and retention</h2>
-<ul>
-<li><strong>Storage locations:</strong> Local Core Data storage (in the App Group directory), the documents directory (note images and local book files), the application support directory (topic notebooks), and system preferences (lightweight settings and reading bookmarks).</li>
-<li><strong>Backups:</strong> You can export your data as a JSON backup file and store it yourself. A complete backup includes books, notes, templates, images, bookmarks, and topic notebooks. Restoring a backup replaces all data. The App automatically creates a snapshot before restoring and restores the original data if the operation fails.</li>
-<li><strong>Retention:</strong> Local data stays on your device until you delete the relevant content, use the App’s Clear Data feature, or uninstall the App. Exported backup files are not affected by uninstalling the App and remain under your control. Data processing and retention on the advertising platform follow that platform’s own policies.</li>
-</ul>
-<h2>4. Sharing information</h2>
-<p>The App does not sell your notes or book content. Except where required by law, regulation, or legal proceedings, the App’s only advertising-related technical interaction is with Google AdMob; related processing follows Google’s policies. The App does not share note text, images, or book files with the advertising platform.</p>
-<h2>5. Your rights</h2>
-<ul>
-<li><strong>View and edit:</strong> View, edit, and delete your notes, books, bookmarks, and topic notebooks in the App at any time.</li>
-<li><strong>Export:</strong> Create a complete backup through Settings → Data Management → Export Data.</li>
-<li><strong>Delete:</strong> Delete individual items or use Clear Data to remove all local data at once.</li>
-<li><strong>Account deletion:</strong> The App has no account system, so no account deletion is needed. Uninstalling the App deletes its local data from your device.</li>
-<li><strong>Ad consent and banner dismissal:</strong> Where available from version 1.9.2, go to Settings → Ad Privacy Options to review or change your ad choices. You can close the Settings banner for the rest of the calendar day.</li>
-</ul>
-<h2>6. Children’s privacy</h2>
-<p>The App is not marketed to children under 13 and does not knowingly collect children’s personal information. Parents with concerns may clear the data or uninstall the App at any time.</p>
-<h2>7. Policy updates</h2>
-<p>If the App’s behavior changes, especially if any data collection, uploading, advertising format, or third-party sharing is added, we will update this policy and the privacy manifest (PrivacyInfo.xcprivacy) before release and state the effective date. Please review this policy periodically.</p>
-<h2>8. Contact us</h2>
-<p>If you have questions about this policy or the App’s handling of data, please contact:</p>
-<ul><li>Email: <a href="mailto:inkreads@163.com">inkreads@163.com</a></li></ul>
-<p>We will respond within 30 days of receiving your request.</p>
-<p class="footer">Thank you for reading this policy. InkReads’ core commitment is: <strong>Your notes and books stay on your device and are not used for advertising.</strong></p>
+    <h1>InkReads Privacy Policy</h1>
+    <p class="effective-date">Last updated: December 5, 2026</p>
+    <p>Welcome to InkReads (the “App”), a <strong>local-first, ad-free</strong> reading and note-taking app. Notes, books, and related content stay on your device by default. The App has no account system and no servers of its own. Network access is needed only when you use in-app purchases (InkReads Pro) or turn on optional Pro iCloud automatic backup. This policy explains what the App actually handles, how it handles it, and the controls available to you.</p>
+
+    <h2>1. Data the App handles</h2>
+
+    <h3>1.1 Content you create (stored on device by default)</h3>
+    <ul>
+        <li><strong>Notes</strong>: text, images, tags, and linked book information.</li>
+        <li><strong>Books</strong>: metadata (title, author, status, rating, progress), covers, and local book files (PDF, TXT, HTML, Markdown).</li>
+        <li><strong>Topic notebooks</strong>: themed collections of excerpts and ideas stored on device.</li>
+        <li><strong>Reading bookmarks</strong>: reading positions in local books.</li>
+        <li><strong>Share history</strong>: local records of share cards you generate.</li>
+        <li><strong>Templates and settings</strong>: card templates, fonts, themes, notifications, and similar preferences.</li>
+    </ul>
+    <p>This data is stored with Apple Core Data and the app documents directory, and is shared inside the App Group for features such as reading progress. <strong>The App does not upload this content to developer-owned servers, and does not use it for advertising or marketing.</strong></p>
+
+    <h3>1.2 Optional Pro iCloud automatic backup (your own iCloud only)</h3>
+    <ul>
+        <li>If you unlock InkReads Pro and turn on “iCloud automatic backup,” the App saves reading-data snapshots (books, notes, images, bookmarks, topic notebooks, and optionally local book files you include) to <strong>your Apple account’s private iCloud Drive container</strong> (<code>iCloud.com.shavekevin.InkReads</code>), keeping up to the 5 most recent snapshots.</li>
+        <li>That private container belongs to your Apple account and is protected by Apple iCloud security and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. The developer cannot view, access, or export your cloud snapshots.</li>
+        <li>You can turn automatic backup off at any time. Even after a subscription ends, you can still browse and restore existing cloud snapshots for free.</li>
+    </ul>
+
+    <h3>1.3 In-app purchases and entitlement checks (RevenueCat)</h3>
+    <ul>
+        <li>The App uses Apple StoreKit and the third-party purchase service <strong>RevenueCat SDK</strong> to verify InkReads Pro (lifetime unlock / yearly subscription) receipts, subscription status, and restore purchases.</li>
+        <li>In that process, RevenueCat handles an <strong>anonymous App User ID not linked to your personal identity</strong>, <strong>purchase and subscription status records</strong>, and <strong>paywall entry attributes</strong> used to improve product experience (for example, whether you opened purchase from Settings or iCloud Backup).</li>
+        <li>RevenueCat <strong>never</strong> receives your book files, note text, images, bookmarks, or other private content, and this data is not used for cross-app advertising tracking. See the <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</li>
+    </ul>
+
+    <h3>1.4 Information the App does not collect</h3>
+    <ul>
+        <li>The App <strong>includes no third-party advertising SDK</strong>, does not use cross-app tracking frameworks, and does not present App Tracking Transparency prompts.</li>
+        <li>The App <strong>does not collect</strong> location, contacts, or health data, and does not upload reading content or note text to analytics platforms.</li>
+        <li>The App has <strong>no</strong> developer-owned business servers.</li>
+    </ul>
+
+    <h3>1.5 Diagnostic information collected by Apple system mechanisms</h3>
+    <ul>
+        <li><strong>Aggregated quality metrics</strong>: Apple collects crash and hang metrics through system mechanisms (MetricKit). Developers only see aggregated counts and version information in App Store Connect. These metrics do not include note text, images, book files, or backup content.</li>
+        <li><strong>Feedback</strong>: Only when you use in-app feedback and choose to attach diagnostics does the App create a redacted summary you can review line by line before sending through the system share sheet. The App does not upload feedback automatically.</li>
+    </ul>
+
+    <h3>1.6 Permissions</h3>
+    <p>The App requests the following permissions only when you use the related feature:</p>
+    <ul>
+        <li><strong>Camera</strong>: capture book covers or note images.</li>
+        <li><strong>Photos</strong>: choose images for covers, notes, or card backgrounds; save quote cards to Photos.</li>
+        <li><strong>Notifications</strong>: reading reminders. You can turn these off in system settings at any time.</li>
+    </ul>
+    <p>The App does not request location, microphone, contacts, health, or other permissions.</p>
+
+    <h2>2. How data is used</h2>
+    <p>Your notes, books, and local settings are used only to provide app features: note creation and editing, local reading and progress, topic notebooks, statistics, share-card generation, Markdown / PDF export, local backup, and optional restore from your private iCloud snapshots.</p>
+
+    <h2>3. Storage and retention</h2>
+    <ul>
+        <li><strong>On-device storage</strong>: Core Data (App Group), documents directory (note images and local books), application support (topic notebooks), and preferences (lightweight settings and bookmarks).</li>
+        <li><strong>Local backup and export</strong>: You can export a full local JSON backup or per-book Markdown for free at any time, and Pro users can export a Markdown knowledge-base package. Local restore replaces all data; the App creates a rollback snapshot first and restores it automatically if restore fails.</li>
+        <li><strong>Retention</strong>: Local data remains until you delete it, clear all data, or uninstall the App. Cloud snapshots remain in your iCloud Drive until you remove them or they roll past the 5-snapshot limit.</li>
+    </ul>
+
+    <h2>4. Sharing</h2>
+    <p>The App does not sell your notes, books, or personal information. Except where required by law, the App’s only purchase-related technical interactions are with the Apple App Store / RevenueCat, plus your own Apple iCloud Drive when you enable backup.</p>
+
+    <h2>5. Your rights</h2>
+    <ul>
+        <li><strong>View and edit</strong>: view, edit, and delete notes, books, bookmarks, and topic notebooks in the App.</li>
+        <li><strong>Export and migrate</strong>: export full local backups and Markdown from Settings → Data management.</li>
+        <li><strong>Delete</strong>: delete individual items or clear all local data.</li>
+        <li><strong>No account to close</strong>: uninstalling removes local data on the device.</li>
+        <li><strong>Subscription management</strong>: manage or cancel yearly subscriptions in Apple Settings → Apple Account → Subscriptions.</li>
+    </ul>
+
+    <h2>6. Children’s privacy</h2>
+    <p>The App is not directed at children under 13 and does not knowingly collect their personal information. Parents who are concerned can clear data or uninstall the App.</p>
+
+    <h2>7. Policy updates</h2>
+    <p>When the App’s behavior changes—especially new data collection, networking, or third-party sharing—we update this policy and the privacy manifest (<code>PrivacyInfo.xcprivacy</code>) before release and mark the update date here.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions about this policy or data handling:</p>
+    <ul>
+        <li>Email: <a href="mailto:inkreads@163.com">inkreads@163.com</a></li>
+    </ul>
+    <p>We aim to reply within 30 days.</p>
+
+    <hr>
+    <p class="footer">Thank you for reading. InkReads’ core promise: <strong>no ads, no developer-owned servers, and your reading notes remain yours.</strong></p>
+
 </body>
 </html>
