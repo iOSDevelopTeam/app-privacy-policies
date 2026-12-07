@@ -3,143 +3,225 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>InkReads · Local reading notes, quote cards &amp; Year in Review</title>
-  <meta name="description" content="InkReads 2.0.1: Read PDF, TXT, HTML and Markdown locally on iPhone and iPad, capture quotes and thoughts, make paper-and-ink cards, topic notebooks and your 2026 Year in Review. No account needed.">
-  <meta name="theme-color" content="#f8f5ec">
+  <title>InkReads · Reading notes and quote cards</title>
+  <meta name="description" content="InkReads is a reading notebook for iPhone and iPad. Read PDF, EPUB, TXT, HTML and Markdown, save quotes and thoughts, and turn them into quote cards or topic notebooks. Everything stays on your device. No account needed.">
+  <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151614" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="InkReads · Reading notes and quote cards">
+  <meta property="og:description" content="Save the lines that stay with you, add your own thoughts, and turn them into quote cards or a printable notebook. No account needed.">
+  <meta property="og:image" content="https://justdoios.top/InkReads/assets/app-icon.png">
   <link rel="canonical" href="https://justdoios.top/InkReads/index-en.html">
   <link rel="alternate" hreflang="zh-CN" href="https://justdoios.top/InkReads/">
   <link rel="alternate" hreflang="en" href="https://justdoios.top/InkReads/index-en.html">
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="language.css">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="site.css">
   <script src="language.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap topbar">
-  <a href="index-en.html" class="brand"><img src="assets/site-icon.webp" width="38" height="38" alt=""><span>InkReads</span></a>
-  <nav aria-label="Main navigation">
-    <a href="#features">Features</a>
-    <a href="#updates">2.0.1</a>
+<header class="wrap masthead">
+  <a class="brand" href="index-en.html" aria-label="InkReads home"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>InkReads</b></a>
+  <nav aria-label="Main">
+    <a href="#use">Features</a>
+    <a href="#formats">File formats</a>
     <a href="#pro">Pro</a>
-    <a href="support-en.html">Support</a>
-    <div class="language-switch" role="group" aria-label="Language">
+    <a href="support-en.html">Help</a>
+    <div class="lang" role="group" aria-label="Language">
       <a href="index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
       <span aria-hidden="true">/</span>
       <a href="index-en.html" lang="en" hreflang="en" aria-current="page">English</a>
     </div>
   </nav>
 </header>
+
 <main id="main">
-  <section class="hero wrap" aria-labelledby="main-title">
+  <section class="wrap opening" aria-labelledby="title">
     <div>
-      <p class="eyebrow"><span class="tag-ver">2.0.1</span> For iPhone and iPad</p>
-      <h1 id="main-title">Read closely.<span>Keep what stays.</span></h1>
-      <p class="lead">A quiet paper-and-ink notebook for the books you read. Open local files, save quotes with your thoughts, turn passages into cards or printable notebooks, and generate your 2026 Year in Review.</p>
-      <div class="hero-actions">
-        <a class="download" href="https://apps.apple.com/app/id6743938509">Download on the App Store <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="#updates">What’s new in 2.0.1 <span aria-hidden="true">↓</span></a>
+      <p class="meta">iPhone and iPad · Version 2.0.1</p>
+      <h1 id="title">Keep what you read close to you.</h1>
+      <p class="body">InkReads is a quiet notebook for the books you read, on paper or on screen. Save the lines that stay with you, add your own thoughts, then set them on a quote card or gather them into a printable notebook.</p>
+      <p class="body">Your books and notes stay on your device. No account, no sign-up, nothing uploaded to our servers.</p>
+      <div class="get">
+        <a class="button" href="https://apps.apple.com/app/id6743938509">Download on the App Store</a>
+        <small>Free · Requires iOS 16.6 or later</small>
       </div>
-      <p class="hero-meta"><span>On-device storage</span><span>·</span><span>No account</span><span>·</span><span>Ad-free</span></p>
     </div>
-    <figure class="hero-visual">
-      <div class="device front"><img src="assets/home-en.webp" width="720" height="1564" fetchpriority="high" alt="InkReads 2.0.1 home screen showing current book progress, recent notes, and the Bookshelf tab"></div>
-      <div class="device back"><img src="assets/reader-en.webp" width="720" height="1565" decoding="async" alt="InkReads reader displaying Walden in dark ink theme with controls for contents, notes, typography and theme"></div>
+    <figure class="plate">
+      <img src="assets/home-en.webp" width="720" height="1564" fetchpriority="high" alt="InkReads Home: the book you are reading with a Continue reading button, other books in progress and recent notes">
+      <figcaption><b>Fig. 1</b>Home: what you are reading and your latest notes</figcaption>
     </figure>
   </section>
 
-  <section id="features" class="workflow wrap" aria-label="Features">
-    <article>
-      <span class="step-no">01 · READ</span>
-      <h3>Open your own books</h3>
-      <p>Import PDF, TXT, HTML, or Markdown files. Light and dark paper-and-ink themes, bookmarks, contents, and saved progress.</p>
-    </article>
-    <article>
-      <span class="step-no">02 · CAPTURE</span>
-      <h3>Quote as you read</h3>
-      <p>Save passages with your own thoughts, linked to the book. Find anything with tags and full-text search, or jump back to context.</p>
-    </article>
-    <article>
-      <span class="step-no">03 · KEEP</span>
-      <h3>Cards &amp; portable notes</h3>
-      <p>Turn favourite lines into shareable quote cards. Full local backup and single-book Markdown export stay free forever.</p>
-    </article>
-  </section>
-
-  <section id="updates" class="split reverse wrap" aria-labelledby="yearbook-title">
-    <figure class="stage-frame warm"><img src="assets/stats-en.webp" width="650" height="1412" loading="lazy" decoding="async" alt="InkReads 2.0.1 Reading Stats showing the 2026 reading yearbook banner, yearly books finished, notes, tags and status distribution"></figure>
-    <div class="section-copy">
-      <p class="eyebrow">NEW IN 2.0.1 · YEAR IN REVIEW</p>
-      <h2 id="yearbook-title">Your year of reading, on one card.</h2>
-      <p>Each December and January, Home and Stats unlock your Year in Review: how many notes you wrote, the books you read, your most-noted book, and your line of the year—ready to share as a single card.</p>
-      <ul>
-        <li>Calculated 100% locally on your device, never uploaded, and free to use</li>
-        <li>A brand-new calligraphy ink app icon across iPhone and iPad</li>
-        <li>Stats “Finished” count updated to reflect books with reading activity this year</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="split wrap" aria-labelledby="notebook-title">
-    <figure class="stage-frame"><img src="assets/notebook-en.webp" width="650" height="1412" loading="lazy" decoding="async" alt="InkReads 2.0.1 topic notebook editor showing a title and a list of curated excerpts across books"></figure>
-    <div class="section-copy">
-      <p class="eyebrow">TOPIC NOTEBOOKS</p>
-      <h2 id="notebook-title">Different books. One notebook.</h2>
-      <p>Gather passages around a theme, arrange them in your own order, and write an introduction. Ideal for a reading group handout, a writing reference, or a clean printable booklet.</p>
-      <ul>
-        <li>Collect excerpts from multiple books into one focused collection</li>
-        <li>Preview every page live and export a basic printable PDF for free</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="pro" class="pro wrap" aria-labelledby="pro-title">
-    <div class="pro-intro">
-      <div>
-        <p class="eyebrow">INKREADS PRO</p>
-        <h2 id="pro-title">Give your notes a finished form.</h2>
-        <p>Core reading, note-taking, local manual backups, and your 2026 Year in Review stay free forever. Upgrade in-app with a one-time lifetime unlock or a yearly plan (with a 7-day free trial) whenever you want more craft and portability.</p>
-      </div>
-      <figure class="folio">
-        <img src="assets/card-ink-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="InkReads 2.0.1 exported quote card from Walden in dark ink style with red seal">
-        <div class="sample">
-          <small>EXCERPT STUDIO</small>
-          <blockquote>“Some pages ask us to slow down. I keep the ones that do.”</blockquote>
-          <span>From a reader’s notebook</span>
+  <section id="use" class="wrap chapter" aria-labelledby="use-title">
+    <header>
+      <h2 id="use-title">What it does</h2>
+      <p>Read, capture, make, keep.</p>
+    </header>
+    <div>
+      <article class="use">
+        <span class="mark" aria-hidden="true">Read</span>
+        <div>
+          <h3>Open your own books in the app</h3>
+          <ul>
+            <li>PDF, EPUB, TXT, HTML and Markdown (<a href="#formats">format notes</a>).</li>
+            <li>Table of contents, bookmarks and saved progress. A warm paper theme and Ink night, with adjustable text size.</li>
+            <li>Select a passage to save it as a quote, or jot down a thought on the spot.</li>
+          </ul>
         </div>
-        <figcaption>2.0.1 exported quote card &amp; paper-and-ink layout</figcaption>
+        <figure class="plate">
+          <img src="assets/reader-en.webp" width="720" height="1565" loading="lazy" decoding="async" alt="The InkReads reader showing Walden by Thoreau in the dark Ink night theme, with contents, notes, text size and theme buttons along the bottom">
+          <figcaption><b>Fig. 2</b>The reader in Ink night</figcaption>
+        </figure>
+      </article>
+
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">Capture</span>
+        <div>
+          <h3>Quotes and your own thoughts</h3>
+          <ul>
+            <li>Link each note to the book and page it came from. For a paper book, just add its title and author.</li>
+            <li>Organise with tags and find anything with full-text search. Quotes taken in the reader lead back to the original passage.</li>
+            <li>The bookshelf keeps track of what you are reading, what is next and what you have finished, with progress and ratings.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">Make</span>
+        <div>
+          <h3>Cards and notebooks</h3>
+          <ul>
+            <li>Quote cards in a paper-and-ink style, with vertical layout, seals and signatures. Save them to Photos or share them.</li>
+            <li>Topic notebooks: gather quotes and thoughts from different books, put them in order, add a foreword and export a printable PDF.</li>
+            <li>Year in Review: every December and January, your notes, books and line of the year on one card.</li>
+          </ul>
+        </div>
+        <div class="plates">
+          <div class="row">
+            <figure class="plate card"><img src="assets/card-ink-en.webp" width="720" height="960" loading="lazy" decoding="async" alt="A dark Ink night quote card with a passage, a personal thought, the book title and a red seal"></figure>
+            <figure class="plate"><img src="assets/notebook-en.webp" width="650" height="1412" loading="lazy" decoding="async" alt="Editing a topic notebook that collects quotes from several books"></figure>
+          </div>
+          <p class="plates-caption"><b>Fig. 3</b>A quote card as exported from the app; editing a topic notebook</p>
+        </div>
+      </article>
+
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">Keep</span>
+        <div>
+          <h3>Your data stays yours</h3>
+          <ul>
+            <li>Export a full local backup at any time and restore it on a new device. You can preview a backup before it replaces anything.</li>
+            <li>Export any book's notes as Markdown.</li>
+            <li>With Pro, turn on iCloud auto-backup to keep your last 5 snapshots.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="updates" class="wrap chapter" aria-labelledby="updates-title">
+    <header>
+      <h2 id="updates-title">What's new</h2>
+      <p>2.0.1 · December 2026</p>
+    </header>
+    <div class="log">
+      <ol>
+        <li><span><strong>EPUB reading.</strong> DRM-free EPUB 2 and EPUB 3 books can be imported and read in the app, with their images and table of contents.</span></li>
+        <li><span><strong>Your 2026 Year in Review.</strong> How many notes you wrote, the books you read, the book you noted most and your line of the year, on one shareable card. Find it on Home and in Stats during December and January. It is made on your device and does not need Pro.</span></li>
+        <li><span><strong>A new app icon.</strong></span></li>
+        <li><span>In Stats, “Books finished” now counts books with reading activity this year.</span></li>
+        <li><span>Fixed missing English text in several places.</span></li>
+      </ol>
+      <figure class="plate">
+        <img src="assets/stats-en.webp" width="650" height="1412" loading="lazy" decoding="async" alt="The Reading stats screen with totals for books, finished, notes and tags, a link to the 2026 Year in Review and a reading status bar">
+        <figcaption><b>Fig. 4</b>Stats, with the Year in Review link</figcaption>
       </figure>
     </div>
-    <div class="pro-grid">
-      <article><h3>Excerpt Studio</h3><p>Premium paper-and-ink templates, custom backgrounds, handwritten signatures, seals, vertical layouts, and batch folios.</p></article>
-      <article><h3>Hardcover PDF</h3><p>Add a book-like cover and an automatically generated table of contents to any topic notebook.</p></article>
-      <article><h3>Vault export</h3><p>Export all book notes, topic notebooks, and images in Obsidian, Notion, or standard Markdown ZIP packages.</p></article>
-      <article><h3>iCloud Auto-Backup</h3><p>Automatic snapshots saved to your own private iCloud Drive, keeping up to the last five versions ready to restore.</p></article>
+  </section>
+
+  <section id="formats" class="wrap chapter" aria-labelledby="formats-title">
+    <header>
+      <h2 id="formats-title">File formats</h2>
+      <p>Imported files are copied into InkReads and stay on this device.</p>
+    </header>
+    <div>
+      <table class="table">
+        <thead><tr><th scope="col">Format</th><th scope="col">Shown as</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PDF</th><td>Original layout</td><td>Password-protected PDFs ask once. The password is kept only in this device's Keychain.</td></tr>
+          <tr><th scope="row">EPUB</th><td>Reflowed, adjustable text</td><td>EPUB 2 and EPUB 3, with images and table of contents. DRM-protected books cannot be opened.</td></tr>
+          <tr><th scope="row">TXT</th><td>Reflowed, adjustable text</td><td>Encoding is detected automatically; you can also switch to UTF-8, Simplified GBK or Traditional Big5.</td></tr>
+          <tr><th scope="row">HTML</th><td>Reflowed, adjustable text</td><td>Good for web articles saved for offline reading.</td></tr>
+          <tr><th scope="row">Markdown</th><td>Reflowed, adjustable text</td><td>.md files.</td></tr>
+        </tbody>
+      </table>
+      <p class="after-table">Go to Bookshelf → Local files to import from Files or paste a download link. You can also open a PDF or EPUB from Mail, Files or another app with “Open in…” → InkReads.</p>
     </div>
   </section>
 
-  <section class="data wrap" aria-labelledby="data-title">
+  <section id="pro" class="wrap chapter" aria-labelledby="pro-title">
+    <header>
+      <h2 id="pro-title">Free and Pro</h2>
+      <p>Reading and note-taking stay free.</p>
+    </header>
     <div>
-      <p class="eyebrow">LOCAL-FIRST · PRIVATE</p>
-      <h2 id="data-title">Your books and notes stay in your hands.</h2>
-      <p class="data-note">No account, no ads, and no developer servers holding your library.</p>
-      <div class="data-links">
-        <a class="text-link" href="privacy-policy-en.html">Privacy policy <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="terms-of-use-en.html">Terms of use <span aria-hidden="true">↗</span></a>
+      <div class="ledger">
+        <div>
+          <h3>Free</h3>
+          <ul>
+            <li>Import and read all five formats</li>
+            <li>Quotes, thoughts, tags, search, bookshelf</li>
+            <li>Quote cards</li>
+            <li>Topic notebooks with a standard PDF export</li>
+            <li>Reading stats and Year in Review</li>
+            <li>Export a book's notes as Markdown</li>
+            <li>Local backup and restore</li>
+          </ul>
+        </div>
+        <div>
+          <h3>InkReads Pro<small>Lifetime or yearly</small></h3>
+          <ul>
+            <li><b>iCloud auto-backup</b> with the last 5 snapshots, kept in your own iCloud</li>
+            <li><b>Excerpt Studio</b>: premium templates, custom backgrounds, handwritten signatures</li>
+            <li><b>Hardcover PDF</b>: a cover and table of contents for topic notebooks</li>
+            <li><b>Export all notes as Markdown</b> for Obsidian or Notion</li>
+          </ul>
+        </div>
       </div>
+      <p class="after-table">The yearly plan includes a 7-day free trial. Prices are shown in the App Store. If a subscription ends, your books and notes keep working, and you can still restore your existing iCloud snapshots for free.</p>
     </div>
-    <div class="answers">
-      <details><summary>Where are my reading data and Year in Review stored?</summary><p>Books, notes, bookmarks, and topic notebooks stay on your device by default without an account. Your 2026 Year in Review is also computed entirely on-device and never uploaded.</p></details>
-      <details><summary>How do I move my notes to a new device?</summary><p>Export and import a free manual backup file, or restore from an existing Pro iCloud snapshot. Existing cloud snapshots remain free to restore even if a subscription ends.</p></details>
-      <details><summary>Does iCloud backup sync live between devices?</summary><p>iCloud Auto-Backup creates versioned snapshots (keeping up to the last 5) whenever your data changes. Before restoring, InkReads clearly shows what local data will be replaced.</p></details>
+  </section>
+
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
+    <header>
+      <h2 id="privacy-title">Privacy</h2>
+    </header>
+    <div>
+      <ul class="facts">
+        <li><b>No account.</b> Open the app and start. There is nothing to sign up for.</li>
+        <li><b>No servers of our own.</b> Books, notes, bookmarks, notebooks and your Year in Review are stored on your device.</li>
+        <li><b>No ads, no tracking.</b> There is no advertising SDK and no tracking prompt.</li>
+        <li><b>When the app goes online:</b> when you import a file from a download link; when you buy or restore Pro, which is checked through the App Store and RevenueCat; and, if you turn it on, when iCloud auto-backup writes snapshots to your own iCloud Drive.</li>
+      </ul>
+      <p class="more"><a href="privacy-policy-en.html">Full privacy policy</a><a href="terms-of-use-en.html">Terms of use</a><a href="support-en.html">Help</a></p>
     </div>
   </section>
 </main>
-<footer class="wrap">
-  <span>© 2026 InkReads</span>
-  <div><a href="support-en.html">Get help</a><a href="terms-of-use-en.html">Terms of use</a><a href="privacy-policy-en.html">Privacy policy</a><a href="mailto:inkreads@163.com">Contact</a><a href="https://apps.apple.com/app/id6743938509">App Store <span aria-hidden="true">↗</span></a></div>
+
+<footer class="wrap colophon">
+  <span class="seal" aria-hidden="true"></span>
+  <div>
+    <p>InkReads 2.0.1 · For iPhone and iPad, requires iOS 16.6 or later</p>
+    <p>Write to <a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 InkReads</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="support-en.html">Help</a>
+    <a href="privacy-policy-en.html">Privacy</a>
+    <a href="terms-of-use-en.html">Terms</a>
+    <a href="https://apps.apple.com/app/id6743938509">App Store ↗</a>
+  </nav>
 </footer>
 </body>
 </html>

@@ -5,42 +5,42 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>InkReads Privacy Policy</title>
   <meta name="description" content="InkReads Privacy Policy (updated December 8, 2026): local-first, ad-free, no account system, and no developer servers.">
-  <meta name="theme-color" content="#f8f5ec">
+  <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151614" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://justdoios.top/InkReads/privacy-policy-en.html">
   <link rel="alternate" hreflang="zh-CN" href="https://justdoios.top/InkReads/privacy-policy.html">
   <link rel="alternate" hreflang="en" href="https://justdoios.top/InkReads/privacy-policy-en.html">
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/privacy-policy.html">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="language.css">
-  <link rel="stylesheet" href="doc.css">
+  <link rel="stylesheet" href="site.css">
   <script src="language.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap topbar">
-  <a class="brand" href="index-en.html" aria-label="InkReads home"><img src="assets/site-icon.webp" width="36" height="36" alt=""><span>InkReads</span></a>
-  <nav aria-label="Main navigation">
+<header class="wrap masthead">
+  <a class="brand" href="index-en.html" aria-label="InkReads home"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>InkReads</b></a>
+  <nav aria-label="Main">
     <a href="index-en.html">Home</a>
-    <a href="support-en.html">Support</a>
+    <a href="support-en.html">Help</a>
     <a href="privacy-policy-en.html" aria-current="page">Privacy</a>
     <a href="terms-of-use-en.html">Terms</a>
-    <div class="language-switch" role="group" aria-label="Language">
+    <div class="lang" role="group" aria-label="Language">
       <a href="privacy-policy.html" lang="zh-CN" hreflang="zh-CN">中文</a>
       <span aria-hidden="true">/</span>
       <a href="privacy-policy-en.html" lang="en" hreflang="en" aria-current="page">English</a>
     </div>
   </nav>
 </header>
-<main id="main" class="doc-wrap legal-page">
-  <div class="legal-head">
-    <p class="eyebrow">PRIVACY · APPLIES TO VERSION 2.0.1+</p>
-    <h1>InkReads Privacy Policy</h1>
-    <p class="effective-date">Last updated: December 8, 2026</p>
-  </div>
 
-  <div class="summary-box">
-    <p><strong>Core promise:</strong> InkReads is a <strong>local-first, ad-free</strong> reading and note-taking app. There is no account system and no developer-owned backend server. Your notes, books, and Year in Review stay on your device. Network access is used only when you purchase/restore InkReads Pro or enable optional Pro iCloud automatic backup.</p>
+<main id="main" class="wrap">
+<article class="legal">
+  <p class="meta">Privacy · Version 2.0.1 and later</p>
+    <h1>InkReads Privacy Policy</h1>
+    <p class="dated">Last updated: December 8, 2026</p>
+
+  <div class="summary">
+    <p><strong>Core promise:</strong> InkReads is a <strong>local-first, ad-free</strong> reading and note-taking app. There is no account system and no developer-owned backend server. Your notes, books, and Year in Review stay on your device. The App goes online only when you import a file from a download link, purchase/restore InkReads Pro, or enable optional Pro iCloud automatic backup.</p>
   </div>
 
   <p>Welcome to InkReads (the “App”). This policy explains what data the App actually handles, how it is handled, and the controls available to you. Every statement reflects the actual behaviour of the current release.</p>
@@ -50,9 +50,10 @@
   <h3>1.1 Content you create (stored on device by default)</h3>
   <ul>
     <li><strong>Notes</strong>: text, images, tags, and linked book information.</li>
-    <li><strong>Books</strong>: metadata (title, author, status, rating, progress), covers, and imported local book files (PDF, TXT, HTML, Markdown).</li>
+    <li><strong>Books</strong>: metadata (title, author, status, rating, progress), covers, and imported local book files (PDF, EPUB, TXT, HTML, Markdown).</li>
     <li><strong>Topic notebooks</strong>: themed collections of excerpts and ideas stored on device.</li>
     <li><strong>Reading bookmarks</strong>: reading positions in local books.</li>
+    <li><strong>PDF passwords</strong>: passwords you enter for encrypted PDFs are stored in this device’s Keychain (this device only) so the file unlocks next time. They are not included in backups and are never uploaded.</li>
     <li><strong>Reading stats and Year in Review</strong>: in-app statistics and the seasonal Year in Review card (shown in December and January, such as the 2026 Year in Review) are computed live from your local library and notes—<strong>100% on-device with no server upload</strong>.</li>
     <li><strong>Share history and preferences</strong>: local records of generated share cards, card templates, fonts, paper-and-ink themes, and notification settings.</li>
   </ul>
@@ -106,12 +107,12 @@
   </ul>
 
   <h2>4. Sharing</h2>
-  <p>The App does not sell your notes, books, or personal information. Except where required by law, the App’s only network interactions are purchase validation with the Apple App Store / RevenueCat, plus your own Apple iCloud Drive when you enable backup.</p>
+  <p>The App does not sell your notes, books, or personal information. Except where required by law, the App’s only network interactions are purchase validation with the Apple App Store / RevenueCat, plus your own Apple iCloud Drive when you enable backup. When you import a file with “Paste download link”, the App downloads it directly from the address you provide, without passing through any developer server; that website may receive ordinary request information (such as your IP address) under its own policy.</p>
 
   <h2>5. Your rights</h2>
   <ul>
     <li><strong>View and edit</strong>: view, edit, and delete notes, books, bookmarks, and topic notebooks directly in the App.</li>
-    <li><strong>Export and migrate</strong>: export full local backups and Markdown from Settings → Data management.</li>
+    <li><strong>Export and migrate</strong>: export a full local backup from Settings → Backup &amp; Restore, a single book’s notes as Markdown from the book’s page, and (with Pro) all notes as Markdown from Settings → Excerpts &amp; Export.</li>
     <li><strong>Delete</strong>: delete individual items or clear all local data at once.</li>
     <li><strong>No account to close</strong>: uninstalling removes local data on the device.</li>
     <li><strong>Subscription management</strong>: manage or cancel yearly subscriptions in iOS Settings → Apple Account → Subscriptions.</li>
@@ -132,11 +133,22 @@
   <p>We aim to reply within 30 days.</p>
 
   <hr>
-  <p class="legal-note">Thank you for reading. InkReads’ core promise: <strong>no ads, no developer-owned servers, and your reading notes remain yours.</strong></p>
+  <p class="closing">Thank you for reading. InkReads’ core promise: <strong>no ads, no developer-owned servers, and your reading notes remain yours.</strong></p>
+</article>
 </main>
-<footer class="wrap site-footer">
-  <span>© 2026 InkReads</span>
-  <div><a href="index-en.html">Home</a><a href="support-en.html">Support</a><a href="terms-of-use-en.html">Terms of use</a><a href="privacy-policy-en.html" aria-current="page">Privacy policy</a><a href="mailto:inkreads@163.com">Contact</a><a href="https://apps.apple.com/app/id6743938509">App Store <span aria-hidden="true">↗</span></a></div>
+
+<footer class="wrap colophon">
+  <span class="seal" aria-hidden="true"></span>
+  <div>
+    <p>InkReads 2.0.1 · For iPhone and iPad, requires iOS 16.6 or later</p>
+    <p>Write to <a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 InkReads</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="index-en.html">Home</a>
+    <a href="support-en.html">Help</a>
+    <a href="terms-of-use-en.html">Terms</a>
+    <a href="https://apps.apple.com/app/id6743938509">App Store ↗</a>
+  </nav>
 </footer>
 </body>
 </html>
