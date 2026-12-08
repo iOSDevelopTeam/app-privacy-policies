@@ -3,139 +3,226 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>墨读 InkReads · 本地读书笔记、书摘卡片与阅读年报</title>
-  <meta name="description" content="墨读 2.0.1：在 iPhone 和 iPad 上本地阅读 PDF、TXT、HTML、Markdown，随手摘录写想法，制作纸墨书摘卡、主题笔记册与 2026 阅读年报。本地保存，无需注册。">
-  <meta name="theme-color" content="#f8f5ec">
+  <title>墨读 InkReads · 读书笔记与书摘卡片</title>
+  <meta name="description" content="墨读是 iPhone 和 iPad 上的读书笔记应用：阅读 PDF、EPUB、TXT、HTML 和 Markdown，摘录原文、写下想法，排成书摘卡片或主题笔记册。书和笔记保存在本机，无需注册。">
+  <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151614" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="墨读 InkReads · 读书笔记与书摘卡片">
+  <meta property="og:description" content="读到打动你的句子就记下来，写下想法，排成书摘卡片或主题笔记册。本地保存，无需注册。">
+  <meta property="og:image" content="https://justdoios.top/InkReads/assets/app-icon.png">
   <link rel="canonical" href="https://justdoios.top/InkReads/">
   <link rel="alternate" hreflang="zh-CN" href="https://justdoios.top/InkReads/">
   <link rel="alternate" hreflang="en" href="https://justdoios.top/InkReads/index-en.html">
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="language.css">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="site.css">
   <script src="language.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">跳转到主要内容</a>
-<header class="wrap topbar">
-  <a href="index.html" class="brand"><img src="assets/site-icon.webp" width="38" height="38" alt=""><span>墨读</span><small>InkReads</small></a>
+<a class="skip" href="#main">跳到正文</a>
+<header class="wrap masthead">
+  <a class="brand" href="index.html" aria-label="墨读首页"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>墨读</b><span>InkReads</span></a>
   <nav aria-label="主导航">
-    <a href="#features">功能</a>
-    <a href="#updates">2.0.1 年报</a>
+    <a href="#use">功能</a>
+    <a href="#formats">支持格式</a>
     <a href="#pro">Pro</a>
-    <a href="support.html">支持</a>
-    <div class="language-switch" role="group" aria-label="语言">
+    <a href="support.html">帮助</a>
+    <div class="lang" role="group" aria-label="语言">
       <a href="index.html" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a>
       <span aria-hidden="true">/</span>
       <a href="index-en.html" lang="en" hreflang="en">English</a>
     </div>
   </nav>
 </header>
+
 <main id="main">
-  <section class="hero wrap" aria-labelledby="main-title">
+  <section class="wrap opening" aria-labelledby="title">
     <div>
-      <p class="eyebrow"><span class="tag-ver">2.0.1</span> 适用于 iPhone 和 iPad</p>
-      <h1 id="main-title">读到好句，<span>就留下来。</span></h1>
-      <p class="lead">放在手机里的纸墨读书笔记本。导入自己的文档阅读、随手摘录写想法，把打动你的句子排成书摘卡片、编成主题笔记册，或在岁末生成 2026 阅读年报。</p>
-      <div class="hero-actions">
-        <a class="download" href="https://apps.apple.com/cn/app/id6743938509">在 App Store 下载 <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="#updates">看看 2.0.1 新内容 <span aria-hidden="true">↓</span></a>
+      <p class="meta">iPhone 与 iPad · 版本 2.1.0</p>
+      <h1 id="title">让读过的，<br>留在生活里。</h1>
+      <p class="body">墨读是一本放在手机里的读书笔记本。纸质书、电子书、PDF，读到打动你的句子就记下来，写下自己的想法；之后可以排成一张书摘卡片，或者跨书编进一本主题笔记册。</p>
+      <p class="body">书和笔记都存在你的设备上。不用注册账号，也不会上传到<span class="nw">我们的服务器</span>。</p>
+      <div class="get">
+        <a class="button" href="https://apps.apple.com/cn/app/id6743938509">在 App Store 下载</a>
+        <small>免费下载 · 需要 iOS 16.6 或更高版本</small>
       </div>
-      <p class="hero-meta"><span>本地保存</span><span>·</span><span>无需注册</span><span>·</span><span>无广告</span></p>
     </div>
-    <figure class="hero-visual">
-      <div class="device front"><img src="assets/home-zh.webp" width="720" height="1564" fetchpriority="high" alt="墨读 2.0.1 首页，展示正在阅读的书、阅读进度、最近笔记和底部书架导航"></div>
-      <div class="device back"><img src="assets/reader-zh.webp" width="720" height="1565" decoding="async" alt="墨读暖纸阅读器打开一篇本地散文，底部可调目录、笔记、字号和墨夜主题"></div>
+    <figure class="plate">
+      <img src="assets/home-zh.webp" width="720" height="1564" fetchpriority="high" alt="墨读首页：正在读的《荷塘月色·散文选》、继续阅读按钮、其他在读的书和最近的笔记">
+      <figcaption><b>图 1</b>首页：在读的书和最近的笔记</figcaption>
     </figure>
   </section>
 
-  <section id="features" class="workflow wrap" aria-label="核心功能">
-    <article>
-      <span class="step-no">01 · 阅读</span>
-      <h3>打开自己的书</h3>
-      <p>导入 PDF、TXT、HTML 和 Markdown。支持纸墨浅深主题、书签、目录与阅读进度记忆。</p>
-    </article>
-    <article>
-      <span class="step-no">02 · 摘录</span>
-      <h3>边读边写想法</h3>
-      <p>摘录原文并关联到具体的书，随时记录当下感悟。用标签与全文搜索找回，从笔记直达原文上下文。</p>
-    </article>
-    <article>
-      <span class="step-no">03 · 留存</span>
-      <h3>卡片与笔记导出</h3>
-      <p>将好句排成纸墨风格书摘卡片一键分享；本地完整备份与单本书 Markdown 导出永久免费。</p>
-    </article>
-  </section>
+  <section id="use" class="wrap chapter" aria-labelledby="use-title">
+    <header>
+      <h2 id="use-title">怎么用</h2>
+      <p>读、记、排、存，<br>四件事。</p>
+    </header>
+    <div>
+      <article class="use">
+        <span class="mark" aria-hidden="true">读</span>
+        <div>
+          <h3>导入自己的书，在墨读里读</h3>
+          <ul>
+            <li>支持 PDF、EPUB、TXT、HTML 和 Markdown（<a href="#formats">格式说明</a>）。</li>
+            <li>目录、书签、阅读进度；暖纸和墨夜两种阅读主题，字号可调。</li>
+            <li>选中一段文字，就能摘录下来，或者顺手写一句想法。</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/reader-zh.webp" width="720" height="1565" loading="lazy" decoding="async" alt="墨读阅读器打开朱自清《荷塘月色》，暖纸底色，底部是目录、笔记、字号和主题按钮">
+          <figcaption><b>图 2</b>阅读器，暖纸主题</figcaption>
+        </figure>
+      </article>
 
-  <section id="updates" class="split reverse wrap" aria-labelledby="yearbook-title">
-    <figure class="stage-frame warm"><img src="assets/annual-zh.webp" width="650" height="1412" loading="lazy" decoding="async" alt="墨读 2.0.1 的 2026 阅读年报页面，汇总全年笔记数、读过的书、笔记最多的书和年度一句"></figure>
-    <div class="section-copy">
-      <p class="eyebrow">2.0.1 新内容 · 岁末限定</p>
-      <h2 id="yearbook-title">把这一年的阅读，收进一张年报。</h2>
-      <p>每年 12 月与 1 月，首页和统计页会出现你的年度阅读报告：这一年记了多少笔记、读过几本书、哪本书笔记最多、哪句话最打动你，一键生成分享图。</p>
-      <ul>
-        <li>全程纯本机计算生成，不上传任何阅读数据，免费使用</li>
-        <li>全新纸墨「墨」字应用图标，同步更新至全套设备</li>
-        <li>统计页「已读书籍」改为统计当年有阅读记录的书籍数量</li>
-      </ul>
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">记</span>
+        <div>
+          <h3>摘录原文，写下想法</h3>
+          <ul>
+            <li>每条笔记可以关联到具体的书，记下页码；纸质书手动添加书名和作者就能记。</li>
+            <li>用标签整理，全文搜索找回；从阅读器里摘的句子，可以跳回原文位置。</li>
+            <li>书架记录在读、未读、已读，还有进度和评分。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">排</span>
+        <div>
+          <h3>排成卡片，编成一册</h3>
+          <ul>
+            <li>书摘卡片：纸墨模板，可以竖排，加印章和落款，存进相册或直接分享。</li>
+            <li>主题笔记册：从不同的书里挑出摘录和想法，调整顺序、写段前言，导出可打印的 PDF。</li>
+            <li>阅读年报：每年 12 月和 1 月，把这一年的笔记、读过的书和最打动你的一句话排成一张图。</li>
+          </ul>
+        </div>
+        <div class="plates">
+          <div class="row">
+            <figure class="plate card"><img src="assets/card-xuan-zh.webp" width="720" height="960" loading="lazy" decoding="async" alt="宣纸样式书摘卡片：摘录《荷塘月色》一段原文和一句想法，右下角是朱砂墨印"></figure>
+            <figure class="plate card"><img src="assets/card-ink-zh.webp" width="720" height="960" loading="lazy" decoding="async" alt="墨夜深色样式的同一张书摘卡片"></figure>
+            <figure class="plate"><img src="assets/notebook-zh.webp" width="650" height="1412" loading="lazy" decoding="async" alt="主题笔记册《关于独处与夜色》的编辑页，列出来自不同书的摘录"></figure>
+          </div>
+          <p class="plates-caption"><b>图 3</b>左起：宣纸和墨夜两种书摘卡片（实机导出原图）；主题笔记册编辑页</p>
+        </div>
+      </article>
+
+      <article class="use no-plate">
+        <span class="mark" aria-hidden="true">存</span>
+        <div>
+          <h3>数据在自己手里</h3>
+          <ul>
+            <li>随时导出一份完整的本地备份，换手机时导入恢复；恢复前会先预览内容。</li>
+            <li>单本书的笔记可以导出为 Markdown。</li>
+            <li>开通 Pro 后，可以打开 iCloud 自动备份，保留最近 5 份快照。</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section class="split wrap" aria-labelledby="notebook-title">
-    <figure class="stage-frame"><img src="assets/notebook-zh.webp" width="650" height="1412" loading="lazy" decoding="async" alt="墨读 2.0.1 主题笔记册编辑页面，展示标题、跨书摘录列表和预览导出入口"></figure>
-    <div class="section-copy">
-      <p class="eyebrow">主题笔记册</p>
-      <h2 id="notebook-title">来自不同书，也能整理成一册。</h2>
-      <p>围绕一个主题跨书挑选摘录，自由调整顺序并补上前言。无论是整理读书会材料、写作参考，还是打印留存，都有清清爽爽的版面。</p>
-      <ul>
-        <li>跨书汇集摘录与个人想法，建立自己的阅读专题</li>
-        <li>支持实时分页预览，免费导出基础版可打印 PDF</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="pro" class="pro wrap" aria-labelledby="pro-title">
-    <div class="pro-intro">
-      <div>
-        <p class="eyebrow">墨读 Pro</p>
-        <h2 id="pro-title">把读书笔记做成作品。</h2>
-        <p>核心阅读、记笔记、本地手动备份与 2026 阅读年报永久免费。需要更丰富的排版、知识库迁移或云端自动快照时，可在应用内按需选择永久买断或年费订阅（含 7 天免费试用）。</p>
-      </div>
-      <figure class="folio">
-        <img src="assets/card-xuan-zh.webp" width="720" height="960" loading="lazy" decoding="async" alt="墨读 2.0.1 宣纸风格书摘卡片成品，含摘录原文、想法与朱砂墨印">
-        <img src="assets/card-ink-zh.webp" width="720" height="960" loading="lazy" decoding="async" alt="墨读 2.0.1 墨夜深色书摘卡片成品">
-        <figcaption>2.0.1 书摘卡片实机导出样张</figcaption>
+  <section id="updates" class="wrap chapter" aria-labelledby="updates-title">
+    <header>
+      <h2 id="updates-title">本版更新</h2>
+      <p>2.1.0 · 2026 年 12 月</p>
+    </header>
+    <div class="log">
+      <ol>
+        <li><span><strong>可以读 EPUB 了。</strong>没有 DRM 保护的 EPUB 2 和 EPUB 3 可以导入，在墨读里重排阅读，插图和目录都保留。</span></li>
+        <li><span><strong>2026 阅读年报。</strong>这一年记了多少笔记、读过几本书、哪本书笔记最多、哪句话最打动你，生成一张图。12 月和 1 月在首页和统计页可以打开，在本机生成，不需要 Pro。</span></li>
+        <li><span><strong>新的应用图标。</strong></span></li>
+        <li><span>统计页的「已读书籍」，改为显示今年有阅读记录的书的数量。</span></li>
+        <li><span>补上了英文界面里缺失的几处文字。</span></li>
+      </ol>
+      <figure class="plate">
+        <img src="assets/annual-zh.webp" width="650" height="1412" loading="lazy" decoding="async" alt="2026 阅读年报：这一年记下 6 条笔记，读过 4 本书，笔记最多的是《浮生六记》，下方是年度一句和分享按钮">
+        <figcaption><b>图 4</b>2026 阅读年报</figcaption>
       </figure>
     </div>
-    <div class="pro-grid">
-      <article><h3>书摘工作室</h3><p>高级纸墨模板、自定义背景、亲笔落款、单字印章与竖排短句，整组书摘可排成典藏册页。</p></article>
-      <article><h3>精装 PDF</h3><p>为主题笔记册加上精装封面与自动生成的目录，排版更接近实体小册子。</p></article>
-      <article><h3>知识库导出</h3><p>全库打包书籍笔记、主题笔记册与配图，适配 Obsidian、Notion 与通用 Markdown。</p></article>
-      <article><h3>iCloud 自动备份</h3><p>自动备份至你本人的私有 iCloud 云盘，滚动保留最近 5 份历史快照，随时可恢复。</p></article>
+  </section>
+
+  <section id="formats" class="wrap chapter" aria-labelledby="formats-title">
+    <header>
+      <h2 id="formats-title">支持格式</h2>
+      <p>导入的文件会复制进墨读，<br>只存在这台设备上。</p>
+    </header>
+    <div>
+      <table class="table">
+        <thead><tr><th scope="col">格式</th><th scope="col">显示方式</th><th scope="col">说明</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PDF</th><td>原版式</td><td>带密码的 PDF 输入一次即可，密码只存在这台设备的钥匙串里。</td></tr>
+          <tr><th scope="row">EPUB</th><td>重排，可调字号</td><td>支持 EPUB 2 和 EPUB 3，保留插图和目录。有 DRM 保护的书打不开。</td></tr>
+          <tr><th scope="row">TXT</th><td>重排，可调字号</td><td>自动识别编码，也可以手动切换 UTF-8、简体 GBK、繁体 Big5。</td></tr>
+          <tr><th scope="row">HTML</th><td>重排，可调字号</td><td>适合离线保存的网页文章。</td></tr>
+          <tr><th scope="row">Markdown</th><td>重排，可调字号</td><td>.md 文件。</td></tr>
+        </tbody>
+      </table>
+      <p class="after-table">在「书架 → 本地文件」里，可以从「文件」导入，也可以粘贴一个下载链接。PDF 和 EPUB 还能在微信、邮件或「文件」里点「…」→「用其他应用打开」→ 墨读。</p>
     </div>
   </section>
 
-  <section class="data wrap" aria-labelledby="data-title">
+  <section id="pro" class="wrap chapter" aria-labelledby="pro-title">
+    <header>
+      <h2 id="pro-title">免费与 Pro</h2>
+      <p>阅读和记笔记一直免费。</p>
+    </header>
     <div>
-      <p class="eyebrow">本地优先 · 数据主权</p>
-      <h2 id="data-title">书和笔记，<br>始终在你手里。</h2>
-      <p class="data-note">无账号体系、无广告、无自有业务服务器。你的阅读记录只属于你。</p>
-      <div class="data-links">
-        <a class="text-link" href="privacy-policy.html">隐私政策 <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="terms-of-use.html">用户协议 <span aria-hidden="true">↗</span></a>
+      <div class="ledger">
+        <div>
+          <h3>免费</h3>
+          <ul>
+            <li>导入和阅读全部五种格式</li>
+            <li>摘录、想法、标签、全文搜索、书架</li>
+            <li>书摘卡片</li>
+            <li>主题笔记册，导出基础版 PDF</li>
+            <li>阅读统计与年度阅读年报</li>
+            <li>单本书笔记导出为 Markdown</li>
+            <li>本地备份与恢复</li>
+          </ul>
+        </div>
+        <div>
+          <h3>墨读 Pro<small>永久买断或按年订阅</small></h3>
+          <ul>
+            <li><b>iCloud 自动备份</b>，保留最近 5 份快照，存在你自己的 iCloud 里</li>
+            <li><b>书摘工作室</b>：高级模板、自定义背景、亲笔落款</li>
+            <li><b>精装 PDF</b>：给主题笔记册加封面和自动目录</li>
+            <li><b>全部笔记导出为 Markdown</b>，可放进 Obsidian、Notion</li>
+          </ul>
+        </div>
       </div>
+      <p class="after-table">年费方案含 7 天免费试用，价格以 App Store 显示为准。订阅到期后，本机的书和笔记照常使用，已有的 iCloud 快照也可以免费恢复。</p>
     </div>
-    <div class="answers">
-      <details><summary>阅读内容和年度报告放在哪里？</summary><p>书籍、笔记、书签与主题笔记册默认保存在你的设备本地，无需注册墨读账号。2026 阅读年报也在本机实时计算，不上传至任何服务器。</p></details>
-      <details><summary>换机时怎么找回笔记？</summary><p>可通过免费的手动备份文件导入恢复；开启 Pro 的 iCloud 自动备份后，也可从私有 iCloud 快照恢复（订阅到期后仍可免费恢复已有快照）。</p></details>
-      <details><summary>iCloud 备份会实时多端同步吗？</summary><p>iCloud 备份以快照方式在数据变更时自动保存（最多保留最近 5 份），用于安全备份与换机恢复；恢复前会明确提示将被替换的本机内容。</p></details>
+  </section>
+
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
+    <header>
+      <h2 id="privacy-title">隐私</h2>
+    </header>
+    <div>
+      <ul class="facts">
+        <li><b>没有账号。</b>打开就能用，不需要注册或登录。</li>
+        <li><b>没有我们自己的服务器。</b>书、笔记、书签、笔记册和年报都保存在你的设备上。</li>
+        <li><b>没有广告，也不跟踪。</b>应用里没有广告 SDK，不会请求跟踪授权。</li>
+        <li><b>什么时候会联网：</b>你用下载链接导入文件时；购买或恢复 Pro 时，经 App Store 和 RevenueCat 校验购买记录；打开 iCloud 自动备份后，快照写入你自己的 iCloud 云盘。</li>
+      </ul>
+      <p class="more"><a href="privacy-policy.html">隐私政策全文</a><a href="terms-of-use.html">用户协议</a><a href="support.html">使用帮助</a></p>
     </div>
   </section>
 </main>
-<footer class="wrap">
-  <span>© 2026 墨读 InkReads</span>
-  <div><a href="support.html">使用帮助</a><a href="terms-of-use.html">用户协议</a><a href="privacy-policy.html">隐私政策</a><a href="mailto:inkreads@163.com">联系我们</a><a href="https://apps.apple.com/cn/app/id6743938509">App Store <span aria-hidden="true">↗</span></a></div>
+
+<footer class="wrap colophon">
+  <span class="seal" aria-hidden="true"></span>
+  <div>
+    <p>墨读 InkReads 2.1.0 · 适用于 iPhone 与 iPad，需要 iOS 16.6 或更高版本</p>
+    <p>来信：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 墨读</p>
+  </div>
+  <nav aria-label="页脚">
+    <a href="support.html">使用帮助</a>
+    <a href="privacy-policy.html">隐私政策</a>
+    <a href="terms-of-use.html">用户协议</a>
+    <a href="https://apps.apple.com/cn/app/id6743938509">App Store ↗</a>
+  </nav>
 </footer>
 </body>
 </html>
