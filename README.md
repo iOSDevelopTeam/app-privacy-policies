@@ -19,3 +19,14 @@ iOS 应用的静态页面与隐私政策，由 GitHub Pages 从 `main` 分支根
 目录：`hanlo/`
 
 - Privacy Policy：https://justdoios.top/hanlo/privacy.html
+
+## 薄荷扫描 MintScan
+
+目录：`MintScan/`
+
+- 官网：https://justdoios.top/MintScan/
+- 隐私政策（中文）：https://justdoios.top/MintScan/privacy-policy.html
+- Privacy Policy (English)：https://justdoios.top/MintScan/privacy-policy-en.html
+- 使用帮助 / Support：https://justdoios.top/MintScan/support.html
+- 用户协议 / Terms：https://justdoios.top/MintScan/terms-of-use.html
+- App Store：https://apps.apple.com/app/id6846682159
