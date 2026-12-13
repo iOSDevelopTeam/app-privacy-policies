@@ -2,32 +2,27 @@
 <html
   lang="en"
   data-lang="en"
-  data-title-en="JustDo iOS — Crafted Native iOS Apps"
-  data-title-zh="JustDo iOS — 独立原生 iOS 应用工坊"
+  data-title-en="JustDo iOS — Independent Native iOS Apps"
+  data-title-zh="JustDo iOS — 独立原生 iOS 应用作品集"
 >
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>JustDo iOS — Crafted Native iOS Apps</title>
+    <title>JustDo iOS — Independent Native iOS Apps</title>
     <meta
       name="description"
-      content="JustDo iOS builds quiet, fast, offline-first native iOS apps—including InkReads and Hanlo. Official portal, app downloads, support, and privacy policies."
+      content="JustDo iOS — Independent native iPhone and iPad apps including InkReads and Hanlo. Offline-first, on-device privacy, zero forced accounts."
     />
-    <meta name="theme-color" content="#020612" />
+    <meta name="theme-color" content="#0A0A0C" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="JustDo iOS" />
-    <meta property="og:title" content="JustDo iOS — Crafted Native iOS Apps" />
+    <meta property="og:title" content="JustDo iOS — Independent Native iOS Apps" />
     <meta
       property="og:description"
-      content="Independent native iOS apps built for speed, offline reliability, and on-device privacy—including InkReads and Hanlo."
+      content="Quiet, offline-first native iOS apps built for everyday reading and learning—InkReads and Hanlo."
     />
     <meta property="og:url" content="https://justdoios.top/" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JustDo iOS — Crafted Native iOS Apps" />
-    <meta
-      name="twitter:description"
-      content="Independent native iOS apps built for speed, offline reliability, and on-device privacy."
-    />
     <link rel="canonical" href="https://justdoios.top/" />
     <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
     <script>
@@ -46,20 +41,13 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="/css/styles.css" />
   </head>
-  <body>
+  <body data-stage-app="inkreads">
     <a class="skip-link" href="#main">
       <span data-en>Skip to content</span>
       <span data-zh>跳至正文内容</span>
     </a>
-    <div class="cursor-aura" aria-hidden="true"></div>
 
     <header class="site-header">
       <div class="wrap nav">
@@ -71,23 +59,20 @@
             aria-hidden="true"
             focusable="false"
           >
-            <path
-              d="M 27 14.5 V 20 C 27 24.4 24.4 27 20 27 H 12 C 7.6 27 5 24.4 5 20 V 12 C 5 7.6 7.6 5 12 5 H 17.5"
+            <rect
+              x="3.5"
+              y="3.5"
+              width="25"
+              height="25"
+              rx="7.5"
               stroke="currentColor"
-              stroke-width="2.1"
-              stroke-linecap="round"
+              stroke-width="2"
             />
-            <ellipse
-              cx="16"
-              cy="16"
-              rx="10.2"
-              ry="4.2"
-              transform="rotate(-32 16 16)"
-              stroke="#4DA6FF"
-              stroke-width="1.85"
+            <path
+              fill="currentColor"
+              d="M17.8 9.5H20V17.4C20 20.5 18.1 22.3 15 22.3C12.7 22.3 11.1 21.1 10.6 19.1L12.7 18.5C13 19.6 13.8 20.3 15 20.3C16.7 20.3 17.8 19.3 17.8 17.3V9.5Z"
             />
-            <circle cx="16" cy="16" r="1.8" fill="currentColor" />
-            <circle cx="25.2" cy="7.2" r="2.6" fill="#00E5CC" />
+            <circle cx="12.2" cy="11.4" r="2.1" fill="#E05647" />
           </svg>
           <span>JustDo iOS</span>
         </a>
@@ -100,13 +85,13 @@
           data-aria-zh="主导航"
         >
           <a href="#apps">
-            <span data-en>Apps</span><span data-zh>应用</span>
+            <span data-en>Apps</span><span data-zh>作品</span>
           </a>
-          <a href="#craft">
-            <span data-en>Craft</span><span data-zh>理念</span>
+          <a href="#principles">
+            <span data-en>Principles</span><span data-zh>理念</span>
           </a>
           <a href="#policies">
-            <span data-en>Support &amp; Privacy</span><span data-zh>支持与隐私</span>
+            <span data-en>Privacy &amp; Support</span><span data-zh>隐私与支持</span>
           </a>
           <a href="#contact">
             <span data-en>Contact</span><span data-zh>联系</span>
@@ -156,206 +141,363 @@
     </header>
 
     <main id="main" tabindex="-1">
+      <!-- 1. Interactive 3D Titanium iPhone Hero Stage -->
       <section class="hero">
-        <canvas
-          id="hero-canvas"
-          class="hero-canvas"
-          aria-hidden="true"
-        ></canvas>
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">
+              <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+              <span data-en>JustDo iOS · iPhone &amp; iPad</span>
+              <span data-zh>JustDo iOS · 独立原生 iOS 作品集</span>
+            </p>
 
-        <div class="wrap hero-inner">
-          <p class="hero-kicker">
-            <span data-en>JustDo iOS · Independent Apple App Studio</span>
-            <span data-zh>JustDo iOS · 独立原生 iOS 应用工坊</span>
-          </p>
+            <h1>
+              <span data-en>Quiet iOS apps built to live on your device.</span>
+              <span data-zh>用原生手感，做长久陪伴的 iOS 应用。</span>
+            </h1>
 
-          <h1>
-            <span class="mask-line">
-              <span data-en>Crafted native for iOS.</span>
-              <span data-zh>原生打磨，装进口袋的好工具。</span>
-            </span>
-          </h1>
-
-          <div class="hero-bottom">
             <p class="hero-lead">
               <span data-en>
-                Quiet, fast, offline-first apps built natively for iPhone and
-                iPad—keeping your books, notes, and learning strictly on your
-                device.
+                Two focused apps on the App Store today—InkReads for offline
+                reading notes and Hanlo for speaking Mandarin from day one. No
+                ads, no forced sign-up, and your data stays local.
               </span>
               <span data-zh>
-                为 iPhone 与 iPad 原生打造轻快、安静、离线优先的独立应用——把你的阅读、笔记与学习数据完完整整留在自己的设备上。
+                目前已在 App Store 上架「墨读 InkReads」与「Hanlo」两款独立应用。无广告、不强迫注册，把阅读笔记与学习进度完完整整留在你的设备上。
               </span>
             </p>
-            <div class="hero-actions">
-              <div class="cta-row">
-                <a class="btn btn-primary" href="#apps" data-magnetic>
-                  <span data-en>Explore apps</span>
-                  <span data-zh>浏览应用</span>
-                  <svg
-                    class="link-arrow"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path
-                      d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#apps" data-magnetic>
+                <span data-en>Explore the apps</span>
+                <span data-zh>体验两款作品</span>
+                <svg
+                  class="link-arrow"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn-outline" href="#policies">
+                <span data-en>Privacy &amp; Support</span>
+                <span data-zh>隐私政策与支持</span>
+              </a>
+            </div>
+
+            <!-- Interactive Hero Switcher Dock -->
+            <div
+              class="hero-dock"
+              role="group"
+              aria-label="Preview an app on iPhone"
+              data-aria-en="Preview an app on iPhone"
+              data-aria-zh="在真机中切换预览应用"
+            >
+              <button
+                class="dock-pill"
+                type="button"
+                data-stage-pick="inkreads"
+                aria-pressed="true"
+              >
+                <img src="/InkReads/assets/app-icon.png" alt="" width="32" height="32" />
+                <span class="dock-pill-text">
+                  <strong>
+                    <span data-en>InkReads</span>
+                    <span data-zh>墨读 InkReads</span>
+                  </strong>
+                  <span>v2.1.0 · Reading</span>
+                </span>
+              </button>
+
+              <button
+                class="dock-pill"
+                type="button"
+                data-stage-pick="hanlo"
+                aria-pressed="false"
+              >
+                <img
+                  src="/hanlo/assets/brand/apple-touch-icon.png"
+                  alt=""
+                  width="32"
+                  height="32"
+                />
+                <span class="dock-pill-text">
+                  <strong>Hanlo</strong>
+                  <span>v1.0 · Mandarin</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <div class="iphone-rig" id="iphone-rig">
+              <div class="iphone-frame">
+                <div class="iphone-bezel">
+                  <div class="dynamic-island" aria-hidden="true"></div>
+                  <div class="iphone-glare" aria-hidden="true"></div>
+
+                  <!-- Screen 1: Real InkReads Screenshot -->
+                  <div class="stage-screen is-active" data-stage-screen="inkreads">
+                    <img
+                      src="/InkReads/assets/home-en.webp"
+                      data-src-en="/InkReads/assets/home-en.webp"
+                      data-src-zh="/InkReads/assets/home-zh.webp"
+                      alt="InkReads iOS library and recent reading notes"
+                      data-alt-en="InkReads iOS library and recent reading notes"
+                      data-alt-zh="墨读 InkReads 首页：在读的书与最近笔记"
                     />
-                  </svg>
-                </a>
-                <a class="text-link" href="#policies">
-                  <span data-en>Support &amp; Privacy</span>
-                  <span data-zh>支持与隐私中心</span>
-                </a>
+                  </div>
+
+                  <!-- Screen 2: Interactive Hanlo Mini Live Tone Lab -->
+                  <div class="stage-screen" data-stage-screen="hanlo">
+                    <div class="hanlo-phone-ui">
+                      <div class="hanlo-phone-top">
+                        <span class="hanlo-phone-brand">
+                          <img src="/hanlo/assets/brand/logo-seal.png" alt="" width="22" height="22" />
+                          Hanlo
+                        </span>
+                        <span class="hanlo-phone-badge">100% OFFLINE</span>
+                      </div>
+
+                      <div class="hanlo-phone-scene">
+                        <img
+                          src="/hanlo/assets/scenes/scene_u01_l02.webp"
+                          alt="Hanlo Ordering Bubble Tea lesson illustration"
+                          data-alt-en="Hanlo Ordering Bubble Tea lesson illustration"
+                          data-alt-zh="Hanlo 点奶茶场景课程插画"
+                        />
+                        <div class="hanlo-phone-scene-meta">
+                          <strong>
+                            <span data-en>Ordering Bubble Tea</span>
+                            <span data-zh>点奶茶 · 实战微课</span>
+                          </strong>
+                          <span>
+                            <span data-en>Lesson 02 · 7 min · Native Audio</span>
+                            <span data-zh>第 2 课 · 7 分钟 · 内置原声</span>
+                          </span>
+                        </div>
+                      </div>
+
+                      <div class="hanlo-phone-tones">
+                        <span class="hanlo-phone-tones-label">
+                          <span data-en>Tap to hear real audio</span>
+                          <span data-zh>点击试听真实声调发音</span>
+                        </span>
+                        <div class="mini-tone-row">
+                          <button type="button" class="mini-tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u676f.mp3">bēi</button>
+                          <button type="button" class="mini-tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u8336.mp3">chá</button>
+                          <button type="button" class="mini-tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u4f60.mp3">nǐ</button>
+                          <button type="button" class="mini-tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u53bb.mp3">qù</button>
+                          <button type="button" class="mini-tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u5417.mp3">ma</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+            <p class="stage-caption">
+              <span data-en>Switch apps on the left · Move cursor to tilt</span>
+              <span data-zh>点击左侧应用图标切换真机画面 · 移动鼠标可体验 3D 倾斜</span>
+            </p>
           </div>
         </div>
       </section>
 
-      <div class="marquee-band" aria-hidden="true">
-        <div class="marquee-track">
-          <div class="marquee-group">
-            <span>JUSTDO IOS</span>
-            <span class="marquee-dot"></span>
-            <span>墨读 INKREADS</span>
-            <span class="marquee-dot"></span>
-            <span>HANLO</span>
-            <span class="marquee-dot"></span>
-            <span>NATIVE SWIFT &amp; SWIFTUI</span>
-            <span class="marquee-dot"></span>
-            <span>OFFLINE-FIRST</span>
-            <span class="marquee-dot"></span>
-            <span>ON-DEVICE PRIVACY</span>
-            <span class="marquee-dot"></span>
-          </div>
-          <div class="marquee-group">
-            <span>JUSTDO IOS</span>
-            <span class="marquee-dot"></span>
-            <span>墨读 INKREADS</span>
-            <span class="marquee-dot"></span>
-            <span>HANLO</span>
-            <span class="marquee-dot"></span>
-            <span>NATIVE SWIFT &amp; SWIFTUI</span>
-            <span class="marquee-dot"></span>
-            <span>OFFLINE-FIRST</span>
-            <span class="marquee-dot"></span>
-            <span>ON-DEVICE PRIVACY</span>
-            <span class="marquee-dot"></span>
-          </div>
-        </div>
-      </div>
-
+      <!-- 2. Bespoke Interactive Exhibits for InkReads & Hanlo -->
       <section class="section" id="apps">
         <div class="wrap">
-          <div class="section-header">
-            <p class="section-label">
-              <span data-en>01 / Apps</span>
-              <span data-zh>01 / 旗下应用</span>
-            </p>
+          <div class="section-head">
             <div>
-              <h2 class="section-title">
-                <span data-en>Shipped on the App Store</span>
-                <span data-zh>已上架 App Store 的作品</span>
-              </h2>
-              <p class="section-desc">
-                <span data-en>
-                  Focused apps built without ads, bloat, or forced accounts.
-                  Download directly from the App Store or open each product site.
-                </span>
-                <span data-zh>
-                  无广告、不臃肿、不强迫注册。直接前往 App Store 下载，或进入每款应用的专属官网查看详情。
-                </span>
+              <p class="section-label">
+                <span data-en>01 / Live on App Store</span>
+                <span data-zh>01 / 已上架作品</span>
               </p>
+              <h2 class="section-title">
+                <span data-en>Real screens. Real craft.</span>
+                <span data-zh>真机截图，真声试听</span>
+              </h2>
             </div>
+            <p class="section-desc">
+              <span data-en>
+                Every screen and audio sample below comes straight from the
+                shipped iOS apps.
+              </span>
+              <span data-zh>
+                下方所有界面截图与发音音频均直接取自已上架的真实 iOS 应用。
+              </span>
+            </p>
           </div>
 
-          <!-- Static HTML fallback (SEO + zero-JS readability); hydrated by /js/apps.js -->
-          <div class="apps-stack" id="apps-root">
-            <article class="app-showcase" id="app-inkreads" data-reveal>
-              <div class="app-visual app-visual-inkreads">
-                <span class="app-index-badge" aria-hidden="true">01</span>
-                <div class="device-composition">
+          <div class="exhibits">
+            <!-- Exhibit 1: InkReads with Real Multi-Screen Interactive Viewer -->
+            <article class="exhibit exhibit-inkreads" id="app-inkreads" data-reveal>
+              <div class="exhibit-stage">
+                <div class="shot-viewport">
                   <img
-                    class="device-shot-primary"
+                    id="inkreads-shot-img"
+                    class="shot-frame"
                     src="/InkReads/assets/home-en.webp"
                     data-src-en="/InkReads/assets/home-en.webp"
                     data-src-zh="/InkReads/assets/home-zh.webp"
-                    alt="InkReads iOS reading library screen"
-                    data-alt-en="InkReads iOS reading library screen"
-                    data-alt-zh="墨读 InkReads iPhone 书架与阅读界面"
-                    loading="lazy"
-                  />
-                  <img
-                    class="device-shot-secondary"
-                    src="/InkReads/assets/card-ink-en.webp"
-                    data-src-en="/InkReads/assets/card-ink-en.webp"
-                    data-src-zh="/InkReads/assets/card-ink-zh.webp"
-                    alt="InkReads quote card preview"
-                    data-alt-en="InkReads quote card preview"
-                    data-alt-zh="墨读 InkReads 书摘卡片预览"
+                    alt="InkReads library and recent notes"
+                    data-alt-en="InkReads library and recent notes"
+                    data-alt-zh="墨读首页：在读的书和最近的笔记"
                     loading="lazy"
                   />
                 </div>
+
+                <div
+                  class="shot-tabs"
+                  role="group"
+                  aria-label="InkReads screenshots"
+                  data-aria-en="InkReads screenshots"
+                  data-aria-zh="切换墨读实机截图"
+                >
+                  <button
+                    class="shot-tab"
+                    type="button"
+                    data-shot-tab
+                    aria-pressed="true"
+                    data-shot-en="/InkReads/assets/home-en.webp"
+                    data-shot-zh="/InkReads/assets/home-zh.webp"
+                    data-shot-alt-en="InkReads library and recent notes"
+                    data-shot-alt-zh="墨读首页：在读的书和最近的笔记"
+                  >
+                    <span data-en>Library</span><span data-zh>书架</span>
+                  </button>
+                  <button
+                    class="shot-tab"
+                    type="button"
+                    data-shot-tab
+                    aria-pressed="false"
+                    data-shot-en="/InkReads/assets/reader-en.webp"
+                    data-shot-zh="/InkReads/assets/reader-zh.webp"
+                    data-shot-alt-en="InkReads warm paper reader"
+                    data-shot-alt-zh="墨读暖纸阅读器界面"
+                  >
+                    <span data-en>Reader</span><span data-zh>阅读器</span>
+                  </button>
+                  <button
+                    class="shot-tab"
+                    type="button"
+                    data-shot-tab
+                    aria-pressed="false"
+                    data-shot-en="/InkReads/assets/card-ink-en.webp"
+                    data-shot-zh="/InkReads/assets/card-xuan-zh.webp"
+                    data-shot-alt-en="InkReads quote card export"
+                    data-shot-alt-zh="墨读宣纸书摘卡片原图"
+                  >
+                    <span data-en>Quote Card</span><span data-zh>宣纸书摘卡</span>
+                  </button>
+                  <button
+                    class="shot-tab"
+                    type="button"
+                    data-shot-tab
+                    aria-pressed="false"
+                    data-shot-en="/InkReads/assets/notebook-en.webp"
+                    data-shot-zh="/InkReads/assets/notebook-zh.webp"
+                    data-shot-alt-en="InkReads cross-book themed notebook"
+                    data-shot-alt-zh="墨读主题笔记册编辑页"
+                  >
+                    <span data-en>Notebook</span><span data-zh>笔记册</span>
+                  </button>
+                  <button
+                    class="shot-tab"
+                    type="button"
+                    data-shot-tab
+                    aria-pressed="false"
+                    data-shot-en="/InkReads/assets/stats-en.webp"
+                    data-shot-zh="/InkReads/assets/annual-zh.webp"
+                    data-shot-alt-en="InkReads reading stats and annual summary"
+                    data-shot-alt-zh="墨读 2026 阅读年报"
+                  >
+                    <span data-en>Annual</span><span data-zh>2026 年报</span>
+                  </button>
+                </div>
               </div>
-              <div class="app-panel">
+
+              <div class="exhibit-info">
                 <div>
-                  <div class="app-identity">
+                  <div class="app-head">
                     <img
-                      class="app-icon-img"
+                      class="app-icon"
                       src="/InkReads/assets/app-icon.png"
                       alt=""
-                      width="56"
-                      height="56"
+                      width="60"
+                      height="60"
                       loading="lazy"
                     />
                     <div>
-                      <div class="app-meta-line">
-                        <span class="status-live">
-                          <span data-en>Live · v2.1.0</span>
-                          <span data-zh>已上架 · v2.1.0</span>
-                        </span>
-                        <span aria-hidden="true">/</span>
+                      <div class="app-meta">
+                        <span class="app-meta-ink">v2.1.0</span>
+                        <span aria-hidden="true">·</span>
                         <span>iPhone &amp; iPad</span>
+                        <span aria-hidden="true">·</span>
+                        <span>iOS 16.6+</span>
                       </div>
-                      <h3 class="app-name">
+                      <h3>
                         <span data-en>InkReads</span>
                         <span data-zh>墨读 InkReads</span>
                       </h3>
                     </div>
                   </div>
-                  <p class="app-tagline">
-                    <span data-en>Keep what moves you from every book, stored privately on your device.</span>
-                    <span data-zh>让读过的，留在生活里。离线读书笔记与书摘卡片应用。</span>
+
+                  <p class="exhibit-quote">
+                    <span data-en>Keep what moves you from every book, right in your pocket.</span>
+                    <span data-zh>让读过的，留在生活里。</span>
                   </p>
-                  <p class="app-summary">
+                  <p class="exhibit-desc">
                     <span data-en>
-                      Read PDF, EPUB, TXT, HTML, and Markdown on iPhone and
-                      iPad. Highlight lines, write thoughts, craft paper-ink
-                      quote cards, and organize cross-book notebooks—100% local
-                      with zero account required.
+                      A calm reading notebook for paper books and digital files.
+                      Import PDF, EPUB, TXT, HTML, or Markdown, capture quotes
+                      and thoughts, turn them into paper-ink cards or printable
+                      PDF notebooks—all stored locally with zero account.
                     </span>
                     <span data-zh>
-                      在 iPhone 与 iPad 上阅读 PDF、EPUB、TXT、HTML 与 Markdown。随时摘录金句、写下想法、排成纸墨书摘卡片或编成跨书主题笔记册——全部保存在本机，无需注册。
+                      放进手机的读书笔记本：支持导入 PDF、EPUB、TXT、HTML 与 Markdown，随手摘录金句、写下想法，一键排成宣纸/墨夜书摘卡片或跨书主题笔记册。书和笔记全保存在本机，无需注册。
                     </span>
                   </p>
+
+                  <ul class="feature-list">
+                    <li>
+                      <span data-en>New in v2.1.0: Reflowable EPUB 2/3 reader &amp; on-device 2026 Reading Annual.</span>
+                      <span data-zh>2.1.0 新特性：支持无 DRM 的 EPUB 重排阅读，以及本机生成的 2026 阅读年报。</span>
+                    </li>
+                    <li>
+                      <span data-en>Paper-ink &amp; Xuan-paper quote cards with vertical layout and seal stamps.</span>
+                      <span data-zh>宣纸 / 墨夜纸墨书摘卡片模板，支持竖排、印章与落款。</span>
+                    </li>
+                    <li>
+                      <span data-en>Full local backup, Markdown export, and optional Pro iCloud snapshots.</span>
+                      <span data-zh>完整本地备份、单书导出 Markdown，Pro 可开启 iCloud 自动快照。</span>
+                    </li>
+                  </ul>
                 </div>
-                <div class="app-panel-foot">
+
+                <div class="exhibit-foot">
                   <div class="cta-row">
                     <a
-                      class="btn btn-primary"
+                      class="btn btn-inkreads"
                       href="https://apps.apple.com/cn/app/id6743938509"
                       target="_blank"
                       rel="noopener noreferrer"
                       data-magnetic
                     >
-                      <span data-en>App Store</span>
-                      <span data-zh>前往 App Store</span>
+                      <span data-en>Download on App Store</span>
+                      <span data-zh>在 App Store 下载</span>
+                      <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                        <path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
                     </a>
                     <a
                       class="btn btn-outline"
@@ -364,29 +506,18 @@
                       data-href-zh="/InkReads/"
                     >
                       <span data-en>Visit Website</span>
-                      <span data-zh>访问产品官网</span>
+                      <span data-zh>访问墨读官网</span>
                     </a>
                   </div>
-                  <div class="app-compliance-links">
-                    <a
-                      href="/InkReads/support-en.html"
-                      data-href-en="/InkReads/support-en.html"
-                      data-href-zh="/InkReads/support.html"
-                    >
+
+                  <div class="exhibit-sublinks">
+                    <a href="/InkReads/support-en.html" data-href-en="/InkReads/support-en.html" data-href-zh="/InkReads/support.html">
                       <span data-en>Support</span><span data-zh>使用帮助</span>
                     </a>
-                    <a
-                      href="/InkReads/privacy-policy-en.html"
-                      data-href-en="/InkReads/privacy-policy-en.html"
-                      data-href-zh="/InkReads/privacy-policy.html"
-                    >
+                    <a href="/InkReads/privacy-policy-en.html" data-href-en="/InkReads/privacy-policy-en.html" data-href-zh="/InkReads/privacy-policy.html">
                       <span data-en>Privacy Policy</span><span data-zh>隐私政策</span>
                     </a>
-                    <a
-                      href="/InkReads/terms-of-use-en.html"
-                      data-href-en="/InkReads/terms-of-use-en.html"
-                      data-href-zh="/InkReads/terms-of-use.html"
-                    >
+                    <a href="/InkReads/terms-of-use-en.html" data-href-en="/InkReads/terms-of-use-en.html" data-href-zh="/InkReads/terms-of-use.html">
                       <span data-en>Terms of Use</span><span data-zh>使用条款</span>
                     </a>
                   </div>
@@ -394,79 +525,136 @@
               </div>
             </article>
 
-            <article class="app-showcase app-showcase-reverse" id="app-hanlo" data-reveal>
-              <div class="app-visual app-visual-hanlo">
-                <span class="app-index-badge" aria-hidden="true">02</span>
-                <div class="artwork-frame">
+            <!-- Exhibit 2: Hanlo with Real Bundled MP3 Mandarin Tone Lab + Scenes -->
+            <article class="exhibit exhibit-hanlo" id="app-hanlo" data-reveal>
+              <div class="exhibit-stage">
+                <div class="hanlo-hero-art">
                   <img
                     src="/hanlo/assets/brand/og-hanlo.jpg"
-                    alt="Hanlo offline Mandarin learning app overview"
-                    data-alt-en="Hanlo offline Mandarin learning app overview"
+                    alt="Hanlo offline Mandarin learning app"
+                    data-alt-en="Hanlo offline Mandarin learning app"
                     data-alt-zh="Hanlo 离线中文学习应用视觉概览"
                     loading="lazy"
                   />
                 </div>
+
+                <div class="hanlo-scenes-strip" aria-hidden="true">
+                  <img src="/hanlo/assets/scenes/scene_u01_l01.webp" alt="" loading="lazy" />
+                  <img src="/hanlo/assets/scenes/scene_u01_l02.webp" alt="" loading="lazy" />
+                  <img src="/hanlo/assets/scenes/scene_u02_l01.webp" alt="" loading="lazy" />
+                  <img src="/hanlo/assets/scenes/scene_u03_l01.webp" alt="" loading="lazy" />
+                </div>
+
+                <div class="tone-lab-box">
+                  <div class="tone-lab-head">
+                    <span>
+                      <span data-en>LIVE TONE SAMPLE · CLICK TO LISTEN</span>
+                      <span data-zh>真实内置发音 · 点击试听中文五声调</span>
+                    </span>
+                    <span>MP3 · OFFLINE</span>
+                  </div>
+                  <div class="tone-buttons">
+                    <button type="button" class="tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u676f.mp3">
+                      <strong>bēi</strong>
+                      <span>1st 平 · 杯</span>
+                    </button>
+                    <button type="button" class="tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u8336.mp3">
+                      <strong>chá</strong>
+                      <span>2nd 扬 · 茶</span>
+                    </button>
+                    <button type="button" class="tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u4f60.mp3">
+                      <strong>nǐ</strong>
+                      <span>3rd 拐 · 你</span>
+                    </button>
+                    <button type="button" class="tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u53bb.mp3">
+                      <strong>qù</strong>
+                      <span>4th 降 · 去</span>
+                    </button>
+                    <button type="button" class="tone-btn" data-audio-src="/hanlo/assets/audio/hanzi_u5417.mp3">
+                      <strong>ma</strong>
+                      <span>轻 · 吗</span>
+                    </button>
+                  </div>
+                </div>
               </div>
-              <div class="app-panel">
+
+              <div class="exhibit-info">
                 <div>
-                  <div class="app-identity">
+                  <div class="app-head">
                     <img
-                      class="app-icon-img"
+                      class="app-icon"
                       src="/hanlo/assets/brand/apple-touch-icon.png"
                       alt=""
-                      width="56"
-                      height="56"
+                      width="60"
+                      height="60"
                       loading="lazy"
                     />
                     <div>
-                      <div class="app-meta-line">
-                        <span class="status-live">
-                          <span data-en>Live · Free v1</span>
-                          <span data-zh>已上架 · 免费版</span>
-                        </span>
-                        <span aria-hidden="true">/</span>
+                      <div class="app-meta">
+                        <span class="app-meta-hanlo">Free v1</span>
+                        <span aria-hidden="true">·</span>
                         <span>iPhone</span>
+                        <span aria-hidden="true">·</span>
+                        <span>100% Offline</span>
                       </div>
-                      <h3 class="app-name">
-                        <span data-en>Hanlo</span>
-                        <span data-zh>Hanlo</span>
-                      </h3>
+                      <h3>Hanlo</h3>
                     </div>
                   </div>
-                  <p class="app-tagline">
-                    <span data-en>Speak Mandarin from day one—calm, structured, and 100% offline.</span>
-                    <span data-zh>面向全球学习者的离线中文入门应用，从第一天就能开口说。</span>
+
+                  <p class="exhibit-quote">
+                    <span data-en>Speak Mandarin from day one—calm, structured, 100% offline.</span>
+                    <span data-zh>从第一天就能开口说的离线中文入门应用。</span>
                   </p>
-                  <p class="app-summary">
+                  <p class="exhibit-desc">
                     <span data-en>
-                      Built for beginners and travelers: live Tone Lab pitch
-                      curves, tactile grammar blocks, 485 stroke-guided Hanzi,
-                      bundled native audio, and 12 real-life micro-lessons with
-                      no account required.
+                      Designed for beginners and travelers who want real spoken
+                      Mandarin without gamified noise. Practice live pitch
+                      curves in Tone Lab, snap sentences together with tactile
+                      grammar blocks, and trace 485 stroke-guided Hanzi.
                     </span>
                     <span data-zh>
-                      内置实时声调曲线实验室（Tone Lab）、积木式语法拆解、485 个笔顺引导汉字、离线原声音频与 12 节真实生活微课程，无需登录即可随时学习。
+                      面向海外中文初学者与旅行者打造，摆脱烦人的打卡焦虑。通过实时声调曲线、积木式语法拆解、485 个笔顺引导汉字与 12 节真实场景微课，随时离线开口说中文。
                     </span>
                   </p>
+
+                  <ul class="feature-list">
+                    <li>
+                      <span data-en>Live Tone Lab plots your voice pitch against native standard contours.</span>
+                      <span data-zh>实时 Tone Lab 声调曲线对比，直观校正四声发音。</span>
+                    </li>
+                    <li>
+                      <span data-en>12 real-life survival &amp; HSK 1–2 micro-lessons with bundled audio.</span>
+                      <span data-zh>12 节覆盖日常点单、出行与 HSK 1–2 基础的离线微课程。</span>
+                    </li>
+                    <li>
+                      <span data-en>Free in v1, zero login walls, works anywhere without internet.</span>
+                      <span data-zh>v1 全免费，无需登录账号，飞行模式也能完整使用。</span>
+                    </li>
+                  </ul>
                 </div>
-                <div class="app-panel-foot">
+
+                <div class="exhibit-foot">
                   <div class="cta-row">
                     <a
-                      class="btn btn-primary"
+                      class="btn btn-hanlo"
                       href="https://apps.apple.com/app/id6837873922"
                       target="_blank"
                       rel="noopener noreferrer"
                       data-magnetic
                     >
-                      <span data-en>App Store</span>
-                      <span data-zh>前往 App Store</span>
+                      <span data-en>Download on App Store</span>
+                      <span data-zh>在 App Store 下载</span>
+                      <svg class="link-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                        <path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
                     </a>
                     <a class="btn btn-outline" href="/hanlo/">
                       <span data-en>Visit Website</span>
-                      <span data-zh>访问产品官网</span>
+                      <span data-zh>访问 Hanlo 官网</span>
                     </a>
                   </div>
-                  <div class="app-compliance-links">
+
+                  <div class="exhibit-sublinks">
                     <a href="/hanlo/support.html">
                       <span data-en>Support</span><span data-zh>技术支持</span>
                     </a>
@@ -481,114 +669,125 @@
         </div>
       </section>
 
-      <section class="section" id="craft">
+      <!-- 3. Apple Titanium Bento Principles -->
+      <section class="section" id="principles">
         <div class="wrap">
-          <div class="section-header">
-            <p class="section-label">
-              <span data-en>02 / Craft</span>
-              <span data-zh>02 / 原则</span>
-            </p>
-            <h2 class="section-title">
-              <span data-en>How every app is built</span>
-              <span data-zh>每一款应用的底线</span>
-            </h2>
+          <div class="section-head">
+            <div>
+              <p class="section-label">
+                <span data-en>02 / Shared Standard</span>
+                <span data-zh>02 / 共同底线</span>
+              </p>
+              <h2 class="section-title">
+                <span data-en>Built the Apple way.</span>
+                <span data-zh>每一款作品都遵守的四件事</span>
+              </h2>
+            </div>
           </div>
 
-          <div class="kinetic-list">
-            <div class="kinetic-row" data-reveal>
-              <span class="kinetic-num">01</span>
-              <h3>
-                <span data-en>Native first</span>
-                <span data-zh>坚持原生体验</span>
-              </h3>
-              <p>
-                <span data-en>
-                  Built directly for iOS with crisp typography, fluid 120Hz
-                  motion, and thoughtful iPhone &amp; iPad ergonomics.
-                </span>
-                <span data-zh>
-                  直接面向 iOS 系统深度打磨，尊重系统排版、120Hz 流畅手势与 iPhone / iPad 的每一处交互细节。
-                </span>
-              </p>
+          <div class="bento-grid">
+            <div class="bento-tile" data-reveal>
+              <span class="bento-num">01</span>
+              <div>
+                <h3>
+                  <span data-en>100% On-Device</span>
+                  <span data-zh>纯本机存储</span>
+                </h3>
+                <p>
+                  <span data-en>Your books, quotes, and progress stay on your iPhone and iPad—never locked behind an account.</span>
+                  <span data-zh>书籍、笔记与学习进度只留在你的 iPhone 与 iPad 上，不强迫注册账号。</span>
+                </p>
+              </div>
             </div>
 
-            <div class="kinetic-row" data-reveal>
-              <span class="kinetic-num">02</span>
-              <h3>
-                <span data-en>Local &amp; private</span>
-                <span data-zh>数据留在你的设备</span>
-              </h3>
-              <p>
-                <span data-en>
-                  Offline-first by default. Your books, notes, and learning
-                  progress belong on your device—no mandatory login, no ad
-                  trackers.
-                </span>
-                <span data-zh>
-                  默认离线可用。你的书籍、笔记与学习进度只属于你的设备——不强制注册账号，不植入追踪 SDK。
-                </span>
-              </p>
+            <div class="bento-tile" data-reveal>
+              <span class="bento-num">02</span>
+              <div>
+                <h3>
+                  <span data-en>Offline-First</span>
+                  <span data-zh>离线即用</span>
+                </h3>
+                <p>
+                  <span data-en>Open on a flight, train, or quiet desk. Every core feature works immediately without a network.</span>
+                  <span data-zh>无论是飞机上、地铁里还是书桌前，核心功能断网也能丝滑使用。</span>
+                </p>
+              </div>
             </div>
 
-            <div class="kinetic-row" data-reveal>
-              <span class="kinetic-num">03</span>
-              <h3>
-                <span data-en>Quiet longevity</span>
-                <span data-zh>克制而耐用的设计</span>
-              </h3>
-              <p>
-                <span data-en>
-                  No pop-up noise or feature bloat. We keep shipping steady
-                  refinements for tools you actually want to open every day.
-                </span>
-                <span data-zh>
-                  拒绝弹窗骚扰与功能堆砌，持续做细水长流的迭代，让工具配得上你的日常打开。
-                </span>
-              </p>
+            <div class="bento-tile" data-reveal>
+              <span class="bento-num">03</span>
+              <div>
+                <h3>
+                  <span data-en>Zero Ad Trackers</span>
+                  <span data-zh>无广告无追踪</span>
+                </h3>
+                <p>
+                  <span data-en>No ad banners, no behavioral SDKs, and plain-language privacy policies tailored to every app.</span>
+                  <span data-zh>无开屏广告、无行为追踪 SDK，每款应用都有独立透明的隐私政策。</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="bento-tile" data-reveal>
+              <span class="bento-num">04</span>
+              <div>
+                <h3>
+                  <span data-en>Native Swift Craft</span>
+                  <span data-zh>原生 Swift 打磨</span>
+                </h3>
+                <p>
+                  <span data-en>Designed around iOS ergonomics, tactile typography, and steady long-term updates.</span>
+                  <span data-zh>尊重 iOS 系统排版、触感反馈与暗黑模式，持续做细水长流的更新。</span>
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- 4. App Store Compliance & Support Directory -->
       <section class="section" id="policies">
         <div class="wrap">
-          <div class="section-header">
-            <p class="section-label">
-              <span data-en>03 / Directory</span>
-              <span data-zh>03 / 合规与帮助</span>
-            </p>
+          <div class="section-head">
             <div>
-              <h2 class="section-title">
-                <span data-en>Support &amp; Privacy Hub</span>
-                <span data-zh>技术支持与隐私政策索引</span>
-              </h2>
-              <p class="section-desc">
-                <span data-en>
-                  Direct links to every app’s official website, user help page,
-                  privacy policy, and terms of use.
-                </span>
-                <span data-zh>
-                  直达旗下每款应用的官网、帮助文档、隐私政策与使用条款页面。
-                </span>
+              <p class="section-label">
+                <span data-en>03 / Compliance &amp; Help</span>
+                <span data-zh>03 / 合规与支持索引</span>
               </p>
+              <h2 class="section-title">
+                <span data-en>Privacy &amp; Support Hub</span>
+                <span data-zh>隐私政策与帮助文档</span>
+              </h2>
             </div>
+            <p class="section-desc">
+              <span data-en>
+                Direct App Store links to each app’s official website, user
+                support page, privacy policy, and terms of use.
+              </span>
+              <span data-zh>
+                直达旗下所有应用的官网、使用帮助、隐私政策与使用条款。
+              </span>
+            </p>
           </div>
 
-          <div class="policy-table" id="policies-root">
+          <div class="policy-list" id="policies-root">
             <div class="policy-row" data-reveal>
-              <div class="policy-app-title">
-                <img src="/InkReads/assets/app-icon.png" alt="" width="36" height="36" loading="lazy" />
+              <div class="policy-app">
+                <img src="/InkReads/assets/app-icon.png" alt="" width="38" height="38" loading="lazy" />
                 <div>
                   <strong>
                     <span data-en>InkReads</span>
                     <span data-zh>墨读 InkReads</span>
                   </strong>
-                  <span>iPhone &amp; iPad</span>
+                  <span>iPhone &amp; iPad · v2.1.0</span>
                 </div>
               </div>
               <div class="policy-links">
                 <a href="/InkReads/index-en.html" data-href-en="/InkReads/index-en.html" data-href-zh="/InkReads/">
                   <span data-en>Official Site</span><span data-zh>产品官网</span>
+                </a>
+                <a href="https://apps.apple.com/cn/app/id6743938509" target="_blank" rel="noopener noreferrer">
+                  App Store
                 </a>
                 <a href="/InkReads/support-en.html" data-href-en="/InkReads/support-en.html" data-href-zh="/InkReads/support.html">
                   <span data-en>Support</span><span data-zh>使用帮助</span>
@@ -603,18 +802,18 @@
             </div>
 
             <div class="policy-row" data-reveal>
-              <div class="policy-app-title">
-                <img src="/hanlo/assets/brand/apple-touch-icon.png" alt="" width="36" height="36" loading="lazy" />
+              <div class="policy-app">
+                <img src="/hanlo/assets/brand/apple-touch-icon.png" alt="" width="38" height="38" loading="lazy" />
                 <div>
-                  <strong>
-                    <span data-en>Hanlo</span>
-                    <span data-zh>Hanlo</span>
-                  </strong>
-                  <span>iPhone</span>
+                  <strong>Hanlo</strong>
+                  <span>iPhone · Free v1</span>
                 </div>
               </div>
               <div class="policy-links">
                 <a href="/hanlo/"><span data-en>Official Site</span><span data-zh>产品官网</span></a>
+                <a href="https://apps.apple.com/app/id6837873922" target="_blank" rel="noopener noreferrer">
+                  App Store
+                </a>
                 <a href="/hanlo/support.html"><span data-en>Support</span><span data-zh>技术支持</span></a>
                 <a href="/hanlo/privacy.html"><span data-en>Privacy Policy</span><span data-zh>隐私政策</span></a>
               </div>
@@ -623,20 +822,21 @@
         </div>
       </section>
 
-      <section class="contact-section" id="contact" tabindex="-1">
-        <div class="wrap contact-inner">
+      <!-- 5. Direct Contact Band -->
+      <section class="contact-band" id="contact" tabindex="-1">
+        <div class="wrap contact-grid">
           <div>
             <h2>
-              <span data-en>Questions or feedback?</span>
-              <span data-zh>有建议或使用问题？</span>
+              <span data-en>Have feedback or need help?</span>
+              <span data-zh>有建议、Bug 或使用问题？</span>
             </h2>
             <p>
               <span data-en>
-                Reach out directly by email for app support, bug reports,
-                feature ideas, or privacy inquiries.
+                Write directly to the developer for support on InkReads, Hanlo,
+                or any privacy request.
               </span>
               <span data-zh>
-                无论是产品反馈、Bug 报告、功能建议还是隐私咨询，欢迎直接写信联系我们。
+                无论是墨读 InkReads、Hanlo 的使用反馈，还是隐私相关咨询，都可以直接写信给开发者。
               </span>
             </p>
             <div class="contact-email">inkreads@163.com</div>
@@ -650,21 +850,6 @@
             >
               <span data-en>Send an email</span>
               <span data-zh>发送邮件</span>
-              <svg
-                class="link-arrow"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path
-                  d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
             </a>
             <button
               class="btn btn-outline"
@@ -693,44 +878,39 @@
                 aria-hidden="true"
                 focusable="false"
               >
-                <path
-                  d="M 27 14.5 V 20 C 27 24.4 24.4 27 20 27 H 12 C 7.6 27 5 24.4 5 20 V 12 C 5 7.6 7.6 5 12 5 H 17.5"
+                <rect
+                  x="3.5"
+                  y="3.5"
+                  width="25"
+                  height="25"
+                  rx="7.5"
                   stroke="currentColor"
-                  stroke-width="2.1"
-                  stroke-linecap="round"
+                  stroke-width="2"
                 />
-                <ellipse
-                  cx="16"
-                  cy="16"
-                  rx="10.2"
-                  ry="4.2"
-                  transform="rotate(-32 16 16)"
-                  stroke="#4DA6FF"
-                  stroke-width="1.85"
+                <path
+                  fill="currentColor"
+                  d="M17.8 9.5H20V17.4C20 20.5 18.1 22.3 15 22.3C12.7 22.3 11.1 21.1 10.6 19.1L12.7 18.5C13 19.6 13.8 20.3 15 20.3C16.7 20.3 17.8 19.3 17.8 17.3V9.5Z"
                 />
-                <circle cx="16" cy="16" r="1.8" fill="currentColor" />
-                <circle cx="25.2" cy="7.2" r="2.6" fill="#00E5CC" />
+                <circle cx="12.2" cy="11.4" r="2.1" fill="#E05647" />
               </svg>
               <span>JustDo iOS</span>
             </a>
             <p class="footer-copy">
-              <span data-en>Crafted native for iOS.</span>
-              <span data-zh>为 iOS 原生打磨，克制而趁手。</span>
+              <span data-en>Quiet, offline-first native iOS apps.</span>
+              <span data-zh>原生打磨、离线优先的独立 iOS 应用。</span>
             </p>
           </div>
 
           <div class="footer-col">
-            <h4><span data-en>Apps</span><span data-zh>旗下应用</span></h4>
+            <h4><span data-en>Apps</span><span data-zh>作品</span></h4>
             <a href="/InkReads/index-en.html" data-href-en="/InkReads/index-en.html" data-href-zh="/InkReads/">
               <span data-en>InkReads</span><span data-zh>墨读 InkReads</span>
             </a>
-            <a href="/hanlo/">
-              <span data-en>Hanlo</span><span data-zh>Hanlo</span>
-            </a>
+            <a href="/hanlo/">Hanlo</a>
           </div>
 
           <div class="footer-col">
-            <h4><span data-en>Policies &amp; Support</span><span data-zh>隐私与支持</span></h4>
+            <h4><span data-en>Compliance</span><span data-zh>隐私与支持</span></h4>
             <a href="/InkReads/privacy-policy-en.html" data-href-en="/InkReads/privacy-policy-en.html" data-href-zh="/InkReads/privacy-policy.html">
               <span data-en>InkReads Privacy</span><span data-zh>墨读隐私政策</span>
             </a>
