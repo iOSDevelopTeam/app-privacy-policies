@@ -211,10 +211,9 @@ ul,ol{margin:0;padding:0}
   padding:36px 0 48px;border-top:1px solid var(--rule-strong);font-size:13px;color:var(--text3);line-height:1.7;
 }
 .seal{
-  display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:3px;
-  background:var(--seal);color:#FCFBF8;font:600 15px/1 var(--serif);margin-top:2px;
+  display:inline-block;width:26px;height:26px;border-radius:6px;
+  background:url("assets/site-icon.webp") center/cover no-repeat;margin-top:2px;
 }
-.seal::before{content:"\58A8"}
 .colophon p+p{margin-top:2px}
 .colophon nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 18px}
 .colophon nav a{color:var(--text2);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
