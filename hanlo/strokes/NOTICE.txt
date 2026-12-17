@@ -1,0 +1,30 @@
+Hanlo handwriting data
+Arphic Public License (ARPHICPL.TXT)
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+Make Me a Hanzi by Shaunak Kishore
+
+The character outlines and stroke medians come from the Arphic PL KaitiM
+GB and Arphic PL UKai fonts via Make Me a Hanzi and Hanzi Writer Data.
+https://github.com/skishore/makemeahanzi
+https://github.com/chanind/hanzi-writer-data
+
+Changes by Hanlo
+2026-11-23 to 2026-12-03 — Selected glyphs for the writing lessons,
+grouped them into hanzi_seed.json and hanzi_trad_strokes.json, retained
+the SVG outlines as strokePaths and transformed median points to strokes.
+2026-12-17 — Added missing vocabulary and lesson glyphs, including
+Traditional forms, in hanzi_vocab_strokes.json using hanzi-writer-data
+2.0.1. Added notices and collected the modified outline and median data
+from all three catalogs in hanlo-strokes.json.
+
+The coordinate transform for medians is x' = 0.06 + (x / 1024) * 0.88
+and y' = 0.06 + ((900 - y) / 1024) * 0.88, rounded to four decimals.
+
+You may copy, modify and redistribute this handwriting data under the
+Arphic Public License. The data comes without warranty. Keep the original
+license with the data. The accompanying license covers this handwriting
+data. Hanlo's independent lessons, audio and app code are separate works.
+
+Get the complete modified data and original license
+https://justdoios.top/hanlo/strokes.html

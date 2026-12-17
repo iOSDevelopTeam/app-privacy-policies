@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanlo · Stroke data and license</title>
+  <meta name="description" content="Download the complete stroke outlines and medians used in Hanlo for iPhone, with the modification notice and the original Arphic Public License." />
+  <link rel="canonical" href="https://justdoios.top/hanlo/strokes.html" />
+  <meta name="theme-color" content="#0C3B31" />
+  <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/site.css" />
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="wrap site-nav__inner">
+      <a class="brand" href="./index.html" aria-label="Hanlo home">
+        <img src="./assets/brand/logo-seal.png" width="32" height="32" alt="" />
+        <span>Hanlo</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./support.html">Support</a></li>
+          <li><a href="./privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <div class="wrap">
+      <article class="legal">
+        <h1>Stroke data and license</h1>
+        <p class="meta">Hanlo for iPhone · December 17, 2026</p>
+        <p>
+          Write uses outlines and stroke guides from
+          <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a>
+          via <a href="https://github.com/chanind/hanzi-writer-data">Hanzi Writer Data</a>.
+          The download contains all 680 glyphs used for handwriting practice,
+          including alternate Traditional forms.
+        </p>
+        <div class="card">
+          <a class="btn btn--jade" href="./strokes/hanlo-strokes.json" download>Download stroke data</a>
+          <p>JSON · 1.9 MB · Includes the modification notice and license text.</p>
+          <a href="./strokes/NOTICE.txt">Modification notice</a> ·
+          <a href="./strokes/ARPHICPL.TXT">Original Arphic Public License</a>
+        </div>
+        <h2>What changed</h2>
+        <p>
+          From November 23 to December 3, 2026, Hanlo selected characters for writing practice,
+          kept the SVG outlines and converted stroke medians to coordinates on a unit square.
+          On December 17, 2026, we added 27 more glyphs for lessons and vocabulary and combined
+          all three catalogs in the download.
+        </p>
+        <p>
+          Each entry in <code>glyphs</code> contains <code>strokePaths</code> for the
+          original outlines and <code>strokes</code> for the transformed medians.
+          The modification notice gives the coordinate formula.
+        </p>
+        <h2>Using the data</h2>
+        <p>
+          You may copy, modify and redistribute the handwriting data under the
+          <a href="./strokes/ARPHICPL.TXT">Arphic Public License</a>.
+          Keep the original license with the data. The data is provided without warranty.
+        </p>
+        <p class="footer-note">
+          © 1999 Arphic Technology Co., Ltd.<br />
+          Make Me a Hanzi by Shaunak Kishore
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <img src="./assets/brand/logo-seal.png" width="28" height="28" alt="" />
+            Hanlo
+          </div>
+          <p>Curated Mandarin for beginners and travelers. Calm practice, offline-first.</p>
+        </div>
+        <div class="footer__nav">
+          <strong>Explore</strong>
+          <a href="./index.html">Home</a>
+          <a href="./index.html#tones">Four Tones</a>
+        </div>
+        <div class="footer__nav">
+          <strong>Legal &amp; help</strong>
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./strokes.html">Stroke data &amp; license</a>
+          <a href="mailto:inkreads@163.com">inkreads@163.com</a>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Hanlo · justdoios.top/hanlo</p>
+    </div>
+  </footer>
+</body>
+</html>

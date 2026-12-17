@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hanlo · Support</title>
-  <meta name="description" content="Hanlo support: offline use, on-device microphone, Simplified/Traditional &amp; stroke order, reset local progress. Contact inkreads@163.com." />
+  <meta name="description" content="Get help with offline lessons, iCloud Sync, progress backups, local resets and handwriting practice in Hanlo for iPhone." />
   <link rel="canonical" href="https://justdoios.top/hanlo/support.html" />
   <meta name="theme-color" content="#0C3B31" />
   <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
@@ -36,12 +36,11 @@
       <article class="legal faq">
         <h1>Support</h1>
         <p class="meta">
-          Answers for App Store Connect Support URL visitors—and anyone using Hanlo offline.
+          Hanlo for iPhone · iOS 17 or later
         </p>
 
         <div class="card">
-          Hanlo is a structured Mandarin learning app for iPhone. Lessons, audio, and review
-          run on your device. Need help? Email
+          Need help with a lesson or your progress? Email
           <a href="mailto:inkreads@163.com">inkreads@163.com</a>.
         </div>
 
@@ -50,9 +49,8 @@
         <details open>
           <summary>Does Hanlo work offline?</summary>
           <p>
-            Yes. All 12 micro-lessons and bundled native-standard MP3 audio ship with the app.
-            You can study on flights and subways with no internet. Optional course-pack downloads
-            (if offered later) are for content delivery only—not for uploading your voice.
+            Yes. All 42 lessons across 12 units, along with their audio, are included.
+            You can learn, review and practice handwriting offline. iCloud Sync needs an internet connection.
           </p>
         </details>
 
@@ -67,48 +65,84 @@
         </details>
 
         <details>
-          <summary>Simplified vs Traditional Chinese — and stroke order</summary>
+          <summary>How do I practice Traditional characters?</summary>
           <p>
-            You can switch between Simplified and Traditional character <em>display</em> in Profile.
-            Hanzi Workshop stroke-order tracing currently follows the <strong>simplified</strong> form
-            even when Traditional display is on. We call this out in-app so practice stays honest.
+            Turn on <strong>Traditional Chinese</strong> in Profile and open <strong>Write</strong>.
+            When the two forms differ, Write uses the Traditional stroke guide where available.
+            If a guide is missing, you can skip that character or choose to practice the Simplified form.
+            Stroke order may differ from the standard taught in Taiwan.
+            <a href="./strokes.html">Get the stroke data and license</a>.
+          </p>
+        </details>
+
+        <details id="sync">
+          <summary>Where is my progress saved?</summary>
+          <p>
+            Hanlo stores progress on this iPhone. On a new installation, iCloud Sync is on by default
+            when iCloud is available. It uses your private iCloud database and can merge progress
+            across devices signed in to the same Apple Account.
+          </p>
+          <p>
+            In <strong>Profile → Data &amp; Progress → iCloud Sync</strong>, check the status or
+            turn sync off for this iPhone. If you use more than one device, check each one.
+            Switching sync off leaves existing iCloud data intact. For details, see the
+            <a href="./privacy.html#icloud">privacy policy</a>.
+          </p>
+        </details>
+
+        <details id="backup">
+          <summary>How do I back up or restore my progress?</summary>
+          <p>
+            Open <strong>Profile → Data &amp; Progress → Back Up Progress</strong> and save the
+            <code>.hanlo.json</code> file in a private location. It contains readable learning
+            history and settings. Keep a separate copy of any handwriting images you want to save.
+          </p>
+          <p>
+            To restore, choose <strong>Restore from Backup</strong> in the same section.
+            Back up your current progress first. Confirming replaces progress and settings
+            on this iPhone and clears unfinished lesson drafts. A successful restore turns off
+            iCloud Sync on this device. Turning it back on merges your restored progress with iCloud.
+          </p>
+        </details>
+
+        <details id="reset">
+          <summary>How do I reset progress on this iPhone?</summary>
+          <p>
+            Save a backup first. In <strong>Profile → Danger zone → Reset Local Progress</strong>,
+            confirm to clear this iPhone’s learning history, XP, streak, drafts, saved handwriting
+            and starting level. This also turns off iCloud Sync on this device.
+          </p>
+          <p>
+            Your cloud copy and other devices keep their progress. Leave sync off to start fresh
+            on this iPhone. Turning it back on can bring previous progress back.
           </p>
         </details>
 
         <details>
-          <summary>How do I reset local progress?</summary>
+          <summary>How do I slow down a dialogue?</summary>
           <p>
-            In the app, open <strong>Profile → Privacy → Reset Local Progress</strong>. This erases
-            local XP, streak, FSRS history, completed lessons, and onboarding placement on that device.
-            Because there is no cloud account, deleting the app also removes local learning state.
-          </p>
-        </details>
-
-        <details>
-          <summary>Why do I hear pre-recorded audio instead of system TTS?</summary>
-          <p>
-            Hanlo uses teacher-checked, pre-generated offline MP3s (including 0.75× and 1× dialogue
-            speeds). There is no live system text-to-speech for lesson lines.
+            Choose <strong>0.75×</strong> to hear a slower version or <strong>1×</strong> for
+            regular speed. Both audio tracks come with the app.
           </p>
         </details>
 
         <details>
           <summary>Is Hanlo free? Do I need an account?</summary>
           <p>
-            v1 is free. No account is required. There are no third-party advertising or tracking SDKs.
+            Hanlo is free. You can study without an account. Only iCloud Sync needs an Apple Account.
           </p>
         </details>
 
         <div class="contact-box" id="contact">
           <h2>Contact</h2>
           <p>
-            Product questions, TestFlight feedback, accessibility notes, or privacy requests:
+            Tell us what happened and include your Hanlo version from Profile. Please leave out personal information and backup files.
           </p>
           <p>
             <a class="btn btn--jade" href="mailto:inkreads@163.com">inkreads@163.com</a>
           </p>
           <p style="margin-top:14px;margin-bottom:0;color:var(--text-muted);font-size:0.9rem">
-            This page is the Support URL for App Store Connect. We typically reply within a few business days.
+            We typically reply within a few business days.
           </p>
         </div>
       </article>
@@ -134,6 +168,7 @@
           <strong>Legal &amp; help</strong>
           <a href="./support.html">Support</a>
           <a href="./privacy.html">Privacy Policy</a>
+          <a href="./strokes.html">Stroke data &amp; license</a>
           <a href="mailto:inkreads@163.com">inkreads@163.com</a>
         </div>
       </div>

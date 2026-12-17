@@ -6,6 +6,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -106,7 +107,7 @@ button {
   padding: 0;
 }
 
-.nav-links a {
+.nav-links a:not(.btn) {
   display: inline-flex;
   align-items: center;
   min-height: var(--touch);
@@ -119,7 +120,7 @@ button {
 }
 
 @media (min-width: 640px) {
-  .nav-links a {
+  .nav-links a:not(.btn) {
     font-size: 0.92rem;
     padding: 0 12px;
   }
@@ -131,7 +132,7 @@ button {
   .nav-links .nav-hide-sm { display: list-item; }
 }
 
-.nav-links a:hover,
+.nav-links a:not(.btn):hover,
 .nav-links a[aria-current="page"] {
   color: var(--text-ink);
   background: rgba(30, 111, 92, 0.08);
@@ -402,7 +403,7 @@ button {
 .pb-bar > i {
   display: block;
   height: 100%;
-  width: 8.3%;
+  width: calc(100% / 42);
   background: var(--bg-jade);
   border-radius: inherit;
 }
@@ -432,7 +433,11 @@ button {
   color: var(--text-muted);
 }
 
+.pb-cta:hover { color: #fff; background: var(--accent-vermilion-hover); }
+
 .pb-cta {
+  min-height: var(--touch);
+  text-decoration: none;
   margin-top: 8px;
   display: flex;
   align-items: center;
@@ -945,6 +950,8 @@ button {
   gap: 10px;
 }
 
+.unit__body[hidden] { display: none; }
+
 @media (min-width: 640px) {
   .unit__body {
     grid-template-columns: repeat(3, 1fr);
@@ -1086,6 +1093,7 @@ button {
 .page-shell .legal {
   max-width: 760px;
   margin: 0 auto;
+  overflow-wrap: anywhere;
 }
 
 .legal h1 {
@@ -1145,8 +1153,7 @@ button {
 
 .faq summary {
   min-height: var(--touch);
-  display: flex;
-  align-items: center;
+  padding-block: 10px;
   font-weight: 700;
   cursor: pointer;
   letter-spacing: -0.015em;
