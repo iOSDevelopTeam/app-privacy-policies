@@ -46,7 +46,7 @@
   }
   document.addEventListener('click', dismiss);
   document.addEventListener('focusin', dismiss);
-  window.addEventListener('pageshow', () => { picker.open = false; });
+  window.addEventListener('pageshow', event => { if (event.persisted) picker.open = false; });
   picker.addEventListener('keydown', event => {
     if (event.key === 'Escape' && picker.open) {
       picker.open = false;
@@ -83,5 +83,5 @@ if (document.querySelector('.burger')) {
       button.focus();
     }
   });
-  window.addEventListener('pageshow', () => toggleNav(false));
+  window.addEventListener('pageshow', event => { if (event.persisted) toggleNav(false); });
 }
