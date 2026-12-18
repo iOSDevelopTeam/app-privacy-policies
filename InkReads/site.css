@@ -304,3 +304,5 @@ html{scroll-padding-top:76px}
  .top summary{padding:0 11px;font-size:13px}
 }
 @media(max-width:370px){.top .brand b{font-size:18px}.top .masthead{gap:4px;width:94%}}
+
+.language-picker:lang(en) .lang { width: min(236px, calc(100vw - 80px)); white-space: nowrap; }

@@ -1807,3 +1807,5 @@ canvas {
   }
 }
 html.still,html:has(#make:target){scroll-behavior:auto}
+
+.language-picker:lang(en) .lang { width: min(236px, calc(100vw - 80px)); white-space: nowrap; }
