@@ -27,85 +27,378 @@ function headline(str) {
 const groups = [[0, 1, 2], [3], [4], [5, 6]],
   station = (i) => groups.findIndex((g) => g.includes(i));
 const selected = [0, 3, 4, 5];
+const words = [
+  [
+    '一日墨读',
+    '晨雾',
+    '白昼',
+    '暮色',
+    '月下',
+    '破晓',
+    '制作书摘',
+    '摘录',
+    '署名或书名',
+    '晨山',
+    '暮霞',
+    '夜泊',
+    '横排',
+    '竖排',
+    '宋体',
+    '黑体',
+    '钤印',
+    '保存 PNG',
+    '仅在本机制作，文字不会上传。',
+    '雨停以后，巷子里只剩下屋檐在慢慢地数时间。',
+    '雨后的渡口',
+    '暂停动效',
+    '播放动效',
+    '请输入摘录',
+    '已生成图片',
+    '重置',
+    '下载失败，请重试',
+    '墨',
+  ],
+  [
+    '一日墨讀',
+    '晨霧',
+    '白晝',
+    '暮色',
+    '月下',
+    '破曉',
+    '製作書摘',
+    '摘錄',
+    '署名或書名',
+    '晨山',
+    '暮霞',
+    '夜泊',
+    '橫排',
+    '直排',
+    '明體',
+    '黑體',
+    '蓋章',
+    '儲存 PNG',
+    '僅在此裝置製作，文字不會上傳。',
+    '雨停以後，巷子裡只剩下屋簷在慢慢地數時間。',
+    '雨後的渡口',
+    '暫停動效',
+    '播放動效',
+    '請輸入摘錄',
+    '已產生圖片',
+    '重設',
+    '下載失敗，請重試',
+    '墨',
+  ],
+  [
+    'A day with InkReads',
+    'Dawn',
+    'Daylight',
+    'Dusk',
+    'Moonlight',
+    'First light',
+    'Make a card',
+    'Passage',
+    'Author or title',
+    'Mist',
+    'Sunset',
+    'Night',
+    'Portrait',
+    'Landscape',
+    'Serif',
+    'Sans',
+    'Seal',
+    'Save PNG',
+    'Your text stays on this device.',
+    'After the rain, only the eaves kept counting the seconds.',
+    'After the Rain',
+    'Pause motion',
+    'Play motion',
+    'Enter a passage',
+    'Image created',
+    'Reset',
+    'Download failed. Try again.',
+    '墨',
+  ],
+  [
+    '墨読の一日',
+    '朝霧',
+    '昼下がり',
+    '夕暮れ',
+    '月明かり',
+    '夜明け',
+    'カードを作る',
+    '引用文',
+    '著者名・書名',
+    '朝の山',
+    '夕焼け',
+    '夜の舟',
+    '横書き',
+    '縦書き',
+    '明朝体',
+    'ゴシック体',
+    '落款',
+    'PNG を保存',
+    '入力した内容は端末の外に送信されません。',
+    '雨がやむと、軒先のしずくだけが時を刻んでいた。',
+    '雨上がりの渡し場',
+    '動きを止める',
+    '動きを再生',
+    '引用文を入力してください',
+    '画像を作成しました',
+    'リセット',
+    '保存できませんでした。もう一度お試しください。',
+    '墨',
+  ],
+];
+const w = (i) => words[lang][i],
+  inkImage = new Image();
+inkImage.src = 'assets/hills.webp';
+const observer = new IntersectionObserver((entries) =>
+  entries.forEach((e) => e.target.classList.toggle('sleep', !e.isIntersecting)),
+);
 function mountains(id) {
-  let seed = 180;
-  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  let svg =
-    '<svg class="scape" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="grain' +
-    id +
-    '"><feTurbulence baseFrequency=".46" numOctaves="3" stitchTiles="stitch"/></filter><linearGradient id="mist' +
-    id +
-    '" x2="0" y2="1"><stop offset="0" stop-color="#f7f5ed" stop-opacity="0"/><stop offset=".87" stop-color="#f7f5ed" stop-opacity=".72"/></linearGradient><linearGradient id="lake' +
-    id +
-    '" x2="0" y2="1"><stop stop-color="#ccdcd1"/><stop offset="1" stop-color="#f5f2e6"/></linearGradient></defs><circle class="sun" cx="1090" cy="161" r="39" fill="#d57d5b"/>';
-  ['#dce2d8', '#c1cec1', '#9eafa3', '#819b90', '#486f65', '#214e46'].forEach(
-    (c, i) => {
-      let d = 'M0 500',
-        v = 0;
-      for (let x = 0; x <= 1440; x += 3) {
-        v = 0.91 * v + (rand() - 0.5) * 7;
-        let y =
-          315 +
-          i * 31 -
-          Math.pow(Math.abs(x - 720) / 720, 0.85) * (225 - i * 5) +
-          (Math.sin(x / 66 + i * 3) * 34 + Math.sin(x / 28 + i) * 13 + v) *
-            (Math.abs(x - 720) / 740 + 0.21);
-        d += 'L' + x + ' ' + Math.round(y);
-      }
-      svg += '<path fill="' + c + '" d="' + d + 'L1440 500Z"/>';
-      if (i < 5)
-        svg +=
-          '<rect y="' +
-          (156 + i * 34) +
-          '" width="1440" height="194" fill="url(#mist' +
-          id +
-          ')"/>';
-    },
-  );
-  svg +=
-    '<path fill="url(#lake' +
-    id +
-    ')" d="M0 392 Q400 369 700 367T1440 385V500H0Z"/>';
-  for (let i = 0; i < 135; i++) {
-    let x = rand() * 1440,
-      y = 375 + rand() * 125;
-    svg +=
-      '<path stroke="#63877e" opacity=".22" d="M' +
-      x +
-      ' ' +
-      y +
-      'h' +
-      rand() * 95 +
-      '"/>';
-  }
-  for (let i = 0; i < 55; i++) {
-    let w = rand() * 70;
-    svg +=
-      '<path stroke="#fff6df" stroke-width="1.7" opacity=".72" d="M' +
-      (1080 - w / 2 + rand() * 76 - 38) +
-      ' ' +
-      (382 + rand() * 104) +
-      'h' +
-      w +
-      '"/>';
-  }
-  for (let i = 0; i < 5; i++)
-    svg +=
-      '<path d="M0 0q8 -2 14 5q6 -9 16 -8" transform="translate(' +
-      (274 + i * 37) +
-      ' ' +
-      (172 + Math.sin(i * 1.3) * 19) +
-      ') scale(' +
-      (rand() * 0.45 + 0.4) +
-      ')" fill="none" stroke="#34534a" stroke-width="2"/>';
-  return (
-    svg +
-    '<g fill="#1a4037" transform="translate(765,414)"><path d="M-58 -4Q0 4 60 -5L44 5H-43Z M0 -10V-82Q50 -33 38 -11Z M-4 -10V-62L-28 -10Z"/><path d="M0 -5V-88" stroke="#1a4037" stroke-width="2"/><path stroke="#38564c" opacity=".4" d="M-38 11h78M-24 16h51M-28 20h31M-14 25h36M-11 30h14M-8 37h26M-10 44h18"/></g><rect width="1440" height="500" opacity=".067" filter="url(#grain' +
-    id +
-    ')"/></svg>'
-  );
+  return `<div aria-hidden="true" class="vista"><div class="range"></div><i class="disc"></i><div class="fog"></div>
+<svg class="birds" viewBox="0 0 134 58"><defs><path id="wing${id}" d="M0 0Q11 1 14 8Q19 1 30 4Q20 4 14 12Q9 4 0 0"/></defs><use href="#wing${id}" x="10" y="22"/><use href="#wing${id}" transform="translate(47 7) scale(.78)"/><use href="#wing${id}" transform="translate(87 0) scale(.5)"/><use href="#wing${id}" transform="translate(59 40) scale(.4)"/></svg>
+<i class="boatRipple"></i><svg class="boat" viewBox="0 0 176 96" fill="#193735"><path d="M5 58Q74 71 163 54L144 67Q94 73 31 69Z M66 63Q69 44 85 44H112Q125 49 124 62Z M40 61L43 37L51 35L56 59L49 58L49 64Z M34 37L47 30L59 36Z"/><path stroke="#193735" stroke-width="2" d="M43 40L11 76M79 60V9"/><path fill="#ac4329" d="M79 9L108 15L79 19Z"/><path opacity=".36" d="M2 73H161L54 76L144 80L63 82L116 86L29 84L76 80Z"/></svg>
+</div>`;
 }
-
+let paused = false;
+function pause() {
+  paused = !paused;
+  document.documentElement.classList.toggle('still', paused);
+  motionButton();
+  queue();
+}
+function motionButton() {
+  observer.disconnect();
+  all('.vista').forEach((v) => observer.observe(v));
+  let b = $('.motion');
+  b.textContent = paused ? '▶' : 'Ⅱ';
+  b.title = b.ariaLabel = w(paused ? 22 : 21);
+}
+function drift() {
+  let y = scrollY,
+    h = innerHeight;
+  if (y > h * 2) return;
+  let f = reduce.matches || paused ? 0 : Math.min(y / h, 1);
+  $('.hero .vista').style.transform = 'translateY(' + f * 13 + '%)';
+  $('.hero .birds').style.translate = f * 150 + 'px ' + -f * 80 + 'px';
+}
+addEventListener('pointermove', (e) => {
+  if (
+    e.pointerType === 'mouse' &&
+    !paused &&
+    !reduce.matches &&
+    scrollY < innerHeight
+  )
+    $('.hero .range').style.translate =
+      (0.5 - e.clientX / innerWidth) * 20 + 'px 0';
+});
+let draft = null,
+  by = null,
+  paper = 0,
+  layout = 0,
+  font = 0,
+  stamp = true;
+function editor() {
+  const set = (start, n, current) =>
+    `<div class="opts">${Array.from({ length: n }, (_, i) => `<button aria-pressed="${current === i}" onclick="choose(${start},${i})">${w(start + i)}</button>`).join('')}</div>`;
+  return `<section id="make"><div class="wrap bench"><div class="print"><canvas aria-label="${w(6)}" role="img"></canvas></div><div class="edit"><div class="num">21:00　 /　${w(4)}</div><h2>${w(6)}</h2>
+ <label>${w(7)} <output></output><textarea maxlength="96" rows="3"></textarea></label><label>${w(8)}<input maxlength="32"></label>
+ ${set(9, 3, paper)}<div class="optsRow">${set(12, 2, layout)}${set(14, 2, font)}<button id="stamp" aria-pressed="${stamp}" onclick="choose(16,0)">${w(16)}</button></div>
+ <div class="saveLine"><button id="save" onclick="save()">↓　${w(17)}</button><button onclick="resetCard()">${w(25)}</button></div><small role="status">${w(18)}</small></div></div></section>`;
+}
+function resetCard() {
+  draft = by = null;
+  paper = layout = font = 0;
+  stamp = true;
+  initCard();
+}
+function choose(n, i) {
+  if (n === 9) paper = i;
+  if (n === 12) layout = i;
+  if (n === 14) font = i;
+  if (n === 16) stamp = !stamp;
+  draw();
+  if (!reduce.matches && !paused)
+    $('canvas').animate(
+      n === 16
+        ? [{ scale: 1.025 }, { scale: 1 }]
+        : [
+            { transform: 'perspective(900px) rotateY(8deg)' },
+            { transform: 'none' },
+          ],
+      { duration: 300 },
+    );
+}
+function initCard() {
+  let q = $('textarea'),
+    a = $('.edit input'),
+    c = $('canvas');
+  q.value = draft ?? w(19);
+  a.value = by ?? w(20);
+  q.oninput = () => {
+    draft = q.value;
+    draw();
+  };
+  a.oninput = () => {
+    by = a.value;
+    draw();
+  };
+  swipe(c, (d) => choose(9, (paper + d + 3) % 3));
+  c.onpointermove = (e) => {
+    if (e.pointerType === 'mouse' && !reduce.matches && !paused)
+      c.style.transform =
+        'perspective(900px) rotateY(' +
+        8 * (e.offsetX / c.clientWidth - 0.5) +
+        'deg)';
+  };
+  c.onpointerleave = () => (c.style.transform = '');
+  draw();
+  inkImage
+    .decode()
+    .then(draw)
+    .catch(() => {
+      if (!inkImage.naturalWidth) $('.edit small').textContent = w(26);
+    });
+}
+function draw() {
+  const c = $('canvas'),
+    a = c.getContext('2d'),
+    q = $('textarea').value.trim(),
+    s = $('.edit input').value.trim(),
+    wide = lang === 2 && layout,
+    vertical = lang !== 2 && layout;
+  const W = (c.width = wide ? 1350 : 1080),
+    H = (c.height = wide ? 1080 : 1350);
+  $('.edit output').value = $('textarea').value.length + ' / 96';
+  const tooMany = q.split(/\n/).length > 12;
+  $('#save').disabled = !q || tooMany || !inkImage.naturalWidth;
+  $('.edit small').textContent = tooMany
+    ? [
+        '请减少换行，最多 12 行。',
+        '請減少換行，最多 12 行。',
+        'Use up to 12 lines.',
+        '12 行以内で入力してください。',
+      ][lang]
+    : w(q ? 18 : 23);
+  $('textarea').setAttribute('aria-invalid', tooMany);
+  $('.edit output').style.color = tooMany ? '#ffb398' : 'inherit';
+  if (tooMany) $('.edit output').value = $('.edit small').textContent;
+  all('.opts').forEach((g, j) =>
+    [...g.children].forEach((b, i) =>
+      b.setAttribute('aria-pressed', i === [paper, layout, font][j]),
+    ),
+  );
+  $('#stamp').setAttribute('aria-pressed', stamp);
+  const fg = paper === 2 ? '#f8ebc8' : '#213e33',
+    bg = ['#f8f5ea', '#ffe6cd', '#123931'][paper];
+  a.fillStyle = bg;
+  a.fillRect(0, 0, W, H);
+  if (inkImage.naturalWidth) {
+    a.drawImage(inkImage, 0, H - 540, W, 540);
+    const fade = a.createLinearGradient(0, H - 540, 0, H);
+    fade.addColorStop(0, bg);
+    fade.addColorStop(0.52, bg + ['66', '63', '98'][paper]);
+    fade.addColorStop(1, bg + '33');
+    a.fillStyle = fade;
+    a.fillRect(0, H - 540, W, 540);
+  }
+  a.strokeStyle = fg + '66';
+  a.lineWidth = 2;
+  a.strokeRect(38, 38, W - 76, H - 76);
+  a.fillStyle = ['#c85834', '#db572c', '#ffedb8'][paper];
+  a.beginPath();
+  a.arc(W * 0.71, H - 294, 52, 0, 7);
+  a.fill();
+  const family = font
+    ? 'system-ui,sans-serif'
+    : '"Songti SC","Hiragino Mincho ProN",Georgia,serif';
+  a.fillStyle = fg;
+  a.textBaseline = 'middle';
+  a.font = '32px Georgia';
+  a.fillText('InkReads', 94, 112);
+  if (stamp) {
+    a.fillStyle = '#af3926';
+    a.fillRect(W - 168, 80, 78, 78);
+    a.font = '54px serif';
+    a.fillStyle = '#fff2d5';
+    a.fillText(w(27), W - 155, 121);
+  }
+  a.fillStyle = fg;
+  let size = 78,
+    lines,
+    space = H - 600;
+  for (; size >= 14; size -= 2) {
+    a.font = size + 'px ' + family;
+    lines = [];
+    for (const para of (q.split(/\n/).length > 12
+      ? q.replace(/\n+/g, ' ')
+      : q
+    ).split(/\n/)) {
+      let row = '';
+      if (!vertical && lang < 2 && q === w(19) && size === 78) {
+        lines.push(q.slice(0, 11), q.slice(11));
+        continue;
+      }
+      for (let token of para.match(/[a-zA-Z0-9]{1,12}|./gu) || []) {
+        if (vertical) {
+          for (const ch of token) {
+            if (Array.from(row).length * size * 1.18 + size > space) {
+              lines.push(row);
+              row = '';
+            }
+            row += ch;
+          }
+        } else {
+          if (a.measureText(row + token).width > W - 220) {
+            lines.push(row);
+            row = '';
+          }
+          row += row ? token : token.trimStart();
+        }
+      }
+      lines.push(row);
+    }
+    if (lines.length * size * 1.52 < (vertical ? W - 210 : space)) break;
+  }
+  if (size < 14) {
+    lines = lines.filter((x) => x.trim());
+    size = 14;
+  }
+  a.textAlign = 'center';
+  lines.forEach((line, j) => {
+    let off = (j - (lines.length - 1) / 2) * size * 1.52;
+    if (vertical)
+      Array.from(line).forEach((ch, i) =>
+        a.fillText(
+          { '，': '︐', '。': '︒', '、': '︑', '！': '︕', '？': '︖' }[ch] ||
+            ch,
+          W / 2 - off,
+          228 + i * size * 1.18,
+        ),
+      );
+    else a.fillText(line, W / 2, 195 + space / 2 + off, W - 180);
+  });
+  a.font = '34px ' + family;
+  a.fillText(s ? '—  ' + s : '', W / 2, H - 365, W - 210);
+}
+function save() {
+  if ($('#save').disabled) return;
+  let c = $('canvas'),
+    msg = $('.edit small');
+  c.toBlob((b) => {
+    if (!b) {
+      msg.textContent = w(26);
+      return;
+    }
+    let link = document.createElement('a');
+    link.href = URL.createObjectURL(b);
+    link.download = 'InkReads-' + (lang === 0 ? 'zh-Hans' : locale) + '.png';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+    msg.textContent = w(24);
+  });
+}
 function enlarge(image) {
   $('dialog img').src = image.src;
   $('dialog img').alt = image.alt;
@@ -167,11 +460,12 @@ function select(i) {
   const t = tr(),
     k = station(i);
   selected[k] = i;
+  $('#read').dataset.phase = k;
   all('.chapters button').forEach((b, j) =>
     b.setAttribute('aria-pressed', j === k),
   );
   $('.story .num').textContent =
-    '0' + (k + 1) + ' / 04　' + all('.chapters button')[k].textContent;
+    ['09:00', '12:00', '14:30', '16:30'][k] + '　 /　' + w(2);
   $('.story h2').innerHTML = headline(t.steps[i][0]);
   $('.story p').textContent = t.steps[i][1];
   all('.subtabs button').forEach((b, n) => {
@@ -198,33 +492,20 @@ function update() {
     );
     if (next !== station(step)) select(selected[next]);
   }
-  if (!reduce.matches) {
-    const dy = Math.min(scrollY, innerHeight);
-    $('.hero .scape').style.translate = '0 ' + dy * 0.11 + 'px';
-    $('.hero .scape g').style.translate = dy * 0.07 + 'px 0';
-  }
-}
-function fitSun() {
-  all('.scape').forEach((svg) => {
-    const sun = svg.querySelector('.sun'),
-      r = svg.getBoundingClientRect();
-    const ratio = (r.height * 2.88) / r.width;
-    sun.setAttribute(
-      'transform',
-      'translate(1090 161) scale(' +
-        Math.min(1, ratio) +
-        ' ' +
-        Math.min(1, 1 / ratio) +
-        ') translate(-1090 -161)',
-    );
-  });
+  drift();
+  const p =
+    reduce.matches || paused
+      ? 0
+      : Math.min(1, Math.max(0, (r.top - h) / (innerHeight * 0.62)));
+  $('.leaf').style.transform = 'rotateY(' + -165 * (1 - p) + 'deg)';
+  $('.phone').style.transform =
+    'perspective(1100px) rotateY(' + -24 * p + 'deg) rotateZ(' + p * 5 + 'deg)';
 }
 function queue() {
   if (!frame) frame = requestAnimationFrame(update);
 }
 addEventListener('scroll', queue, { passive: true });
 addEventListener('resize', () => {
-  fitSun();
   queue();
 });
 document.addEventListener('keydown', (e) => {
@@ -247,7 +528,25 @@ select(Number.isInteger(initial) && initial >= 0 && initial < 7 ? initial : 0);
 turn(
   [1, 2].includes(Number(params.get('card'))) ? Number(params.get('card')) : 0,
 );
-fitSun();
+// Carry edits only across an explicit language change in this tab.
+const draftKey = 'inkreads-card-v3';
+try {
+  const saved = JSON.parse(sessionStorage.getItem(draftKey));
+  sessionStorage.removeItem(draftKey);
+  if (
+    saved &&
+    saved.path === location.pathname &&
+    Date.now() - saved.at < 15000
+  ) {
+    ({ draft, by, paper, layout, font, stamp, paused } = saved);
+    document.documentElement.classList.toggle('still', paused);
+  }
+} catch {}
+$('#features').insertAdjacentHTML('beforebegin', editor());
+initCard();
+motionButton();
+update();
+reduce.addEventListener('change', queue);
 function restoreTour() {
   if (
     location.hash === '#read' &&
@@ -288,7 +587,27 @@ picker.addEventListener('toggle', () => {
 picker.addEventListener(
   'click',
   (e) => {
-    if (e.target.closest('a')) syncLinks();
+    const link = e.target.closest('a');
+    if (link) {
+      syncLinks();
+      if (!e.metaKey && !e.ctrlKey && !e.shiftKey)
+        try {
+          sessionStorage.setItem(
+            draftKey,
+            JSON.stringify({
+              draft,
+              by,
+              paper,
+              layout,
+              font,
+              stamp,
+              paused,
+              path: new URL(link.href).pathname,
+              at: Date.now(),
+            }),
+          );
+        } catch {}
+    }
   },
   true,
 );
