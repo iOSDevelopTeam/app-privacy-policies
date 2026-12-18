@@ -15,26 +15,35 @@
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/support.html">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="site.css">
-  <script src="language.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=2205">
+  <script src="language.js?v=2205" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-<header class="wrap masthead">
+<header class="top"><div class="wrap masthead">
   <a class="brand" href="index-ja.html" aria-label="墨読ホーム"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>墨読</b><span>InkReads</span></a>
-  <nav aria-label="メインナビゲーション">
+  <nav id="navigation" aria-label="メインナビゲーション">
     <a href="index-ja.html">ホーム</a>
     <a href="support-ja.html" aria-current="page">ヘルプ</a>
     <a href="privacy-policy-ja.html">プライバシー</a>
     <a href="terms-of-use-ja.html">利用規約</a>
+  </nav>
+  <details class="language-picker">
+    <summary aria-label="言語 · 日本語">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+        <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+      </svg>
+      日本語
+    </summary>
     <div class="lang" role="group" aria-label="言語">
       <a href="support.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
       <a href="support-zh-hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
       <a href="support-en.html" lang="en" hreflang="en">English</a>
       <a href="support-ja.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
     </div>
-  </nav>
-</header>
+  </details>
+  <button class="burger" aria-label="ナビゲーション" aria-controls="navigation" aria-expanded="false" onclick="toggleNav(this.getAttribute('aria-expanded') !== 'true')">☰</button>
+</div></header>
 
 <main id="main">
   <div class="wrap page-head">
