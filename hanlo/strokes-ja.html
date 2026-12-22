@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanlo · 筆順データとライセンス</title>
+  <meta name="description" content="iPhone版Hanloで使用している漢字の字形アウトラインと筆順中心線データ、改変通知、およびオリジナルのArphic Public Licenseをダウンロードできます。" />
+  <link rel="canonical" href="https://justdoios.top/hanlo/strokes-ja.html" />
+  <link rel="alternate" hreflang="en" href="https://justdoios.top/hanlo/strokes.html" />
+  <link rel="alternate" hreflang="ja" href="https://justdoios.top/hanlo/strokes-ja.html" />
+  <link rel="alternate" hreflang="x-default" href="https://justdoios.top/hanlo/strokes.html" />
+  <meta name="theme-color" content="#0C3B31" />
+  <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/site.css" />
+</head>
+<body>
+  <a class="sr-only" href="#main">本文へスキップ</a>
+
+  <header class="site-nav">
+    <div class="wrap site-nav__inner">
+      <a class="brand" href="./index-ja.html" aria-label="Hanlo ホーム">
+        <img src="./assets/brand/logo-seal.png" width="32" height="32" alt="" />
+        <span>Hanlo</span>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links">
+          <li><a href="./index-ja.html">ホーム</a></li>
+          <li><a href="./support-ja.html">サポート</a></li>
+          <li><a href="./privacy-ja.html">プライバシー</a></li>
+          <li class="nav-lang">
+            <details class="language-picker notranslate" translate="no">
+              <summary aria-label="言語 · 日本語">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+                </svg>
+                <span>日本語</span>
+              </summary>
+              <div class="lang" role="group" aria-label="言語">
+                <a href="./strokes.html" hreflang="en">English</a>
+                <a href="./strokes-ja.html" hreflang="ja" aria-current="page">日本語</a>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <div class="wrap">
+      <article class="legal">
+        <h1>筆順データとライセンス</h1>
+        <p class="meta">iPhone版 Hanlo · 2026年12月17日</p>
+        <p>
+          <strong>書く</strong>タブでは、<a href="https://github.com/chanind/hanzi-writer-data">Hanzi Writer Data</a> 経由で
+          <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a> のアウトラインと筆順ガイドを使用しています。
+          ダウンロードファイルには、繁体字の別字形を含め手書き練習で使用している全680字形を収録しています。
+        </p>
+        <div class="card">
+          <a class="btn btn--jade" href="./strokes/hanlo-strokes.json" download>筆順データをダウンロード</a>
+          <p>JSON · 1.9 MB · 改変通知とライセンス本文を含みます。</p>
+          <a href="./strokes/NOTICE.txt">改変通知（NOTICE.txt）</a> ·
+          <a href="./strokes/ARPHICPL.TXT">オリジナル Arphic Public License</a>
+        </div>
+        <h2>改変内容</h2>
+        <p>
+          2026年11月23日〜12月3日にかけて、Hanloは書き取り練習用の漢字を選定し、SVGアウトラインを保持したまま筆順中心線を単位正方形の座標へ正規化しました。
+          2026年12月17日にはレッスン・語彙用の27字形を追加し、3つのカタログを1つのダウンロードファイルに統合しました。
+        </p>
+        <p>
+          <code>glyphs</code> の各項目には、元のアウトラインである <code>strokePaths</code> と、変換後の中心線である <code>strokes</code> が含まれます。座標変換式は改変通知に記載しています。
+        </p>
+        <h2>データの利用条件</h2>
+        <p>
+          本手書きデータは <a href="./strokes/ARPHICPL.TXT">Arphic Public License</a> の条件のもとで複製・改変・再配布できます。
+          再配布時はオリジナルのライセンスを同梱してください。データは無保証で提供されます。
+        </p>
+        <p class="footer-note">
+          © 1999 Arphic Technology Co., Ltd.<br />
+          Make Me a Hanzi by Shaunak Kishore
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <img src="./assets/brand/logo-seal.png" width="28" height="28" alt="" />
+            Hanlo
+          </div>
+          <p>初心者と旅行者のための中国語学習。落ち着いた練習を、オフラインで。</p>
+        </div>
+        <div class="footer__nav">
+          <strong>メニュー</strong>
+          <a href="./index-ja.html">ホーム</a>
+          <a href="./index-ja.html#tones">四声</a>
+        </div>
+        <div class="footer__nav">
+          <strong>サポートと法務</strong>
+          <a href="./support-ja.html">サポート</a>
+          <a href="./privacy-ja.html">プライバシーポリシー</a>
+          <a href="./strokes-ja.html">筆順データとライセンス</a>
+          <a href="mailto:inkreads@163.com">inkreads@163.com</a>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Hanlo · justdoios.top/hanlo</p>
+    </div>
+  </footer>
+  <script src="./scripts/language.js" defer></script>
+</body>
+</html>

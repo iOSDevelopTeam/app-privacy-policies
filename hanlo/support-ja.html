@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanlo · サポート</title>
+  <meta name="description" content="iPhone版Hanloのオフラインレッスン、iCloud同期、進捗のバックアップと復元、ローカルリセット、漢字練習に関するヘルプ。" />
+  <link rel="canonical" href="https://justdoios.top/hanlo/support-ja.html" />
+  <link rel="alternate" hreflang="en" href="https://justdoios.top/hanlo/support.html" />
+  <link rel="alternate" hreflang="ja" href="https://justdoios.top/hanlo/support-ja.html" />
+  <link rel="alternate" hreflang="x-default" href="https://justdoios.top/hanlo/support.html" />
+  <meta name="theme-color" content="#0C3B31" />
+  <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/site.css" />
+</head>
+<body>
+  <a class="sr-only" href="#main">本文へスキップ</a>
+
+  <header class="site-nav">
+    <div class="wrap site-nav__inner">
+      <a class="brand" href="./index-ja.html" aria-label="Hanlo ホーム">
+        <img src="./assets/brand/logo-seal.png" width="32" height="32" alt="" />
+        <span>Hanlo</span>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links">
+          <li><a href="./index-ja.html">ホーム</a></li>
+          <li><a href="./support-ja.html" aria-current="page">サポート</a></li>
+          <li><a href="./privacy-ja.html">プライバシー</a></li>
+          <li class="nav-lang">
+            <details class="language-picker notranslate" translate="no">
+              <summary aria-label="言語 · 日本語">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+                </svg>
+                <span>日本語</span>
+              </summary>
+              <div class="lang" role="group" aria-label="言語">
+                <a href="./support.html" hreflang="en">English</a>
+                <a href="./support-ja.html" hreflang="ja" aria-current="page">日本語</a>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <div class="wrap">
+      <article class="legal faq">
+        <h1>サポート</h1>
+        <p class="meta">
+          iPhone版 Hanlo · iOS 17 以降
+        </p>
+
+        <div class="card">
+          レッスンや学習進捗でお困りの場合は
+          <a href="mailto:inkreads@163.com">inkreads@163.com</a> までメールでご連絡ください。
+        </div>
+
+        <h2>よくある質問</h2>
+
+        <details open>
+          <summary>オフラインで使えますか？</summary>
+          <p>
+            はい。12ユニット・全42レッスンと音声はすべてアプリに含まれています。
+            レッスン、復習、漢字の書き取りはオフラインで完結します。iCloud同期を使う場合のみインターネット接続が必要です。
+          </p>
+        </details>
+
+        <details>
+          <summary>マイクの録音はアップロードされますか？</summary>
+          <p>
+            いいえ。声調ラボや音読練習のピッチ推定はiPhone内で行われます。
+            音声データは端末のメモリ内のみにとどまり、Hanloのサーバーや外部の音声APIへ送信されることはありません。
+            iOSの「設定」でマイク権限をオフにしても、リスニングと読み書きの練習は利用できます。詳しくは
+            <a href="./privacy-ja.html">プライバシーポリシー</a>をご覧ください。
+          </p>
+        </details>
+
+        <details>
+          <summary>繁体字の書き取り練習はどうすればできますか？</summary>
+          <p>
+            <strong>プロフィール</strong>で<strong>繁体字</strong>をオンにして<strong>書く</strong>タブを開いてください。
+            簡体字と字形が異なる漢字では、対応する繁体字の筆順ガイドが使われます。
+            ガイドが未収録の字はスキップするか、簡体字で練習できます。なお、筆順は台湾の標準と一部異なる場合があります。
+            <a href="./strokes-ja.html">筆順データとライセンスを見る</a>。
+          </p>
+        </details>
+
+        <details id="sync">
+          <summary>学習の進捗はどこに保存されますか？</summary>
+          <p>
+            Hanloは学習進捗をこのiPhoneに保存します。新規インストール時にiCloudが利用可能な場合、初期設定でiCloud同期がオンになります。
+            データはご自身のプライベートなiCloudデータベースに保存され、同じApple Accountでサインインしている端末間で統合されます。
+          </p>
+          <p>
+            <strong>プロフィール → データと進捗 → iCloud同期</strong>で同期状態の確認やオフへの切り替えができます。
+            複数台でお使いの場合は端末ごとにご確認ください。同期をオフにしても、既存のiCloudデータはそのまま残ります。詳しくは
+            <a href="./privacy-ja.html#icloud">プライバシーポリシー</a>をご覧ください。
+          </p>
+        </details>
+
+        <details id="backup">
+          <summary>進捗をバックアップ・復元するには？</summary>
+          <p>
+            <strong>プロフィール → データと進捗 → 進捗をバックアップ</strong>から、
+            <code>.hanlo.json</code> ファイルを安全な場所へ保存してください。ファイルには学習履歴と設定が読み取り可能な形式で含まれます。保存した手書き画像は別途控えてください。
+          </p>
+          <p>
+            復元する場合は同じ項目から<strong>バックアップから復元</strong>を選びます。先に現在の進捗をバックアップすることをおすすめします。
+            復元を実行するとこのiPhoneの進捗と設定が置き換わり、途中のレッスン下書きは消去されます。
+            復元が完了するとこの端末のiCloud同期は自動的にオフになります。再度オンにすると、復元した進捗がiCloudと統合されます。
+          </p>
+        </details>
+
+        <details id="reset">
+          <summary>このiPhoneの進捗をリセットするには？</summary>
+          <p>
+            必要に応じて先にバックアップを保存してください。<strong>プロフィール → 危険な操作 → この端末の進捗をリセット</strong>を確定すると、
+            このiPhone上の学習履歴、XP、連続日数、下書き、保存した手書き画像、開始レベルが消去され、この端末のiCloud同期もオフになります。
+          </p>
+          <p>
+            iCloud上のコピーや他の端末の進捗はそのまま残ります。このiPhoneで最初からやり直す場合は同期をオフのままにしてください。再びオンにすると以前の進捗が戻ることがあります。
+          </p>
+        </details>
+
+        <details>
+          <summary>会話の速度をゆっくりにするには？</summary>
+          <p>
+            ゆっくり聴くときは<strong>0.75×</strong>、通常速度は<strong>1×</strong>を選んでください。どちらの音声もアプリ内に同梱されています。
+          </p>
+        </details>
+
+        <details>
+          <summary>Hanloは無料ですか？アカウントは必要ですか？</summary>
+          <p>
+            Hanlo v1は無料です。全42レッスンとオフライン音声をアカウント登録なしで利用できます。iCloud同期を使う場合のみApple Accountが必要です。
+          </p>
+        </details>
+
+        <div class="contact-box" id="contact">
+          <h2>お問い合わせ</h2>
+          <p>
+            状況と、プロフィールに表示されているHanloのバージョンを添えてご連絡ください。個人情報やバックアップファイルは含めないようお願いします。
+          </p>
+          <p>
+            <a class="btn btn--jade" href="mailto:inkreads@163.com">inkreads@163.com</a>
+          </p>
+          <p style="margin-top:14px;margin-bottom:0;color:var(--text-muted);font-size:0.9rem">
+            通常、数営業日以内にご返信します。
+          </p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <img src="./assets/brand/logo-seal.png" width="28" height="28" alt="" />
+            Hanlo
+          </div>
+          <p>初心者と旅行者のための中国語学習。落ち着いた練習を、オフラインで。</p>
+        </div>
+        <div class="footer__nav">
+          <strong>メニュー</strong>
+          <a href="./index-ja.html">ホーム</a>
+          <a href="./index-ja.html#tones">四声</a>
+        </div>
+        <div class="footer__nav">
+          <strong>サポートと法務</strong>
+          <a href="./support-ja.html">サポート</a>
+          <a href="./privacy-ja.html">プライバシーポリシー</a>
+          <a href="./strokes-ja.html">筆順データとライセンス</a>
+          <a href="mailto:inkreads@163.com">inkreads@163.com</a>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Hanlo · justdoios.top/hanlo</p>
+    </div>
+  </footer>
+  <script src="./scripts/language.js" defer></script>
+</body>
+</html>
