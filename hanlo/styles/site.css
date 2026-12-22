@@ -620,7 +620,7 @@ button {
 
 .t1 { color: var(--bg-jade); }
 .t2 { color: var(--accent-gold-deco); }
-.t3 { color: var(--bg-ink); }
+.t3 { color: var(--tone-indigo); }
 .t4 { color: var(--accent-vermilion); }
 .t0 { color: var(--text-muted); }
 
@@ -1115,6 +1115,55 @@ button {
   border-radius: 12px;
   object-fit: cover;
   flex: none;
+}
+
+.lesson-glyph {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: var(--bg-paper-alt);
+  border: 1px solid var(--line);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text-ink);
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+}
+
+.unit-more {
+  margin-top: 16px;
+  padding: 18px 20px;
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.unit-more__title {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-ink);
+}
+
+.unit-more__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.unit-more__list li {
+  padding: 6px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-paper-alt);
+  border: 1px solid var(--line);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .lesson-card strong {

@@ -116,7 +116,7 @@
               <img src="./assets/brand/logo-seal.png" width="26" height="26" alt="" />
               Hanlo
             </div>
-            <div class="pb-metrics"><span class="fire">● 5d</span><span class="xp">▲ 125</span></div>
+            <div class="pb-metrics"><span class="fire">● 5d</span></div>
           </div>
           <div class="pb-body">
             <div class="pb-card">
@@ -223,7 +223,7 @@
         <div class="tonelab-panel">
           <div class="pitch-card reveal">
             <div class="pitch-legend">
-              <span><i class="dot dot--jade"></i>Target</span>
+              <span><i class="dot dot--jade"></i>Native</span>
               <span><i class="dot dot--verm"></i>Yours</span>
             </div>
             <svg class="pitch-svg" viewBox="0 0 520 220" role="img" aria-label="Example pitch contour for chá: target rising curve with learner overlay">
@@ -269,7 +269,7 @@
         </div>
         <div class="feature-grid">
           <article class="feature-card reveal">
-            <h3>Grammar Blocks</h3>
+            <h3>Build · Word Order</h3>
             <p>Arrange tiles for “I want a cup of bubble tea.” Wrong order highlights the pattern—no jargon lecture.</p>
             <div class="wood-tray" aria-label="Example sentence tray" lang="zh-Hans">
               <span class="wood-tile">我</span>
@@ -287,8 +287,8 @@
           </article>
 
           <article class="feature-card reveal" id="bubble-tea" data-dialogue>
-            <h3>Real-World Dialogue</h3>
-            <p>From <em>Ordering Bubble Tea</em>—tap 0.75× or 1×. Toggle subtitle density like in the lesson player.</p>
+            <h3>Listen In · Dialogue</h3>
+            <p>From <em>Ordering Bubble Tea</em>—tap 0.75× or 1×. Toggle subtitle density and tap tone-change notes like in the lesson player.</p>
             <div class="subtitle-toggle" role="group" aria-label="Subtitle density">
               <button type="button" class="sub-chip" data-sub="hanzi" aria-pressed="false">字</button>
               <button type="button" class="sub-chip" data-sub="hanzi-py" aria-pressed="false">字+拼</button>
@@ -326,14 +326,14 @@
           </article>
           <article class="pillar reveal">
             <div class="pillar__icon" aria-hidden="true">茶</div>
-            <h3>Write</h3>
-            <p>Watch each stroke, then follow the starting dots on the grid. Look up words in the 548-entry vocabulary bank.</p>
-            <p class="caveat">Choose Simplified or Traditional in Profile. Write shows which forms have stroke guides.</p>
+            <h3>Write · 491 Characters</h3>
+            <p>Watch animated stroke demos, trace 491 characters on a Mi-grid, and search 548 dictionary entries to add straight to reviews.</p>
+            <p class="caveat">Switch Simplified or Traditional in Profile, including Traditional stroke guides.</p>
           </article>
           <article class="pillar reveal">
             <div class="pillar__icon" aria-hidden="true">复</div>
-            <h3>Spaced Review</h3>
-            <p>Review flashcards, practice listening or try a short tone drill. Your next review depends on how well you remember each word.</p>
+            <h3>Review &amp; Library</h3>
+            <p>Spaced flashcards, Listening Quiz, Hands-Free audio mode (with Lock Screen &amp; Live Activity), Pinyin Chart, Mouth Lab, and Grammar Index.</p>
           </article>
         </div>
       </div>
@@ -345,18 +345,46 @@
         <div class="section-head reveal">
           <p class="section__eyebrow">42 lessons · 12 units</p>
           <h2 class="section__title" id="curriculum-title">From first sounds to HSK 1–2.</h2>
-          <p class="section__lead">Each lesson takes about 7–9 minutes. Start with sounds and tones, then practice everyday situations and HSK 1–2 (2.0). Preview four of the 12 units below.</p>
+          <p class="section__lead">Each lesson takes about 7–9 minutes, with Unit quizzes plus HSK 1 and HSK 2 finals. Start from Unit 0 or skip ahead with a quiz.</p>
         </div>
 
         <div class="unit reveal" open>
           <button type="button" class="unit__toggle" aria-expanded="true">
+            <span>
+              <strong>Unit 0 · Sounds &amp; Tones</strong>
+              <span>4 lessons</span>
+            </span>
+            <span class="unit__chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="unit__body">
+            <div class="lesson-card">
+              <div class="lesson-glyph" lang="zh-Hans" aria-hidden="true">妈</div>
+              <div><strong>Four Tones &amp; Neutral</strong><span lang="zh-Hans">四声与轻声</span></div>
+            </div>
+            <div class="lesson-card">
+              <div class="lesson-glyph" lang="zh-Hans" aria-hidden="true">知</div>
+              <div><strong>Tricky Initials</strong><span lang="zh-Hans">易混声母</span></div>
+            </div>
+            <div class="lesson-card">
+              <div class="lesson-glyph" lang="zh-Hans" aria-hidden="true">女</div>
+              <div><strong>Finals &amp; ü</strong><span lang="zh-Hans">韵母与ü</span></div>
+            </div>
+            <div class="lesson-card">
+              <div class="lesson-glyph" lang="zh-Hans" aria-hidden="true">一</div>
+              <div><strong>Tone Change Basics</strong><span lang="zh-Hans">变调入门</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="unit reveal">
+          <button type="button" class="unit__toggle" aria-expanded="false">
             <span>
               <strong>Unit 1 · Survival &amp; First Sip</strong>
               <span>3 lessons</span>
             </span>
             <span class="unit__chevron" aria-hidden="true">▾</span>
           </button>
-          <div class="unit__body">
+          <div class="unit__body" hidden>
             <div class="lesson-card">
               <picture>
                 <source srcset="./assets/scenes/scene_u01_l01.webp" type="image/webp" />
@@ -479,6 +507,19 @@
             </div>
           </div>
         </div>
+
+        <div class="unit-more reveal">
+          <p class="unit-more__title">Plus 7 more units through complete HSK 1–2 (2.0) + HSK 1 &amp; HSK 2 finals</p>
+          <ul class="unit-more__list">
+            <li>Me &amp; Everyday · 5 lessons</li>
+            <li>Unit 5 · Everyday HSK 2 · 3 lessons</li>
+            <li>Unit 7 · Compare &amp; Experience · 4 lessons</li>
+            <li>Unit 8 · Complements &amp; Direction · 4 lessons</li>
+            <li>Unit 9 · Cause &amp; Contrast · 3 lessons</li>
+            <li>Unit 10 · Study &amp; Work Talk · 4 lessons</li>
+            <li>Unit 11 · Feelings &amp; Opinions · 3 lessons</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -493,7 +534,7 @@
           </p>
         </div>
         <ul class="principle-list reveal">
-          <li>42 lessons with offline audio</li>
+          <li>42 lessons with offline audio (English &amp; Japanese UI)</li>
           <li>No Hanlo account, ads or third-party analytics</li>
           <li>Microphone access for speaking practice only</li>
           <li>Back up or restore progress from a file in Profile</li>
