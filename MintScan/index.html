@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>薄荷扫描 · 本机文档扫描与整理</title>
   <meta name="description" content="薄荷扫描是 iPhone 上的文档扫描应用：拍照找边、矫正增强、识别文字、导出 PDF。扫描件保存在本机，无需注册。">
-  <meta name="theme-color" content="#FCFCFA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="薄荷扫描 · 本机文档扫描与整理">
   <meta property="og:description" content="拍下纸质文档，自动找边、拉正、增强，导出 PDF 或图片。本地保存，无需注册。">
   <meta property="og:image" content="https://justdoios.top/MintScan/assets/app-icon.png">
@@ -28,33 +28,44 @@
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
-<header class="wrap masthead">
-  <a class="brand" href="index.html" aria-label="薄荷扫描首页"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>薄荷扫描</b><span>MintScan</span></a>
-  <nav aria-label="主导航">
-    <a href="#use">功能</a>
-    <a href="#pro">Pro</a>
-    <a href="support.html">帮助</a>
-    <label class="lang"><span class="visually-hidden">语言</span><select aria-label="语言" onchange="if(this.value)location.href=this.value"><option value="index.html" selected>简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html">日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html">Español</option><option value="index-pt-BR.html">Português</option></select></label>
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index.html" aria-label="薄荷扫描首页"><picture><source srcset="assets/site-icon-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/site-icon.webp" width="30" height="30" alt=""></picture><b>薄荷扫描</b><span>MintScan</span></a>
+    <nav aria-label="主导航">
+      <a href="#use">功能</a>
+      <a href="#pro">薄荷 Pro</a>
+      <a href="#privacy">隐私</a>
+      <a href="support.html">帮助</a>
+      <label class="lang"><span class="visually-hidden">语言</span><select aria-label="语言" onchange="if(this.value)location.href=this.value"><option value="index.html" selected>简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html">日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html">Español</option><option value="index-pt-BR.html">Português</option></select></label>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
-  <section class="wrap opening" aria-labelledby="title">
-    <div>
-      <p class="meta">iPhone · 版本 1.0.0</p>
-      <h1 id="title">纸上的文件，<br>扫进手机里。</h1>
-      <p class="body">薄荷扫描帮你把纸质文档拍成清晰扫描件：自动找边、透视矫正、去阴影增强，再整理成多页文档，导出 PDF 或图片。</p>
-      <p class="body">扫描件、识别文字和签名都存在这台设备上。不用注册账号，也不会上传到<span class="nw">我们的服务器</span>。</p>
-      <div class="get">
-        <a class="button" href="https://apps.apple.com/app/id6846682159">在 App Store 下载</a>
-        <small>免费下载 · 需要 iOS 18.0 或更高版本</small>
+  <div class="hero-band">
+    <section class="wrap opening" aria-labelledby="title">
+      <div>
+        <p class="meta">iPhone · 版本 1.1.0</p>
+        <h1 id="title">纸上的文件，<br>扫进手机里。</h1>
+        <p class="body">薄荷扫描帮你把纸质文档拍成清晰扫描件：自动找边、透视矫正、去阴影增强，再整理成多页文档，导出 PDF 或图片。</p>
+        <p class="body">扫描件、识别文字和签名都存在这台设备上。不用注册账号，也不会上传到<span class="nw">我们的服务器</span>。</p>
+        <div class="get">
+          <a class="button" href="https://apps.apple.com/app/id6846682159"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.18 8.43c-.02-1.92 1.57-2.85 1.64-2.9-.9-1.31-2.29-1.49-2.78-1.51-1.18-.12-2.31.7-2.91.7-.6 0-1.52-.68-2.5-.66-1.29.02-2.48.75-3.14 1.9-1.35 2.34-.34 5.8.96 7.69.64.93 1.4 1.97 2.4 1.93.96-.04 1.33-.62 2.49-.62 1.16 0 1.49.62 2.5.6 1.04-.02 1.69-.94 2.32-1.87.74-1.08 1.04-2.12 1.06-2.18-.02-.01-2.02-.78-2.04-3.08zM9.26 2.8c.53-.65.89-1.54.79-2.44-.77.03-1.7.51-2.25 1.16-.49.57-.92 1.48-.8 2.36.86.07 1.73-.43 2.26-1.08z"/></svg>在 App Store 下载</a>
+          <a class="button-secondary" href="support.html">使用帮助</a>
+          <small>免费下载 · 需要 iOS 18.0 或更高版本 · 支持 9 种界面语言</small>
+        </div>
+        <div class="trust-bar">
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>本机离线处理</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>免费导出 PDF / 图片</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>无广告、无账号体系</span>
+        </div>
       </div>
-    </div>
-    <figure class="plate">
-      <img src="assets/home-zh.webp" width="331" height="720" fetchpriority="high" alt="薄荷扫描文档库：文件夹与最近扫描的文档列表">
-      <figcaption><b>图 1</b>文档库：文件夹与扫描件</figcaption>
-    </figure>
-  </section>
+      <figure class="plate">
+        <div class="phone"><img src="assets/home-zh.webp" width="331" height="720" fetchpriority="high" alt="薄荷扫描文档库：文件夹与最近扫描的文档列表"></div>
+        <figcaption><b>图 1</b>文档库：文件夹与扫描件</figcaption>
+      </figure>
+    </section>
+  </div>
 
   <section id="use" class="wrap chapter" aria-labelledby="use-title">
     <header>
@@ -63,8 +74,8 @@
     </header>
     <div>
       <article class="use">
-        <span class="mark" aria-hidden="true">拍</span>
         <div>
+          <span class="mark" aria-hidden="true">01 · 拍</span>
           <h3>拍照扫描，或从相册导入</h3>
           <ul>
             <li>实时显示文档边框，稳定后可自动拍照，支持连拍多页。</li>
@@ -73,14 +84,14 @@
           </ul>
         </div>
         <figure class="plate">
-          <img src="assets/camera-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷扫描阅读页：房屋租赁合同扫描件">
+          <div class="phone"><img src="assets/camera-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷扫描阅读页：房屋租赁合同扫描件"></div>
           <figcaption><b>图 2</b>扫描件阅读与整理</figcaption>
         </figure>
       </article>
 
       <article class="use no-plate">
-        <span class="mark" aria-hidden="true">整</span>
         <div>
+          <span class="mark" aria-hidden="true">02 · 整</span>
           <h3>矫正、增强、整理多页</h3>
           <ul>
             <li>透视拉正；原图 / 增强 / 灰度 / 黑白滤镜。</li>
@@ -91,8 +102,8 @@
       </article>
 
       <article class="use">
-        <span class="mark" aria-hidden="true">导</span>
         <div>
+          <span class="mark" aria-hidden="true">03 · 导</span>
           <h3>导出 PDF、图片，本机分享</h3>
           <ul>
             <li>免费导出 PDF、JPG、长图；可用系统分享面板发出。</li>
@@ -101,7 +112,7 @@
           </ul>
         </div>
         <figure class="plate">
-          <img src="assets/export-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷扫描导出面板：PDF 与图片选项">
+          <div class="phone"><img src="assets/export-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷扫描导出面板：PDF 与图片选项"></div>
           <figcaption><b>图 3</b>导出 PDF 与图片</figcaption>
         </figure>
       </article>
@@ -114,9 +125,9 @@
       <p>扫描与导出免费；进阶整理按需开通。</p>
     </header>
     <div>
-      <article class="use">
-        <span class="mark" aria-hidden="true">Pro</span>
+      <article class="use pro-card">
         <div>
+          <span class="mark" aria-hidden="true">Pro · 进阶办公</span>
           <h3>可选升级</h3>
           <ul>
             <li>每天可免费复制 5 页识别文字；Pro 不限次数。</li>
@@ -124,38 +135,64 @@
             <li>证件照抠图与预览免费，保存或导出需 Pro。</li>
             <li>方案：年订阅（含 7 天试用，符合资格时）或终身买断。购买由 Apple 处理。</li>
           </ul>
+          <div class="pro-tiers">
+            <div class="tier">
+              <strong>免费版</strong>
+              <span>扫描找边、多页整理、滤镜增强、导出 PDF / JPG / 长图</span>
+            </div>
+            <div class="tier is-pro">
+              <strong>薄荷 Pro</strong>
+              <span>年订阅（含 7 天试用）或终身买断 · 购买由 Apple 处理</span>
+            </div>
+          </div>
         </div>
         <figure class="plate">
-          <img src="assets/pro-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷 Pro 离线 OCR 与进阶导出功能">
+          <div class="phone"><img src="assets/pro-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="薄荷 Pro 离线 OCR 与进阶导出功能"></div>
           <figcaption><b>图 4</b>薄荷 Pro</figcaption>
         </figure>
       </article>
     </div>
   </section>
 
-  <section class="wrap chapter" aria-labelledby="privacy-title">
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
     <header>
       <h2 id="privacy-title">隐私</h2>
       <p>本机处理，不强迫注册。</p>
     </header>
-    <div class="qa">
-      <p>没有账号体系，没有自有业务服务器，也不接入广告 SDK。购买由 Apple 处理，权益经 RevenueCat 校验；扫描件仍只留在本机。详细说明见 <a href="privacy-policy.html">隐私政策</a> 与 <a href="terms-of-use.html">用户协议</a>。</p>
+    <div>
+      <div class="privacy-grid">
+        <div class="fact-card">
+          <strong>无账号体系</strong>
+          <span>打开即扫，不收集手机号、邮箱或个人资料。</span>
+        </div>
+        <div class="fact-card">
+          <strong>无自有服务器</strong>
+          <span>扫描件、识别文字与签名默认只留在本机。</span>
+        </div>
+        <div class="fact-card">
+          <strong>无广告 SDK</strong>
+          <span>不接入广告追踪，购买由 Apple 处理，权益经 RevenueCat 校验。</span>
+        </div>
+      </div>
+      <p class="privacy-note">详细说明见 <a href="privacy-policy.html">隐私政策</a> 与 <a href="terms-of-use.html">用户协议</a>。</p>
     </div>
   </section>
 </main>
 
-<footer class="wrap colophon">
-  <span class="seal" aria-hidden="true"></span>
-  <div>
-    <p>薄荷扫描 1.0.0 · 适用于 iPhone，需要 iOS 18.0 或更高版本</p>
-    <p>来信：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 薄荷扫描</p>
+<footer class="colophon">
+  <div class="wrap colophon-inner">
+    <span class="seal" aria-hidden="true"></span>
+    <div>
+      <p>薄荷扫描 1.1.0 · 适用于 iPhone，需要 iOS 18.0 或更高版本</p>
+      <p>来信：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 薄荷扫描</p>
+    </div>
+    <nav aria-label="页脚">
+      <a href="support.html">使用帮助</a>
+      <a href="privacy-policy.html">隐私政策</a>
+      <a href="terms-of-use.html">用户协议</a>
+      <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
+    </nav>
   </div>
-  <nav aria-label="页脚">
-    <a href="support.html">使用帮助</a>
-    <a href="privacy-policy.html">隐私政策</a>
-    <a href="terms-of-use.html">用户协议</a>
-    <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
-  </nav>
 </footer>
 </body>
 </html>

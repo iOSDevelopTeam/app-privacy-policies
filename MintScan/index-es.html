@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>MintScan · Escaneo de documentos en el dispositivo</title>
   <meta name="description" content="MintScan es un escáner de documentos para iPhone: captura, bordes, enderezado, OCR y exportación a PDF. Los archivos se quedan en el dispositivo, sin cuenta.">
-  <meta name="theme-color" content="#FCFCFA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="MintScan · Escaneo de documentos en el dispositivo">
   <meta property="og:description" content="MintScan es un escáner de documentos para iPhone: captura, bordes, enderezado, OCR y exportación a PDF. Los archivos se quedan en el dispositivo, sin cuenta.">
   <meta property="og:image" content="https://justdoios.top/MintScan/assets/app-icon.png">
@@ -28,65 +28,80 @@
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<header class="wrap masthead">
-  <a class="brand" href="index-es.html" aria-label="MintScan"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>MintScan</b></a>
-  <nav aria-label="Inicio">
-    <a href="index-es.html#use">Funciones</a>
-    <a href="#pro">Pro</a><a href="support-es.html">Ayuda</a>
-    
-    <label class="lang"><span class="visually-hidden">Idioma</span><select aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="index.html">简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html">日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html" selected>Español</option><option value="index-pt-BR.html">Português</option></select></label>
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index-es.html" aria-label="MintScan"><picture><source srcset="assets/site-icon-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/site-icon.webp" width="30" height="30" alt=""></picture><b>MintScan</b></a>
+    <nav aria-label="Inicio">
+      <a href="index-es.html#use">Funciones</a>
+      <a href="#pro">Pro</a><a href="#privacy">Privacidad</a><a href="support-es.html">Ayuda</a>
+      <label class="lang"><span class="visually-hidden">Idioma</span><select aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="index.html">简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html">日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html" selected>Español</option><option value="index-pt-BR.html">Português</option></select></label>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
-  <section class="wrap opening" aria-labelledby="title">
-    <div>
-      <p class="meta">iPhone · interfaz en 9 idiomas</p>
-      <h1 id="title">El papel entra.<br>El escaneo sale limpio.</h1>
-      <p class="body">MintScan convierte el papel en páginas claras: detecta bordes, corrige la perspectiva, reduce sombras, ordena varias páginas y exporta PDF o imagen.</p>
-      <p class="body">Los escaneos, el texto reconocido y las firmas se quedan en este dispositivo. Sin cuenta y sin envío a nuestros servidores.</p>
-      <div class="get">
-        <a class="button" href="https://apps.apple.com/app/id6846682159">Descargar en el App Store</a>
-        <small>Gratis · requiere iOS 18.0 o posterior</small>
+  <div class="hero-band">
+    <section class="wrap opening" aria-labelledby="title">
+      <div>
+        <p class="meta">iPhone · Versión 1.1.0</p>
+        <h1 id="title">El papel entra.<br>El escaneo sale limpio.</h1>
+        <p class="body">MintScan convierte el papel en páginas claras: detecta bordes, corrige la perspectiva, reduce sombras, ordena varias páginas y exporta PDF o imagen.</p>
+        <p class="body">Los escaneos, el texto reconocido y las firmas se quedan en este dispositivo. Sin cuenta y sin envío a nuestros servidores.</p>
+        <div class="get">
+          <a class="button" href="https://apps.apple.com/app/id6846682159"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.18 8.43c-.02-1.92 1.57-2.85 1.64-2.9-.9-1.31-2.29-1.49-2.78-1.51-1.18-.12-2.31.7-2.91.7-.6 0-1.52-.68-2.5-.66-1.29.02-2.48.75-3.14 1.9-1.35 2.34-.34 5.8.96 7.69.64.93 1.4 1.97 2.4 1.93.96-.04 1.33-.62 2.49-.62 1.16 0 1.49.62 2.5.6 1.04-.02 1.69-.94 2.32-1.87.74-1.08 1.04-2.12 1.06-2.18-.02-.01-2.02-.78-2.04-3.08zM9.26 2.8c.53-.65.89-1.54.79-2.44-.77.03-1.7.51-2.25 1.16-.49.57-.92 1.48-.8 2.36.86.07 1.73-.43 2.26-1.08z"/></svg>Descargar en el App Store</a>
+          <a class="button-secondary" href="support-es.html">Ayuda</a>
+          <small>Gratis · requiere iOS 18.0 o posterior</small>
+        </div>
+        <div class="trust-bar">
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Procesado en el dispositivo</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Exportar PDF e imágenes gratis</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Sin anuncios, sin cuenta</span>
+        </div>
       </div>
-    </div>
-    <figure class="plate">
-      <img src="assets/home-es.webp" width="331" height="720" fetchpriority="high" alt="Biblioteca de MintScan">
-      <figcaption><b>1</b>Biblioteca: carpetas y escaneos</figcaption>
-    </figure>
-  </section>
+      <figure class="plate">
+        <div class="phone"><img src="assets/home-es.webp" width="331" height="720" fetchpriority="high" alt="Biblioteca de MintScan"></div>
+        <figcaption><b>1</b>Biblioteca: carpetas y escaneos</figcaption>
+      </figure>
+    </section>
+  </div>
   <section id="use" class="wrap chapter" aria-labelledby="use-title">
     <header><h2 id="use-title">Cómo se usa</h2><p>Capturar, ordenar, exportar.</p></header>
     <div>
       <article class="use">
-        <span class="mark" aria-hidden="true">1</span>
-        <div><h3>Escanear con la cámara o importar fotos</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">01 · Capturar</span>
+          <h3>Escanear con la cámara o importar fotos</h3><ul>
             <li>Guía de bordes en vivo, captura automática opcional y varias páginas seguidas.</li>
             <li>Las fotos importadas usan el mismo recorte y los mismos filtros.</li>
             <li>Modos para documentos de identidad, libros, pizarras y otras escenas.</li>
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/camera-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="Página escaneada en el lector">
+          <div class="phone"><img src="assets/camera-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="Página escaneada en el lector"></div>
           <figcaption><b>2</b>Página escaneada en el lector</figcaption>
         </figure>
       </article>
       <article class="use no-plate">
-        <span class="mark" aria-hidden="true">2</span>
-        <div><h3>Enderezar, mejorar y gestionar páginas</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">02 · Ordenar</span>
+          <h3>Enderezar, mejorar y gestionar páginas</h3><ul>
             <li>Corrección de perspectiva; original / mejorado / escala de grises / blanco y negro.</li>
             <li>Esquinas ajustables a mano; reordenar, borrar, repetir o añadir.</li>
             <li>Carpetas y búsqueda por título o texto reconocido.</li>
-        </ul></div>
+          </ul>
+        </div>
       </article>
       <article class="use">
-        <span class="mark" aria-hidden="true">3</span>
-        <div><h3>Exportar PDF o imágenes y compartir desde el dispositivo</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">03 · Exportar</span>
+          <h3>Exportar PDF o imágenes y compartir desde el dispositivo</h3><ul>
             <li>La exportación a PDF, JPG e imagen larga es gratis, con la hoja de compartir.</li>
             <li>Marca de agua de identidad y contraseña de apertura del PDF opcionales; copia de seguridad local completa (ZIP).</li>
             <li>Firmas, anotaciones y ocultación de datos están incluidas.</li>
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/export-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="Exportar PDF e imágenes">
+          <div class="phone"><img src="assets/export-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="Exportar PDF e imágenes"></div>
           <figcaption><b>3</b>Exportar PDF e imágenes</figcaption>
         </figure>
       </article>
@@ -95,39 +110,54 @@
   <section id="pro" class="wrap chapter" aria-labelledby="pro-title">
     <header><h2 id="pro-title">MintScan Pro</h2><p>El escaneo y la exportación siguen gratis. Los extras se activan solo si los necesitas.</p></header>
     <div>
-      <article class="use">
-        <span class="mark" aria-hidden="true">Pro</span>
-        <div><h3>Mejora opcional</h3><ul>
+      <article class="use pro-card">
+        <div>
+          <span class="mark" aria-hidden="true">Pro</span>
+          <h3>Mejora opcional</h3><ul>
             <li>Copia gratis hasta 5 páginas de texto reconocido al día; Pro no tiene ese límite.</li>
             <li>Revisión, nuevo OCR, PDF con búsqueda, conversión a Word / Excel / PPT, edición del texto y traducción.</li>
             <li>El recorte y la vista previa de foto de carné son gratis; guardar o exportar requiere Pro.</li>
             <li>Suscripción anual (prueba de 7 días si corresponde) o compra única. Las compras las gestiona Apple.</li>
-        </ul></div>
+          </ul>
+          <div class="pro-tiers">
+            <div class="tier"><strong>Gratis</strong><span>Escaneo, varias páginas, filtros, PDF / JPG / imagen larga</span></div>
+            <div class="tier is-pro"><strong>MintScan Pro</strong><span>Anual (prueba 7 días) o compra única · gestionado por Apple</span></div>
+          </div>
+        </div>
         <figure class="plate">
-          <img src="assets/pro-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="MintScan Pro">
+          <div class="phone"><img src="assets/pro-es.webp" width="331" height="720" loading="lazy" decoding="async" alt="MintScan Pro"></div>
           <figcaption><b>4</b>MintScan Pro</figcaption>
         </figure>
       </article>
     </div>
   </section>
-  <section class="wrap chapter" aria-labelledby="privacy-title">
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
     <header><h2 id="privacy-title">Privacidad</h2><p>Procesado en el dispositivo. Sin cuenta obligatoria.</p></header>
-    <div class="qa"><p>No hay cuentas, ni servidor propio, ni SDK de anuncios. Las compras las gestiona Apple y los derechos se validan con RevenueCat. Los escaneos se quedan en el dispositivo. <a href="privacy-policy-es.html">Privacidad</a> · <a href="terms-of-use-es.html">Términos</a></p></div>
+    <div>
+      <div class="privacy-grid">
+        <div class="fact-card"><strong>Sin cuenta</strong><span>Escanea al instante, sin registro ni perfiles.</span></div>
+        <div class="fact-card"><strong>Sin servidor propio</strong><span>Escaneos, texto reconocido y firmas quedan en el dispositivo.</span></div>
+        <div class="fact-card"><strong>Sin SDK de anuncios</strong><span>Compras con Apple y derechos validados con RevenueCat.</span></div>
+      </div>
+      <p class="privacy-note">No hay cuentas, ni servidor propio, ni SDK de anuncios. Las compras las gestiona Apple y los derechos se validan con RevenueCat. Los escaneos se quedan en el dispositivo. <a href="privacy-policy-es.html">Privacidad</a> · <a href="terms-of-use-es.html">Términos</a></p>
+    </div>
   </section>
 </main>
-<footer class="wrap colophon">
-  <span class="seal" aria-hidden="true"></span>
-  <div>
-    <p>MintScan · Para iPhone, requiere iOS 18.0 o posterior</p>
-    <p>Escribe a：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+<footer class="colophon">
+  <div class="wrap colophon-inner">
+    <span class="seal" aria-hidden="true"></span>
+    <div>
+      <p>MintScan 1.1.0 · Para iPhone, requiere iOS 18.0 o posterior</p>
+      <p>Escribe a: <a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+    </div>
+    <nav aria-label="Inicio">
+      <a href="index-es.html">Inicio</a>
+      <a href="support-es.html">Ayuda</a>
+      <a href="privacy-policy-es.html">Privacidad</a>
+      <a href="terms-of-use-es.html">Términos</a>
+      <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
+    </nav>
   </div>
-  <nav aria-label="Inicio">
-    <a href="index-es.html">Inicio</a>
-    <a href="support-es.html">Ayuda</a>
-    <a href="privacy-policy-es.html">Privacidad</a>
-    <a href="terms-of-use-es.html">Términos</a>
-    <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
-  </nav>
 </footer>
 </body>
 </html>

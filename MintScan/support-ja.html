@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>ヘルプ · MintScan</title>
   <meta name="description" content="よくある質問です。見つからない場合は次の宛先へ書いてください。">
-  <meta name="theme-color" content="#FCFCFA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="ヘルプ · MintScan">
   <meta property="og:description" content="よくある質問です。見つからない場合は次の宛先へ書いてください。">
   <meta property="og:image" content="https://justdoios.top/MintScan/assets/app-icon.png">
@@ -28,24 +28,27 @@
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
-<header class="wrap masthead">
-  <a class="brand" href="index-ja.html" aria-label="MintScan"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>MintScan</b></a>
-  <nav aria-label="ホーム">
-    <a href="index-ja.html">ホーム</a>
-    <a href="support-ja.html" aria-current="page">ヘルプ</a>
-    <a href="privacy-policy-ja.html">プライバシー</a><a href="terms-of-use-ja.html">利用規約</a>
-    <label class="lang"><span class="visually-hidden">言語</span><select aria-label="言語" onchange="if(this.value)location.href=this.value"><option value="support.html">简体中文</option><option value="support-zh-Hant.html">繁體中文</option><option value="support-en.html">English</option><option value="support-ja.html" selected>日本語</option><option value="support-ko.html">한국어</option><option value="support-de.html">Deutsch</option><option value="support-fr.html">Français</option><option value="support-es.html">Español</option><option value="support-pt-BR.html">Português</option></select></label>
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index-ja.html" aria-label="MintScan"><picture><source srcset="assets/site-icon-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/site-icon.webp" width="30" height="30" alt=""></picture><b>MintScan</b></a>
+    <nav aria-label="ホーム">
+      <a href="index-ja.html">ホーム</a>
+      <a href="support-ja.html" aria-current="page">ヘルプ</a><a href="privacy-policy-ja.html">プライバシー</a><a href="terms-of-use-ja.html">利用規約</a>
+      <label class="lang"><span class="visually-hidden">言語</span><select aria-label="言語" onchange="if(this.value)location.href=this.value"><option value="support.html">简体中文</option><option value="support-zh-Hant.html">繁體中文</option><option value="support-en.html">English</option><option value="support-ja.html" selected>日本語</option><option value="support-ko.html">한국어</option><option value="support-de.html">Deutsch</option><option value="support-fr.html">Français</option><option value="support-es.html">Español</option><option value="support-pt-BR.html">Português</option></select></label>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
-  <div class="wrap page-head">
-    <p class="meta">iPhone · 画面表示は9言語</p>
-    <h1>ヘルプ</h1>
-    <p class="body">よくある質問です。見つからない場合は次の宛先へ書いてください。 <a href="mailto:inkreads@163.com">inkreads@163.com</a>.</p>
+  <div class="page-head-band">
+    <div class="wrap page-head">
+      <p class="meta">iPhone · バージョン 1.1.0</p>
+      <h1>ヘルプ</h1>
+      <p class="body">よくある質問です。見つからない場合は次の宛先へ書いてください。 <a href="mailto:inkreads@163.com">inkreads@163.com</a>.</p>
+    </div>
   </div>
   <section class="wrap chapter"><header><h2>お問い合わせ</h2></header><div class="qa">
-    <p>inkreads@163.com</p><p>端末の機種、iOSのバージョン、MintScanのバージョン（設定画面）、問題が起きるまでの操作を書いてください。</p>
+    <p><a href="mailto:inkreads@163.com">inkreads@163.com</a></p><p>端末の機種、iOSのバージョン、MintScanのバージョン（設定画面）、問題が起きるまでの操作を書いてください。</p>
   </div></section>
   <section class="wrap chapter"><header><h2>スキャンと整理</h2></header><div class="qa">
     <h3>スキャンはどう始めますか？</h3><p>スキャンを開き、紙に向けます。枠が表示されます。安定したら自動撮影するか、シャッターを押します。続けて複数ページを撮れます。</p>
@@ -64,19 +67,21 @@
     <h3>返金</h3><p>返金はAppleが扱います。<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> から申請してください。</p>
   </div></section>
 </main>
-<footer class="wrap colophon">
-  <span class="seal" aria-hidden="true"></span>
-  <div>
-    <p>MintScan · iPhone向け、iOS 18.0以降</p>
-    <p>連絡先：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+<footer class="colophon">
+  <div class="wrap colophon-inner">
+    <span class="seal" aria-hidden="true"></span>
+    <div>
+      <p>MintScan 1.1.0 · iPhone向け、iOS 18.0以降</p>
+      <p>連絡先：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+    </div>
+    <nav aria-label="ホーム">
+      <a href="index-ja.html">ホーム</a>
+      <a href="support-ja.html">ヘルプ</a>
+      <a href="privacy-policy-ja.html">プライバシー</a>
+      <a href="terms-of-use-ja.html">利用規約</a>
+      <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
+    </nav>
   </div>
-  <nav aria-label="ホーム">
-    <a href="index-ja.html">ホーム</a>
-    <a href="support-ja.html">ヘルプ</a>
-    <a href="privacy-policy-ja.html">プライバシー</a>
-    <a href="terms-of-use-ja.html">利用規約</a>
-    <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
-  </nav>
 </footer>
 </body>
 </html>

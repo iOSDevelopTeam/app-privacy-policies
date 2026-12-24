@@ -405,6 +405,118 @@ def lang_select(code: str, kind: str) -> str:
     )
 
 
+UI_V110 = {
+    "zh-Hant": {
+        "meta": "iPhone · 版本 1.1.0",
+        "footer": "薄荷掃描 1.1.0 · 適用於 iPhone，需要 iOS 18.0 或更高版本",
+        "marks": ("01 · 拍", "02 · 整", "03 · 匯", "Pro · 進階辦公"),
+        "trust": ("本機離線處理", "免費匯出 PDF / 圖片", "無廣告、無帳號體系"),
+        "tiers": (
+            ("免費版", "掃描找邊、多頁整理、濾鏡增強、匯出 PDF / JPG / 長圖"),
+            ("薄荷 Pro", "年訂閱（含 7 天試用）或終身買斷 · 購買由 Apple 處理"),
+        ),
+        "facts": (
+            ("無帳號體系", "打開即掃，不收集手機號、電子郵件或個人資料。"),
+            ("無自有伺服器", "掃描檔、辨識文字與簽名預設只留在本機。"),
+            ("無廣告 SDK", "不接入廣告追蹤，購買由 Apple 處理，權益經 RevenueCat 校驗。"),
+        ),
+    },
+    "ja": {
+        "meta": "iPhone · バージョン 1.1.0",
+        "footer": "MintScan 1.1.0 · iPhone向け、iOS 18.0以降",
+        "marks": ("01 · 撮る", "02 · 整える", "03 · 書き出す", "Pro"),
+        "trust": ("端末内で完結", "PDF・画像を無料書き出し", "広告なし・アカウント不要"),
+        "tiers": (
+            ("無料", "スキャン、複数ページ整理、フィルター、PDF / JPG / 長尺画像"),
+            ("MintScan Pro", "年額（7日間無料体験あり）または買い切り · Appleが処理"),
+        ),
+        "facts": (
+            ("アカウント不要", "登録なしでそのまま撮影。個人情報は集めません。"),
+            ("独自サーバーなし", "スキャン、認識文字、署名は端末内に留まります。"),
+            ("広告SDKなし", "購入はAppleが処理し、権利はRevenueCatで確認します。"),
+        ),
+    },
+    "ko": {
+        "meta": "iPhone · 버전 1.1.0",
+        "footer": "MintScan 1.1.0 · iPhone용, iOS 18.0 이상",
+        "marks": ("01 · 촬영", "02 · 정리", "03 · 내보내기", "Pro"),
+        "trust": ("기기 내 오프라인 처리", "PDF·이미지 무료 내보내기", "광고 없음·가입 불필요"),
+        "tiers": (
+            ("무료", "스캔, 여러 페이지 정리, 필터, PDF / JPG / 긴 이미지 내보내기"),
+            ("MintScan Pro", "연간 구독(7일 체험) 또는 평생 이용권 · Apple 결제"),
+        ),
+        "facts": (
+            ("계정 불필요", "회원가입 없이 바로 스캔하며 개인정보를 수집하지 않습니다."),
+            ("개발자 서버 없음", "스캔, 인식한 글자, 서명은 기기에만 저장됩니다."),
+            ("광고 SDK 없음", "구매는 Apple이 처리하고 권한은 RevenueCat으로 확인합니다."),
+        ),
+    },
+    "de": {
+        "meta": "iPhone · Version 1.1.0",
+        "footer": "MintScan 1.1.0 · Für iPhone, erfordert iOS 18.0 oder neuer",
+        "marks": ("01 · Aufnehmen", "02 · Ordnen", "03 · Export", "Pro"),
+        "trust": ("Verarbeitung auf dem Gerät", "PDF & Bilder kostenlos", "Keine Werbung, kein Konto"),
+        "tiers": (
+            ("Kostenlos", "Scannen, mehrere Seiten, Filter, PDF / JPG / langes Bild"),
+            ("MintScan Pro", "Jahresabo (7 Tage Test) oder Einmalkauf · über Apple"),
+        ),
+        "facts": (
+            ("Kein Konto", "Sofort scannen, ohne Registrierung oder Nutzerprofil."),
+            ("Kein eigener Server", "Scans, erkannter Text und Unterschriften bleiben lokal."),
+            ("Keine Werbe-SDKs", "Käufe laufen über Apple, Berechtigungen prüft RevenueCat."),
+        ),
+    },
+    "fr": {
+        "meta": "iPhone · Version 1.1.0",
+        "footer": "MintScan 1.1.0 · Pour iPhone, nécessite iOS 18.0 ou version ultérieure",
+        "marks": ("01 · Capturer", "02 · Ranger", "03 · Exporter", "Pro"),
+        "trust": ("Traitement sur l’appareil", "Export PDF et images gratuit", "Sans pub, sans compte"),
+        "tiers": (
+            ("Gratuit", "Scan, multi-pages, filtres, export PDF / JPG / image longue"),
+            ("MintScan Pro", "Annuel (essai 7 jours) ou achat unique · facturé par Apple"),
+        ),
+        "facts": (
+            ("Sans compte", "Numérisez immédiatement, sans inscription ni profil."),
+            ("Aucun serveur propre", "Scans, texte reconnu et signatures restent sur l’appareil."),
+            ("Aucun SDK publicitaire", "Achats gérés par Apple, droits vérifiés via RevenueCat."),
+        ),
+    },
+    "es": {
+        "meta": "iPhone · Versión 1.1.0",
+        "footer": "MintScan 1.1.0 · Para iPhone, requiere iOS 18.0 o posterior",
+        "marks": ("01 · Capturar", "02 · Ordenar", "03 · Exportar", "Pro"),
+        "trust": ("Procesado en el dispositivo", "Exportar PDF e imágenes gratis", "Sin anuncios, sin cuenta"),
+        "tiers": (
+            ("Gratis", "Escaneo, varias páginas, filtros, PDF / JPG / imagen larga"),
+            ("MintScan Pro", "Anual (prueba 7 días) o compra única · gestionado por Apple"),
+        ),
+        "facts": (
+            ("Sin cuenta", "Escanea al instante, sin registro ni perfiles."),
+            ("Sin servidor propio", "Escaneos, texto reconocido y firmas quedan en el dispositivo."),
+            ("Sin SDK de anuncios", "Compras con Apple y derechos validados con RevenueCat."),
+        ),
+    },
+    "pt-BR": {
+        "meta": "iPhone · Versão 1.1.0",
+        "footer": "MintScan 1.1.0 · Para iPhone, requer iOS 18.0 ou posterior",
+        "marks": ("01 · Capturar", "02 · Organizar", "03 · Exportar", "Pro"),
+        "trust": ("Processado no aparelho", "PDF e imagens grátis", "Sem anúncios, sem conta"),
+        "tiers": (
+            ("Grátis", "Digitalização, várias páginas, filtros, PDF / JPG / imagem longa"),
+            ("MintScan Pro", "Anual (teste 7 dias) ou compra única · cobrado pela Apple"),
+        ),
+        "facts": (
+            ("Sem conta", "Digitalize na hora, sem cadastro nem perfil pessoal."),
+            ("Sem servidor próprio", "Digitalizações, texto e assinaturas ficam no aparelho."),
+            ("Sem SDK de anúncios", "Compras via Apple e direitos validados pela RevenueCat."),
+        ),
+    },
+}
+
+APPLE_SVG = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.18 8.43c-.02-1.92 1.57-2.85 1.64-2.9-.9-1.31-2.29-1.49-2.78-1.51-1.18-.12-2.31.7-2.91.7-.6 0-1.52-.68-2.5-.66-1.29.02-2.48.75-3.14 1.9-1.35 2.34-.34 5.8.96 7.69.64.93 1.4 1.97 2.4 1.93.96-.04 1.33-.62 2.49-.62 1.16 0 1.49.62 2.5.6 1.04-.02 1.69-.94 2.32-1.87.74-1.08 1.04-2.12 1.06-2.18-.02-.01-2.02-.78-2.04-3.08zM9.26 2.8c.53-.65.89-1.54.79-2.44-.77.03-1.7.51-2.25 1.16-.49.57-.92 1.48-.8 2.36.86.07 1.73-.43 2.26-1.08z"/></svg>'
+CHECK_SVG = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>'
+
+
 def head(code: str, kind: str, title: str, desc: str, canonical: str) -> str:
     html_lang = locale_row(code)[1]
     return f"""<!doctype html>
@@ -414,8 +526,8 @@ def head(code: str, kind: str, title: str, desc: str, canonical: str) -> str:
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{title}</title>
   <meta name="description" content="{desc}">
-  <meta name="theme-color" content="#FCFCFA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:image" content="{SITE}/assets/app-icon.png">
@@ -433,40 +545,50 @@ def header(code: str, kind: str, c: dict) -> str:
     row = locale_row(code)
     home, support = row[3], row[5]
     privacy, terms = row[4], row[6]
-    current = {"home": "", "support": support, "privacy": privacy, "terms": terms}
     def link(href, label, key):
         cur = ' aria-current="page"' if kind == key else ""
         return f'<a href="{href}"{cur}>{label}</a>'
     feature = f'<a href="{home}#use">{c["nav_features"]}</a>' if kind == "home" else link(home, c["nav_home"], "home")
+    nav_mid = (
+        f'<a href="#pro">Pro</a><a href="#privacy">{c["priv_h"]}</a><a href="{support}">{c["nav_help"]}</a>'
+        if kind == "home"
+        else link(support, c["nav_help"], "support") + link(privacy, c["nav_privacy"], "privacy") + link(terms, c["nav_terms"], "terms")
+    )
+    brand_sub = "<span>MintScan</span>" if code == "zh-Hant" else ""
     return f"""<body>
 <a class="skip" href="#main">{c["skip"]}</a>
-<header class="wrap masthead">
-  <a class="brand" href="{home}" aria-label="{c["brand"]}"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>{c["brand"]}</b></a>
-  <nav aria-label="{c["nav_home"]}">
-    {feature}
-    {link(support, c["nav_help"], "support") if kind != "home" else f'<a href="#pro">Pro</a><a href="{support}">{c["nav_help"]}</a>'}
-    {"" if kind == "home" else link(privacy, c["nav_privacy"], "privacy") + link(terms, c["nav_terms"], "terms")}
-    {lang_select(code, kind)}
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="{home}" aria-label="{c["brand"]}"><picture><source srcset="assets/site-icon-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/site-icon.webp" width="30" height="30" alt=""></picture><b>{c["brand"]}</b>{brand_sub}</a>
+    <nav aria-label="{c["nav_home"]}">
+      {feature}
+      {nav_mid}
+      {lang_select(code, kind)}
+    </nav>
+  </div>
 </header>
 """
 
 
 def footer(code: str, c: dict) -> str:
     row = locale_row(code)
-    return f"""<footer class="wrap colophon">
-  <span class="seal" aria-hidden="true"></span>
-  <div>
-    <p>{c["footer"]}</p>
-    <p>{c["mail"]}：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 {c["brand"]}</p>
+    ui = UI_V110[code]
+    colon = "：" if code in ("zh-Hant", "ja") else ": "
+    return f"""<footer class="colophon">
+  <div class="wrap colophon-inner">
+    <span class="seal" aria-hidden="true"></span>
+    <div>
+      <p>{ui["footer"]}</p>
+      <p>{c["mail"]}{colon}<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 {c["brand"]}</p>
+    </div>
+    <nav aria-label="{c["nav_home"]}">
+      <a href="{row[3]}">{c["nav_home"]}</a>
+      <a href="{row[5]}">{c["nav_help"]}</a>
+      <a href="{row[4]}">{c["nav_privacy"]}</a>
+      <a href="{row[6]}">{c["nav_terms"]}</a>
+      <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
+    </nav>
   </div>
-  <nav aria-label="{c["nav_home"]}">
-    <a href="{row[3]}">{c["nav_home"]}</a>
-    <a href="{row[5]}">{c["nav_help"]}</a>
-    <a href="{row[4]}">{c["nav_privacy"]}</a>
-    <a href="{row[6]}">{c["nav_terms"]}</a>
-    <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
-  </nav>
 </footer>
 </body>
 </html>
@@ -479,53 +601,73 @@ def items(values: list[str]) -> str:
 
 def write_home(code: str) -> None:
     c = COPY[code]
+    ui_meta = UI_V110[code]
     row = locale_row(code)
     shot = {"zh-Hant": "zh-Hant", "ja": "ja", "ko": "ko", "de": "de", "fr": "fr", "es": "es", "pt-BR": "pt-BR"}.get(code, "en")
     ui = shot
+    m1, m2, m3, m_pro = ui_meta["marks"]
+    trust_html = "\n          ".join(f"<span>{CHECK_SVG}{t}</span>" for t in ui_meta["trust"])
+    (free_t, free_d), (pro_t, pro_d) = ui_meta["tiers"]
+    facts_html = "\n        ".join(
+        f'<div class="fact-card"><strong>{ft}</strong><span>{fd}</span></div>'
+        for ft, fd in ui_meta["facts"]
+    )
     html = head(code, "home", c["title"], c["desc"], f"{SITE}/{row[3]}") + header(code, "home", c) + f"""
 <main id="main">
-  <section class="wrap opening" aria-labelledby="title">
-    <div>
-      <p class="meta">{c["meta"]}</p>
-      <h1 id="title">{c["h1"]}</h1>
-      <p class="body">{c["lead1"]}</p>
-      <p class="body">{c["lead2"]}</p>
-      <div class="get">
-        <a class="button" href="https://apps.apple.com/app/id6846682159">{c["download"]}</a>
-        <small>{c["require"]}</small>
+  <div class="hero-band">
+    <section class="wrap opening" aria-labelledby="title">
+      <div>
+        <p class="meta">{ui_meta["meta"]}</p>
+        <h1 id="title">{c["h1"]}</h1>
+        <p class="body">{c["lead1"]}</p>
+        <p class="body">{c["lead2"]}</p>
+        <div class="get">
+          <a class="button" href="https://apps.apple.com/app/id6846682159">{APPLE_SVG}{c["download"]}</a>
+          <a class="button-secondary" href="{row[5]}">{c["nav_help"]}</a>
+          <small>{c["require"]}</small>
+        </div>
+        <div class="trust-bar">
+          {trust_html}
+        </div>
       </div>
-    </div>
-    <figure class="plate">
-      <img src="assets/home-{shot}.webp" width="331" height="720" fetchpriority="high" alt="{c["alt1"]}">
-      <figcaption><b>1</b>{c["fig1"]}</figcaption>
-    </figure>
-  </section>
+      <figure class="plate">
+        <div class="phone"><img src="assets/home-{shot}.webp" width="331" height="720" fetchpriority="high" alt="{c["alt1"]}"></div>
+        <figcaption><b>1</b>{c["fig1"]}</figcaption>
+      </figure>
+    </section>
+  </div>
   <section id="use" class="wrap chapter" aria-labelledby="use-title">
     <header><h2 id="use-title">{c["use_h"]}</h2><p>{c["use_p"]}</p></header>
     <div>
       <article class="use">
-        <span class="mark" aria-hidden="true">{c["m1"]}</span>
-        <div><h3>{c["h_scan"]}</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">{m1}</span>
+          <h3>{c["h_scan"]}</h3><ul>
 {items(c["scan"])}
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/camera-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig2"]}">
+          <div class="phone"><img src="assets/camera-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig2"]}"></div>
           <figcaption><b>2</b>{c["fig2"]}</figcaption>
         </figure>
       </article>
       <article class="use no-plate">
-        <span class="mark" aria-hidden="true">{c["m2"]}</span>
-        <div><h3>{c["h_org"]}</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">{m2}</span>
+          <h3>{c["h_org"]}</h3><ul>
 {items(c["org"])}
-        </ul></div>
+          </ul>
+        </div>
       </article>
       <article class="use">
-        <span class="mark" aria-hidden="true">{c["m3"]}</span>
-        <div><h3>{c["h_exp"]}</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">{m3}</span>
+          <h3>{c["h_exp"]}</h3><ul>
 {items(c["exp"])}
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/export-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig3"]}">
+          <div class="phone"><img src="assets/export-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig3"]}"></div>
           <figcaption><b>3</b>{c["fig3"]}</figcaption>
         </figure>
       </article>
@@ -534,21 +676,32 @@ def write_home(code: str) -> None:
   <section id="pro" class="wrap chapter" aria-labelledby="pro-title">
     <header><h2 id="pro-title">{c["pro_h"]}</h2><p>{c["pro_p"]}</p></header>
     <div>
-      <article class="use">
-        <span class="mark" aria-hidden="true">Pro</span>
-        <div><h3>{c["pro_item"]}</h3><ul>
+      <article class="use pro-card">
+        <div>
+          <span class="mark" aria-hidden="true">{m_pro}</span>
+          <h3>{c["pro_item"]}</h3><ul>
 {items(c["pro"])}
-        </ul></div>
+          </ul>
+          <div class="pro-tiers">
+            <div class="tier"><strong>{free_t}</strong><span>{free_d}</span></div>
+            <div class="tier is-pro"><strong>{pro_t}</strong><span>{pro_d}</span></div>
+          </div>
+        </div>
         <figure class="plate">
-          <img src="assets/pro-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig4"]}">
+          <div class="phone"><img src="assets/pro-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig4"]}"></div>
           <figcaption><b>4</b>{c["fig4"]}</figcaption>
         </figure>
       </article>
     </div>
   </section>
-  <section class="wrap chapter" aria-labelledby="privacy-title">
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
     <header><h2 id="privacy-title">{c["priv_h"]}</h2><p>{c["priv_p"]}</p></header>
-    <div class="qa"><p>{c["priv"]} <a href="{row[4]}">{c["nav_privacy"]}</a> · <a href="{row[6]}">{c["nav_terms"]}</a></p></div>
+    <div>
+      <div class="privacy-grid">
+        {facts_html}
+      </div>
+      <p class="privacy-note">{c["priv"]} <a href="{row[4]}">{c["nav_privacy"]}</a> · <a href="{row[6]}">{c["nav_terms"]}</a></p>
+    </div>
   </section>
 </main>
 """ + footer(code, c)
@@ -557,16 +710,19 @@ def write_home(code: str) -> None:
 
 def write_support(code: str) -> None:
     c = COPY[code]
+    ui_meta = UI_V110[code]
     row = locale_row(code)
     html = head(code, "support", f'{c["help_h"]} · {c["brand"]}', c["help_lead"], f"{SITE}/{row[5]}") + header(code, "support", c) + f"""
 <main id="main">
-  <div class="wrap page-head">
-    <p class="meta">{c["meta"]}</p>
-    <h1>{c["help_h"]}</h1>
-    <p class="body">{c["help_lead"]} <a href="mailto:inkreads@163.com">inkreads@163.com</a>.</p>
+  <div class="page-head-band">
+    <div class="wrap page-head">
+      <p class="meta">{ui_meta["meta"]}</p>
+      <h1>{c["help_h"]}</h1>
+      <p class="body">{c["help_lead"]} <a href="mailto:inkreads@163.com">inkreads@163.com</a>.</p>
+    </div>
   </div>
   <section class="wrap chapter"><header><h2>{c["contact"]}</h2></header><div class="qa">
-    <p>inkreads@163.com</p><p>{c["contact_p"]}</p>
+    <p><a href="mailto:inkreads@163.com">inkreads@163.com</a></p><p>{c["contact_p"]}</p>
   </div></section>
   <section class="wrap chapter"><header><h2>{c["scan_h"]}</h2></header><div class="qa">
     <h3>{c["q1"]}</h3><p>{c["a1"]}</p>
@@ -928,11 +1084,13 @@ def write_legal(code: str, kind: str) -> None:
     html = head(code, kind, title, summary, f"{SITE}/{file_name}") + header(code, kind, c) + f"""
 <main id="main" class="wrap">
 <article class="legal">
-  <p class="meta">{c["brand"]}</p>
+  <p class="meta">{c["brand"]} · 1.1.0</p>
   <h1>{heading}</h1>
   <p class="dated">{legal["updated"]}</p>
   <div class="summary"><p>{summary}</p></div>
+  <div class="legal-sheet">
   {legal_sections(code, kind)}
+  </div>
 </article>
 </main>
 """ + footer(code, c)

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>MintScan · 端末内の書類スキャン</title>
   <meta name="description" content="MintScanはiPhoneの書類スキャナーです。撮影、傾き補正、文字認識、PDF書き出しに対応。ファイルは端末内に保存され、登録は不要です。">
-  <meta name="theme-color" content="#FCFCFA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151617" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="MintScan · 端末内の書類スキャン">
   <meta property="og:description" content="MintScanはiPhoneの書類スキャナーです。撮影、傾き補正、文字認識、PDF書き出しに対応。ファイルは端末内に保存され、登録は不要です。">
   <meta property="og:image" content="https://justdoios.top/MintScan/assets/app-icon.png">
@@ -28,65 +28,80 @@
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
-<header class="wrap masthead">
-  <a class="brand" href="index-ja.html" aria-label="MintScan"><img src="assets/site-icon.webp" width="30" height="30" alt=""><b>MintScan</b></a>
-  <nav aria-label="ホーム">
-    <a href="index-ja.html#use">機能</a>
-    <a href="#pro">Pro</a><a href="support-ja.html">ヘルプ</a>
-    
-    <label class="lang"><span class="visually-hidden">言語</span><select aria-label="言語" onchange="if(this.value)location.href=this.value"><option value="index.html">简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html" selected>日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html">Español</option><option value="index-pt-BR.html">Português</option></select></label>
-  </nav>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index-ja.html" aria-label="MintScan"><picture><source srcset="assets/site-icon-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/site-icon.webp" width="30" height="30" alt=""></picture><b>MintScan</b></a>
+    <nav aria-label="ホーム">
+      <a href="index-ja.html#use">機能</a>
+      <a href="#pro">Pro</a><a href="#privacy">プライバシー</a><a href="support-ja.html">ヘルプ</a>
+      <label class="lang"><span class="visually-hidden">言語</span><select aria-label="言語" onchange="if(this.value)location.href=this.value"><option value="index.html">简体中文</option><option value="index-zh-Hant.html">繁體中文</option><option value="index-en.html">English</option><option value="index-ja.html" selected>日本語</option><option value="index-ko.html">한국어</option><option value="index-de.html">Deutsch</option><option value="index-fr.html">Français</option><option value="index-es.html">Español</option><option value="index-pt-BR.html">Português</option></select></label>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
-  <section class="wrap opening" aria-labelledby="title">
-    <div>
-      <p class="meta">iPhone · 画面表示は9言語</p>
-      <h1 id="title">紙の書類を、<br>端末の中へ。</h1>
-      <p class="body">MintScanは紙の書類をきれいなスキャンにします。端の検出、傾き補正、影の除去を行い、複数ページをPDFや画像として書き出せます。</p>
-      <p class="body">スキャン、認識した文字、署名はこの端末に残ります。アカウントは不要で、開発者のサーバーへ送ることもありません。</p>
-      <div class="get">
-        <a class="button" href="https://apps.apple.com/app/id6846682159">App Storeでダウンロード</a>
-        <small>無料 · iOS 18.0以降</small>
+  <div class="hero-band">
+    <section class="wrap opening" aria-labelledby="title">
+      <div>
+        <p class="meta">iPhone · バージョン 1.1.0</p>
+        <h1 id="title">紙の書類を、<br>端末の中へ。</h1>
+        <p class="body">MintScanは紙の書類をきれいなスキャンにします。端の検出、傾き補正、影の除去を行い、複数ページをPDFや画像として書き出せます。</p>
+        <p class="body">スキャン、認識した文字、署名はこの端末に残ります。アカウントは不要で、開発者のサーバーへ送ることもありません。</p>
+        <div class="get">
+          <a class="button" href="https://apps.apple.com/app/id6846682159"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.18 8.43c-.02-1.92 1.57-2.85 1.64-2.9-.9-1.31-2.29-1.49-2.78-1.51-1.18-.12-2.31.7-2.91.7-.6 0-1.52-.68-2.5-.66-1.29.02-2.48.75-3.14 1.9-1.35 2.34-.34 5.8.96 7.69.64.93 1.4 1.97 2.4 1.93.96-.04 1.33-.62 2.49-.62 1.16 0 1.49.62 2.5.6 1.04-.02 1.69-.94 2.32-1.87.74-1.08 1.04-2.12 1.06-2.18-.02-.01-2.02-.78-2.04-3.08zM9.26 2.8c.53-.65.89-1.54.79-2.44-.77.03-1.7.51-2.25 1.16-.49.57-.92 1.48-.8 2.36.86.07 1.73-.43 2.26-1.08z"/></svg>App Storeでダウンロード</a>
+          <a class="button-secondary" href="support-ja.html">ヘルプ</a>
+          <small>無料 · iOS 18.0以降</small>
+        </div>
+        <div class="trust-bar">
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>端末内で完結</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>PDF・画像を無料書き出し</span>
+          <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>広告なし・アカウント不要</span>
+        </div>
       </div>
-    </div>
-    <figure class="plate">
-      <img src="assets/home-ja.webp" width="331" height="720" fetchpriority="high" alt="MintScanのライブラリ">
-      <figcaption><b>1</b>ライブラリ：フォルダとスキャン</figcaption>
-    </figure>
-  </section>
+      <figure class="plate">
+        <div class="phone"><img src="assets/home-ja.webp" width="331" height="720" fetchpriority="high" alt="MintScanのライブラリ"></div>
+        <figcaption><b>1</b>ライブラリ：フォルダとスキャン</figcaption>
+      </figure>
+    </section>
+  </div>
   <section id="use" class="wrap chapter" aria-labelledby="use-title">
     <header><h2 id="use-title">使い方</h2><p>撮る、整える、書き出す。</p></header>
     <div>
       <article class="use">
-        <span class="mark" aria-hidden="true">1</span>
-        <div><h3>カメラで撮るか、写真から読み込む</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">01 · 撮る</span>
+          <h3>カメラで撮るか、写真から読み込む</h3><ul>
             <li>書類の枠を表示し、安定すると自動撮影できます。複数ページの連続撮影にも対応します。</li>
             <li>写真の読み込みでも、同じ切り抜きとフィルターを使います。</li>
             <li>身分証、本、ホワイトボードなど、場面ごとの撮影モードがあります。</li>
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/camera-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="スキャンしたページを読む">
+          <div class="phone"><img src="assets/camera-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="スキャンしたページを読む"></div>
           <figcaption><b>2</b>スキャンしたページを読む</figcaption>
         </figure>
       </article>
       <article class="use no-plate">
-        <span class="mark" aria-hidden="true">2</span>
-        <div><h3>補正し、整え、ページを管理する</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">02 · 整える</span>
+          <h3>補正し、整え、ページを管理する</h3><ul>
             <li>傾き補正。オリジナル / 強調 / グレー / 白黒のフィルター。</li>
             <li>四隅は手動で直せます。並べ替え、削除、撮り直し、追加ができます。</li>
             <li>フォルダで整理し、タイトルや認識した文字で検索できます。</li>
-        </ul></div>
+          </ul>
+        </div>
       </article>
       <article class="use">
-        <span class="mark" aria-hidden="true">3</span>
-        <div><h3>PDFや画像を書き出し、端末から共有</h3><ul>
+        <div>
+          <span class="mark" aria-hidden="true">03 · 書き出す</span>
+          <h3>PDFや画像を書き出し、端末から共有</h3><ul>
             <li>PDF、JPG、長尺画像の書き出しは無料です。システムの共有シートから送れます。</li>
             <li>身分証の透かしとPDFの開封パスワードを付けられます。端末内の完全バックアップ（ZIP）にも対応します。</li>
             <li>署名、注釈、プライバシーの塗りつぶしが使えます。</li>
-        </ul></div>
+          </ul>
+        </div>
         <figure class="plate">
-          <img src="assets/export-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="PDFと画像の書き出し">
+          <div class="phone"><img src="assets/export-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="PDFと画像の書き出し"></div>
           <figcaption><b>3</b>PDFと画像の書き出し</figcaption>
         </figure>
       </article>
@@ -95,39 +110,54 @@
   <section id="pro" class="wrap chapter" aria-labelledby="pro-title">
     <header><h2 id="pro-title">MintScan Pro</h2><p>スキャンと書き出しは無料です。必要なときだけ追加機能を使えます。</p></header>
     <div>
-      <article class="use">
-        <span class="mark" aria-hidden="true">Pro</span>
-        <div><h3>任意のアップグレード</h3><ul>
+      <article class="use pro-card">
+        <div>
+          <span class="mark" aria-hidden="true">Pro</span>
+          <h3>任意のアップグレード</h3><ul>
             <li>認識した文字は1日5ページまで無料でコピーできます。Proでは回数制限がありません。</li>
             <li>校正、再認識、検索可能なPDF、Word / Excel / PPT変換、原文の編集、翻訳。</li>
             <li>証明写真の切り抜きとプレビューは無料です。保存と書き出しにはProが必要です。</li>
             <li>年額プラン（対象なら7日間の無料体験）または買い切り。購入はAppleが処理します。</li>
-        </ul></div>
+          </ul>
+          <div class="pro-tiers">
+            <div class="tier"><strong>無料</strong><span>スキャン、複数ページ整理、フィルター、PDF / JPG / 長尺画像</span></div>
+            <div class="tier is-pro"><strong>MintScan Pro</strong><span>年額（7日間無料体験あり）または買い切り · Appleが処理</span></div>
+          </div>
+        </div>
         <figure class="plate">
-          <img src="assets/pro-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="MintScan Pro">
+          <div class="phone"><img src="assets/pro-ja.webp" width="331" height="720" loading="lazy" decoding="async" alt="MintScan Pro"></div>
           <figcaption><b>4</b>MintScan Pro</figcaption>
         </figure>
       </article>
     </div>
   </section>
-  <section class="wrap chapter" aria-labelledby="privacy-title">
+  <section id="privacy" class="wrap chapter" aria-labelledby="privacy-title">
     <header><h2 id="privacy-title">プライバシー</h2><p>端末内で処理し、登録を求めません。</p></header>
-    <div class="qa"><p>アカウントも開発者のサーバーも広告SDKもありません。購入はAppleが処理し、権利はRevenueCatで確認します。スキャンは端末内に残ります。 <a href="privacy-policy-ja.html">プライバシー</a> · <a href="terms-of-use-ja.html">利用規約</a></p></div>
+    <div>
+      <div class="privacy-grid">
+        <div class="fact-card"><strong>アカウント不要</strong><span>登録なしでそのまま撮影。個人情報は集めません。</span></div>
+        <div class="fact-card"><strong>独自サーバーなし</strong><span>スキャン、認識文字、署名は端末内に留まります。</span></div>
+        <div class="fact-card"><strong>広告SDKなし</strong><span>購入はAppleが処理し、権利はRevenueCatで確認します。</span></div>
+      </div>
+      <p class="privacy-note">アカウントも開発者のサーバーも広告SDKもありません。購入はAppleが処理し、権利はRevenueCatで確認します。スキャンは端末内に残ります。 <a href="privacy-policy-ja.html">プライバシー</a> · <a href="terms-of-use-ja.html">利用規約</a></p>
+    </div>
   </section>
 </main>
-<footer class="wrap colophon">
-  <span class="seal" aria-hidden="true"></span>
-  <div>
-    <p>MintScan · iPhone向け、iOS 18.0以降</p>
-    <p>連絡先：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+<footer class="colophon">
+  <div class="wrap colophon-inner">
+    <span class="seal" aria-hidden="true"></span>
+    <div>
+      <p>MintScan 1.1.0 · iPhone向け、iOS 18.0以降</p>
+      <p>連絡先：<a href="mailto:inkreads@163.com">inkreads@163.com</a> · © 2026 MintScan</p>
+    </div>
+    <nav aria-label="ホーム">
+      <a href="index-ja.html">ホーム</a>
+      <a href="support-ja.html">ヘルプ</a>
+      <a href="privacy-policy-ja.html">プライバシー</a>
+      <a href="terms-of-use-ja.html">利用規約</a>
+      <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
+    </nav>
   </div>
-  <nav aria-label="ホーム">
-    <a href="index-ja.html">ホーム</a>
-    <a href="support-ja.html">ヘルプ</a>
-    <a href="privacy-policy-ja.html">プライバシー</a>
-    <a href="terms-of-use-ja.html">利用規約</a>
-    <a href="https://apps.apple.com/app/id6846682159">App Store ↗</a>
-  </nav>
 </footer>
 </body>
 </html>
