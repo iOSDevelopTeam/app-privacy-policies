@@ -43,7 +43,12 @@ body{
   margin:0;background:var(--paper);color:var(--ink);
   font:16px/1.8 var(--sans);-webkit-font-smoothing:antialiased;
 }
-:lang(en) body,body:lang(en){line-height:1.65}
+:lang(en) body,body:lang(en),
+:lang(de) body,body:lang(de),
+:lang(fr) body,body:lang(fr),
+:lang(es) body,body:lang(es),
+:lang(pt-BR) body,body:lang(pt-BR){line-height:1.65}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
@@ -78,6 +83,10 @@ ul,ol{margin:0;padding:0}
 .lang a{color:var(--text3);text-decoration:none;padding:10px 2px}
 .lang a[aria-current="page"]{color:var(--ink);font-weight:600}
 .lang span{color:var(--text3);opacity:.6}
+.lang select{
+  max-width:11.5em;min-height:36px;padding:4px 8px;border:1px solid var(--rule);border-radius:6px;
+  background:var(--sheet);color:var(--ink);font:14px/1.3 var(--sans);
+}
 
 /* ── 首页开篇 ───────────────────────── */
 .opening{
@@ -86,7 +95,7 @@ ul,ol{margin:0;padding:0}
 }
 .opening .meta{font-size:13px;color:var(--text3);letter-spacing:.04em;margin-bottom:22px}
 .opening h1{font-size:clamp(34px,4.6vw,50px);line-height:1.32;letter-spacing:.03em;margin-bottom:28px}
-.opening h1:lang(en){letter-spacing:0;line-height:1.15}
+.opening h1:lang(en),.opening h1:lang(de),.opening h1:lang(fr),.opening h1:lang(es),.opening h1:lang(pt-BR){letter-spacing:0;line-height:1.15}
 .opening p.body{font-size:17px;color:var(--text2);max-width:31em}
 .opening p.body+p.body{margin-top:12px}
 .get{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:36px}
@@ -110,7 +119,7 @@ ul,ol{margin:0;padding:0}
   padding:56px 0 64px;border-top:1px solid var(--rule-strong);
 }
 .chapter>header h2{font-size:24px;line-height:1.4;letter-spacing:.04em}
-.chapter>header h2:lang(en){letter-spacing:0}
+.chapter>header h2:lang(en),.chapter>header h2:lang(de),.chapter>header h2:lang(fr),.chapter>header h2:lang(es),.chapter>header h2:lang(pt-BR){letter-spacing:0}
 .chapter>header p{margin-top:8px;font-size:13px;color:var(--text3);line-height:1.6}
 .chapter .intro{font-size:17px;color:var(--text2);max-width:34em;margin-bottom:28px}
 
@@ -121,7 +130,7 @@ ul,ol{margin:0;padding:0}
 }
 .use:first-of-type{border-top:0;padding-top:0}
 .use .mark{font:600 40px/1 var(--serif);color:var(--green)}
-.use .mark:lang(en){font-size:13px;font-family:var(--sans);letter-spacing:.12em;text-transform:uppercase;line-height:1.9;padding-top:4px}
+.use .mark:lang(en),.use .mark:lang(ja),.use .mark:lang(ko),.use .mark:lang(de),.use .mark:lang(fr),.use .mark:lang(es),.use .mark:lang(pt-BR){font-size:13px;font-family:var(--sans);letter-spacing:.12em;text-transform:uppercase;line-height:1.9;padding-top:4px}
 .use h3{font-size:20px;line-height:1.5;margin-bottom:10px}
 .use ul{list-style:none}
 .use li{position:relative;padding-left:16px;color:var(--text2)}
@@ -129,8 +138,8 @@ ul,ol{margin:0;padding:0}
 .use li::before{content:"";position:absolute;left:0;top:.82em;width:6px;height:1px;background:var(--text3)}
 .use .plate{grid-row:span 2}
 .use.no-plate{grid-template-columns:52px minmax(0,1fr)}
-.use:lang(en){grid-template-columns:84px minmax(0,1fr) 208px}
-.use.no-plate:lang(en){grid-template-columns:84px minmax(0,1fr)}
+.use:lang(en),.use:lang(ja),.use:lang(ko),.use:lang(de),.use:lang(fr),.use:lang(es),.use:lang(pt-BR){grid-template-columns:84px minmax(0,1fr) 208px}
+.use.no-plate:lang(en),.use.no-plate:lang(ja),.use.no-plate:lang(ko),.use.no-plate:lang(de),.use.no-plate:lang(fr),.use.no-plate:lang(es),.use.no-plate:lang(pt-BR){grid-template-columns:84px minmax(0,1fr)}
 .plates{grid-column:2 / -1;margin-top:28px}
 .plates .row{display:flex;gap:16px;align-items:flex-end}
 .plates .row img{height:300px;width:auto;max-width:none}
@@ -178,7 +187,7 @@ ul,ol{margin:0;padding:0}
 .page-head{padding:72px 0 48px}
 .page-head .meta{font-size:13px;color:var(--text3);letter-spacing:.04em;margin-bottom:16px}
 .page-head h1{font-size:clamp(32px,4vw,42px);line-height:1.3;letter-spacing:.03em}
-.page-head h1:lang(en){letter-spacing:0}
+.page-head h1:lang(en),.page-head h1:lang(de),.page-head h1:lang(fr),.page-head h1:lang(es),.page-head h1:lang(pt-BR){letter-spacing:0}
 .page-head p.body{margin-top:18px;font-size:17px;color:var(--text2);max-width:34em}
 .qa{max-width:40em}
 .qa h3{font-size:17px;line-height:1.6;padding-top:22px;margin-top:22px;border-top:1px solid var(--rule)}
@@ -193,7 +202,7 @@ ul,ol{margin:0;padding:0}
 .legal{max-width:44em;padding:72px 0 80px}
 .legal .meta{font-size:13px;color:var(--text3);letter-spacing:.04em;margin-bottom:16px}
 .legal h1{font-size:clamp(30px,3.6vw,38px);line-height:1.3;letter-spacing:.03em}
-.legal h1:lang(en){letter-spacing:0}
+.legal h1:lang(en),.legal h1:lang(de),.legal h1:lang(fr),.legal h1:lang(es),.legal h1:lang(pt-BR){letter-spacing:0}
 .legal .dated{margin-top:10px;font-size:14px;color:var(--text3)}
 .legal .summary{margin:36px 0 32px;padding:4px 0 4px 18px;border-left:2px solid var(--green);color:var(--ink)}
 .legal h2{font-size:21px;line-height:1.5;margin:48px 0 14px;padding-top:24px;border-top:1px solid var(--rule)}
@@ -228,13 +237,19 @@ ul,ol{margin:0;padding:0}
 @media (max-width:640px){
   .wrap{width:calc(100% - 40px)}
   .masthead{flex-wrap:wrap;gap:0 16px;padding:10px 0 4px}
-  .masthead nav{gap:16px;font-size:14px;flex-wrap:wrap;width:100%}
-  .lang{padding-left:0;border-left:0;margin-left:auto}
+  .masthead nav{gap:12px 16px;font-size:14px;flex-wrap:wrap;width:100%}
+  .lang{padding-left:0;border-left:0;margin-left:0;width:100%}
+  .lang select{width:100%;max-width:none}
   .opening{grid-template-columns:1fr;gap:40px;padding:48px 0 52px}
   .opening .plate{width:min(240px,70%)}
-  .use,.use.no-plate,.use:lang(en),.use.no-plate:lang(en){grid-template-columns:36px minmax(0,1fr);padding:28px 0}
-  .use .mark:lang(en){grid-column:1 / -1;margin-bottom:4px}
-  .use:lang(en)>div,.use:lang(en)>.plate,.use:lang(en)>.plates{grid-column:1 / -1}
+  .use,.use.no-plate,.use:lang(en),.use.no-plate:lang(en),
+  .use:lang(ja),.use:lang(ko),.use:lang(de),.use:lang(fr),.use:lang(es),.use:lang(pt-BR),
+  .use.no-plate:lang(ja),.use.no-plate:lang(ko),.use.no-plate:lang(de),.use.no-plate:lang(fr),.use.no-plate:lang(es),.use.no-plate:lang(pt-BR){grid-template-columns:36px minmax(0,1fr);padding:28px 0}
+  .use .mark:lang(en),.use .mark:lang(ja),.use .mark:lang(ko),.use .mark:lang(de),.use .mark:lang(fr),.use .mark:lang(es),.use .mark:lang(pt-BR){grid-column:1 / -1;margin-bottom:4px}
+  .use:lang(en)>div,.use:lang(en)>.plate,.use:lang(en)>.plates,
+  .use:lang(ja)>div,.use:lang(ja)>.plate,.use:lang(ko)>div,.use:lang(ko)>.plate,
+  .use:lang(de)>div,.use:lang(de)>.plate,.use:lang(fr)>div,.use:lang(fr)>.plate,
+  .use:lang(es)>div,.use:lang(es)>.plate,.use:lang(pt-BR)>div,.use:lang(pt-BR)>.plate{grid-column:1 / -1}
   .use .mark{font-size:28px}
   .use>.plate{grid-column:2;grid-row:auto;width:min(200px,70%);margin-top:20px}
   .plates .row{overflow-x:auto;padding-bottom:6px}
