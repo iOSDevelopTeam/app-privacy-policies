@@ -480,7 +480,7 @@ def items(values: list[str]) -> str:
 def write_home(code: str) -> None:
     c = COPY[code]
     row = locale_row(code)
-    shot = "zh" if code.startswith("zh") else "en"
+    shot = {"zh-Hant": "zh-Hant", "ja": "ja", "ko": "ko", "de": "de", "fr": "fr", "es": "es", "pt-BR": "pt-BR"}.get(code, "en")
     ui = shot
     html = head(code, "home", c["title"], c["desc"], f"{SITE}/{row[3]}") + header(code, "home", c) + f"""
 <main id="main">
