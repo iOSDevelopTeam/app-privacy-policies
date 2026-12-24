@@ -14,7 +14,7 @@ PRIVACY["ko"] = """
     <li><strong>서명과 주석</strong>: 손글씨 서명, 페이지 주석, 개인정보 가리기 영역.</li>
     <li><strong>증명사진</strong>: 고른 규격으로 기기에서 배경을 지우고 바꾼 미리보기와 내보내기 파일.</li>
     <li><strong>환경설정</strong>: 기본 용지와 화질, 워터마크 문구, 앱 잠금, 최근 용도 문구 등의 설정.</li>
-    <li><strong>암호화 백업 암호</strong>: 암호화 백업을 만들면 암호는 이용자가 보관합니다. 암호를 잊으면 앱이 백업을 복원할 수 없습니다.</li>
+    <li><strong>PDF 열기 암호와 기기 백업</strong>: 내보낸 PDF에 열기 암호를 설정하면 암호는 이용자가 보관합니다. 기기 전체 백업은 암호화되지 않은 ZIP이며, 보호된 위치에 보관하는 것이 좋습니다.</li>
   </ul>
   <p>이 데이터는 앱 샌드박스와 Application Support 폴더에 저장됩니다. <strong>앱은 이 내용을 개발자 서버로 올리지 않으며, 광고나 마케팅에도 쓰지 않습니다.</strong></p>
   <h3>1.2 iCloud 동기화와 공유 링크</h3>
@@ -45,11 +45,11 @@ PRIVACY["ko"] = """
   </ul>
   <p>위치, 마이크, 연락처, 건강 등의 권한은 요청하지 않습니다.</p>
   <h2>2. 데이터 사용</h2>
-  <p>스캔, 인식한 글, 기기 설정은 촬영과 가져오기, 가장자리 찾기와 보정, 필터, 페이지 관리, OCR, 내보내기와 공유, 서명과 주석, 증명사진, 워터마크와 열기 암호, 기기 내 암호화 백업, MintScan Pro 권한 확인에만 사용됩니다.</p>
+  <p>스캔, 인식한 글, 기기 설정은 촬영과 가져오기, 가장자리 찾기와 보정, 필터, 페이지 관리, OCR, 내보내기와 공유, 서명과 주석, 증명사진, 워터마크와 PDF 열기 암호, 기기 전체 백업, MintScan Pro 권한 확인에만 사용됩니다.</p>
   <h2>3. 저장과 보관</h2>
   <ul>
     <li><strong>기기 저장</strong>: 앱 샌드박스의 문서 보관함, 페이지 이미지, 서명, 환경설정.</li>
-    <li><strong>내보내기와 백업</strong>: 언제든 PDF나 이미지를 내보내거나 기기 백업(암호화 가능)을 만들 수 있습니다. 암호화 백업은 설정한 암호로만 MintScan에서 복원할 수 있습니다.</li>
+    <li><strong>내보내기와 백업</strong>: 언제든 PDF나 이미지를 내보내거나 기기 전체 백업(암호화되지 않은 ZIP, 원본과 인식한 글 포함)을 만들 수 있습니다. 백업 파일은 보호된 위치에 보관하세요.</li>
     <li><strong>보관 기간</strong>: 문서를 삭제하거나 앱을 삭제할 때까지 남습니다. 앱을 삭제하면 기기의 스캔 데이터가 모두 지워집니다.</li>
   </ul>
   <h2>4. 공유</h2>
@@ -131,7 +131,7 @@ PRIVACY["de"] = """
     <li><strong>Unterschriften und Markierungen</strong>: handschriftliche Unterschriften, Anmerkungen und Schwärzungsbereiche.</li>
     <li><strong>Passfotos</strong>: Freistellen und Hintergrundwechsel auf dem Gerät für das gewählte Format.</li>
     <li><strong>Einstellungen</strong>: Standardpapier und Qualität, Wasserzeichentext, App-Sperre, zuletzt genutzte Zweckformulierungen.</li>
-    <li><strong>Passwörter verschlüsselter Backups</strong>: Wenn Sie ein verschlüsseltes Backup erstellen, bewahren Sie das Passwort selbst auf. Die App kann das Backup nicht wiederherstellen, wenn Sie es vergessen.</li>
+    <li><strong>PDF-Öffnungspasswörter und lokale Backups</strong>: Wenn Sie für ein exportiertes PDF ein Öffnungspasswort setzen, bewahren Sie es selbst auf. Lokale Vollbackups werden als unverschlüsselte ZIP-Archive exportiert und sollten an einem geschützten Ort liegen.</li>
   </ul>
   <p>Diese Daten liegen in der App-Sandbox und in Application Support. <strong>Die App lädt sie nicht auf Server des Entwicklers hoch und nutzt sie nicht für Werbung oder Marketing.</strong></p>
   <h3>1.2 iCloud-Sync und Freigabelinks</h3>
@@ -162,11 +162,11 @@ PRIVACY["de"] = """
   </ul>
   <p>Standort, Mikrofon, Kontakte oder Gesundheit werden nicht angefragt.</p>
   <h2>2. Verwendung der Daten</h2>
-  <p>Scans, erkannter Text und lokale Einstellungen dienen nur den App-Funktionen: Aufnahme und Import, Kantenerkennung und Korrektur, Filter, Seitenverwaltung, OCR, Export und Teilen, Unterschriften und Markierungen, Passfotos, Wasserzeichen und Öffnungspasswörter, lokale verschlüsselte Backups sowie die Prüfung der MintScan-Pro-Berechtigung.</p>
+  <p>Scans, erkannter Text und lokale Einstellungen dienen nur den App-Funktionen: Aufnahme und Import, Kantenerkennung und Korrektur, Filter, Seitenverwaltung, OCR, Export und Teilen, Unterschriften und Markierungen, Passfotos, Wasserzeichen und PDF-Öffnungspasswörter, lokale Vollbackups sowie die Prüfung der MintScan-Pro-Berechtigung.</p>
   <h2>3. Speicherung und Aufbewahrung</h2>
   <ul>
     <li><strong>Speicher auf dem Gerät</strong>: Bibliothek, Seitenbilder, Unterschriften und Einstellungen in der App-Sandbox.</li>
-    <li><strong>Export und Backup</strong>: Sie können jederzeit PDF oder Bilder exportieren oder ein lokales, optional verschlüsseltes Backup erstellen. Verschlüsselte Backups lassen sich in MintScan nur mit dem von Ihnen gesetzten Passwort wiederherstellen.</li>
+    <li><strong>Export und Backup</strong>: Sie können jederzeit PDF oder Bilder exportieren oder ein lokales Vollbackup erstellen (unverschlüsseltes ZIP mit Originalen und erkanntem Text). Bewahren Sie die Backup-Dateien an einem geschützten Ort auf.</li>
     <li><strong>Aufbewahrung</strong>: Lokale Daten bleiben, bis Sie Dokumente löschen oder die App deinstallieren. Die Deinstallation entfernt alle lokalen Scandaten.</li>
   </ul>
   <h2>4. Weitergabe</h2>
@@ -248,7 +248,7 @@ PRIVACY["fr"] = """
     <li><strong>Signatures et annotations</strong> : signatures manuscrites, annotations et zones de masquage.</li>
     <li><strong>Photos d’identité</strong> : détourage et changement de fond réalisés sur l’appareil pour le format choisi.</li>
     <li><strong>Préférences</strong> : papier et qualité par défaut, texte du filigrane, verrouillage, formulations d’usage récentes.</li>
-    <li><strong>Mots de passe des sauvegardes chiffrées</strong> : si vous créez une sauvegarde chiffrée, vous conservez le mot de passe. L’App ne peut pas restaurer la sauvegarde si vous l’oubliez.</li>
+    <li><strong>Mots de passe d’ouverture PDF et sauvegardes locales</strong> : si vous définissez un mot de passe d’ouverture sur un PDF exporté, vous le conservez ; les sauvegardes locales complètes sont exportées en archives ZIP non chiffrées et doivent être rangées dans un endroit protégé.</li>
   </ul>
   <p>Ces données restent dans le bac à sable de l’App et dans Application Support. <strong>L’App ne les envoie pas vers des serveurs du développeur et ne les utilise pas pour la publicité ou le marketing.</strong></p>
   <h3>1.2 Synchronisation iCloud et liens de partage</h3>
@@ -279,11 +279,11 @@ PRIVACY["fr"] = """
   </ul>
   <p>L’App ne demande pas la localisation, le micro, les contacts ni les données de santé.</p>
   <h2>2. Utilisation des données</h2>
-  <p>Vos scans, le texte reconnu et les réglages locaux servent uniquement aux fonctions de l’App : capture et import, détection des bords et correction, filtres, gestion des pages, OCR, export et partage, signatures et annotations, photos d’identité, filigranes et mots de passe d’ouverture, sauvegardes chiffrées locales, et vérification des droits MintScan Pro.</p>
+  <p>Vos scans, le texte reconnu et les réglages locaux servent uniquement aux fonctions de l’App : capture et import, détection des bords et correction, filtres, gestion des pages, OCR, export et partage, signatures et annotations, photos d’identité, filigranes et mots de passe d’ouverture PDF, sauvegardes locales complètes, et vérification des droits MintScan Pro.</p>
   <h2>3. Stockage et conservation</h2>
   <ul>
     <li><strong>Stockage sur l’appareil</strong> : bibliothèque, images de pages, signatures et préférences dans le bac à sable.</li>
-    <li><strong>Export et sauvegarde</strong> : vous pouvez à tout moment exporter un PDF ou des images, ou créer une sauvegarde locale, éventuellement chiffrée. Une sauvegarde chiffrée ne se restaure dans MintScan qu’avec le mot de passe que vous avez défini.</li>
+    <li><strong>Export et sauvegarde</strong> : vous pouvez à tout moment exporter un PDF ou des images, ou créer une sauvegarde locale complète (ZIP non chiffré contenant les originaux et le texte reconnu). Rangez les fichiers de sauvegarde dans un endroit protégé.</li>
     <li><strong>Conservation</strong> : les données locales restent jusqu’à la suppression des documents ou la désinstallation. La désinstallation efface toutes les données de scan locales.</li>
   </ul>
   <h2>4. Partage</h2>
@@ -365,7 +365,7 @@ PRIVACY["es"] = """
     <li><strong>Firmas y anotaciones</strong>: firmas manuscritas, anotaciones y zonas de ocultación.</li>
     <li><strong>Fotos de carné</strong>: recorte y cambio de fondo hechos en el dispositivo para el tamaño elegido.</li>
     <li><strong>Preferencias</strong>: papel y calidad predeterminados, texto de la marca de agua, bloqueo de la app y frases de uso recientes.</li>
-    <li><strong>Contraseñas de copias cifradas</strong>: si creas una copia cifrada, tú guardas la contraseña. La App no puede restaurar la copia si la olvidas.</li>
+    <li><strong>Contraseñas de apertura del PDF y copias locales</strong>: si pones una contraseña de apertura en un PDF exportado, tú la guardas; las copias locales completas se exportan como ZIP sin cifrar y conviene guardarlas en un lugar protegido.</li>
   </ul>
   <p>Estos datos viven en el entorno aislado de la App y en Application Support. <strong>La App no los sube a servidores del desarrollador ni los usa para publicidad o marketing.</strong></p>
   <h3>1.2 Sincronización de iCloud y enlaces compartidos</h3>
@@ -396,11 +396,11 @@ PRIVACY["es"] = """
   </ul>
   <p>La App no pide ubicación, micrófono, contactos ni salud.</p>
   <h2>2. Uso de los datos</h2>
-  <p>Tus escaneos, el texto reconocido y los ajustes locales se usan solo para las funciones de la App: captura e importación, detección de bordes y corrección, filtros, gestión de páginas, OCR, exportación y uso compartido, firmas y anotaciones, fotos de carné, marcas de agua y contraseñas de apertura, copias cifradas locales y comprobación de derechos de MintScan Pro.</p>
+  <p>Tus escaneos, el texto reconocido y los ajustes locales se usan solo para las funciones de la App: captura e importación, detección de bordes y corrección, filtros, gestión de páginas, OCR, exportación y uso compartido, firmas y anotaciones, fotos de carné, marcas de agua y contraseñas de apertura del PDF, copias locales completas y comprobación de derechos de MintScan Pro.</p>
   <h2>3. Almacenamiento y conservación</h2>
   <ul>
     <li><strong>Almacenamiento en el dispositivo</strong>: biblioteca, imágenes de página, firmas y preferencias en el entorno aislado de la App.</li>
-    <li><strong>Exportación y copia</strong>: puedes exportar PDF o imágenes, o crear una copia local, opcionalmente cifrada, en cualquier momento. Una copia cifrada solo se restaura en MintScan con la contraseña que definiste.</li>
+    <li><strong>Exportación y copia</strong>: puedes exportar PDF o imágenes, o crear una copia local completa (ZIP sin cifrar con los originales y el texto reconocido) en cualquier momento. Guarda los archivos de copia en un lugar protegido.</li>
     <li><strong>Conservación</strong>: los datos locales permanecen hasta que borras documentos o desinstalas la App. Desinstalar elimina todos los datos de escaneo locales.</li>
   </ul>
   <h2>4. Uso compartido</h2>
@@ -482,7 +482,7 @@ PRIVACY["pt-BR"] = """
     <li><strong>Assinaturas e anotações</strong>: assinaturas manuscritas, anotações e áreas de ocultação.</li>
     <li><strong>Fotos 3x4</strong>: recorte e troca de fundo feitos no aparelho para o tamanho escolhido.</li>
     <li><strong>Preferências</strong>: papel e qualidade padrão, texto da marca d’água, bloqueio do app e frases de uso recentes.</li>
-    <li><strong>Senhas de backup criptografado</strong>: se você criar um backup criptografado, a senha fica com você. O App não consegue restaurar o backup se você esquecê-la.</li>
+    <li><strong>Senhas de abertura do PDF e backups locais</strong>: se você definir uma senha de abertura em um PDF exportado, a senha fica com você; os backups locais completos são exportados como ZIP sem criptografia e devem ficar em um local protegido.</li>
   </ul>
   <p>Esses dados ficam no sandbox do App e em Application Support. <strong>O App não os envia a servidores do desenvolvedor e não os usa para anúncios ou marketing.</strong></p>
   <h3>1.2 Sincronização do iCloud e links compartilhados</h3>
@@ -513,11 +513,11 @@ PRIVACY["pt-BR"] = """
   </ul>
   <p>O App não pede localização, microfone, contatos nem saúde.</p>
   <h2>2. Uso dos dados</h2>
-  <p>Suas digitalizações, o texto reconhecido e os ajustes locais são usados só para os recursos do App: captura e importação, detecção de bordas e correção, filtros, gestão de páginas, OCR, exportação e compartilhamento, assinaturas e anotações, fotos 3x4, marcas d’água e senhas de abertura, backups criptografados locais e verificação dos direitos do MintScan Pro.</p>
+  <p>Suas digitalizações, o texto reconhecido e os ajustes locais são usados só para os recursos do App: captura e importação, detecção de bordas e correção, filtros, gestão de páginas, OCR, exportação e compartilhamento, assinaturas e anotações, fotos 3x4, marcas d’água e senhas de abertura do PDF, backups locais completos e verificação dos direitos do MintScan Pro.</p>
   <h2>3. Armazenamento e retenção</h2>
   <ul>
     <li><strong>Armazenamento no aparelho</strong>: biblioteca, imagens de página, assinaturas e preferências no sandbox do App.</li>
-    <li><strong>Exportação e backup</strong>: você pode exportar PDF ou imagens, ou criar um backup local, opcionalmente criptografado, a qualquer momento. Um backup criptografado só é restaurado no MintScan com a senha que você definiu.</li>
+    <li><strong>Exportação e backup</strong>: você pode exportar PDF ou imagens, ou criar um backup local completo (ZIP sem criptografia, com os originais e o texto reconhecido) a qualquer momento. Guarde os arquivos de backup em um local protegido.</li>
     <li><strong>Retenção</strong>: os dados locais permanecem até você apagar documentos ou desinstalar o App. Desinstalar remove todos os dados locais de digitalização.</li>
   </ul>
   <h2>4. Compartilhamento</h2>

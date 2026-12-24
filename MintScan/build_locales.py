@@ -49,7 +49,7 @@ COPY = {
         "m2": "整", "h_org": "矯正、增強、整理多頁",
         "org": ["透視拉正；原圖 / 增強 / 灰階 / 黑白濾鏡。", "四角可手動微調；頁面可排序、刪除、重拍、追加。", "資料夾整理，可依標題和辨識文字搜尋。"],
         "m3": "匯", "h_exp": "匯出 PDF、圖片，在本機分享",
-        "exp": ["免費匯出 PDF、JPG、長圖，可用系統分享面板送出。", "可選浮水印與開啟密碼；本機備份可加密，忘記密碼無法復原。", "簽名、標註、隱私遮擋可直接使用。"],
+        "exp": ["免費匯出 PDF、JPG、長圖，可用系統分享面板送出。", "可選證件防盜浮水印、PDF 開啟密碼；支援本機完整備份（ZIP）。", "簽名、標註、隱私遮擋可直接使用。"],
         "fig3": "匯出 PDF 與圖片",
         "pro_h": "薄荷 Pro",
         "pro_p": "掃描與匯出免費；進階整理按需開通。",
@@ -76,7 +76,7 @@ COPY = {
         "a4": "免費支援 PDF、JPG 和長圖，透過系統分享面板傳送。需要可搜尋 PDF、轉 Word / Excel / PPT 等進階功能時，使用薄荷 Pro。",
         "bak_h": "備份與 App 鎖",
         "q5": "怎麼備份？",
-        "a5": "在設定裡可以建立本機備份。若開啟加密，請務必記住密碼——忘記後無法復原該備份。目前版本未啟用跨裝置 iCloud 同步。",
+        "a5": "在設定裡可以建立本機完整備份（未加密 ZIP，含原件與辨識原文），建議存放在受保護的位置。目前版本未啟用跨裝置 iCloud 同步。",
         "q6": "App 鎖是做什麼的？",
         "a6": "開啟後，從背景回到 App 需要 Face ID / Touch ID 或裝置密碼。開啟期間，系統搜尋不會顯示文件內容。",
         "proq_h": "薄荷 Pro 與訂閱",
@@ -116,7 +116,7 @@ COPY = {
         "m2": "2", "h_org": "補正し、整え、ページを管理する",
         "org": ["傾き補正。オリジナル / 強調 / グレー / 白黒のフィルター。", "四隅は手動で直せます。並べ替え、削除、撮り直し、追加ができます。", "フォルダで整理し、タイトルや認識した文字で検索できます。"],
         "m3": "3", "h_exp": "PDFや画像を書き出し、端末から共有",
-        "exp": ["PDF、JPG、長尺画像の書き出しは無料です。システムの共有シートから送れます。", "透かしと開封パスワードを付けられます。暗号化バックアップは、パスワードを忘れると復元できません。", "署名、注釈、プライバシーの塗りつぶしが使えます。"],
+        "exp": ["PDF、JPG、長尺画像の書き出しは無料です。システムの共有シートから送れます。", "身分証の透かしとPDFの開封パスワードを付けられます。端末内の完全バックアップ（ZIP）にも対応します。", "署名、注釈、プライバシーの塗りつぶしが使えます。"],
         "fig3": "PDFと画像の書き出し",
         "pro_h": "MintScan Pro",
         "pro_p": "スキャンと書き出しは無料です。必要なときだけ追加機能を使えます。",
@@ -143,7 +143,7 @@ COPY = {
         "a4": "PDF、JPG、長尺画像を、システムの共有シートから送れます。検索可能なPDFやWord / Excel / PPT変換はMintScan Proです。",
         "bak_h": "バックアップとアプリロック",
         "q5": "バックアップはどうしますか？",
-        "a5": "設定から端末内バックアップを作成できます。暗号化した場合はパスワードを忘れないでください。忘れると、そのバックアップは復元できません。端末間のiCloud同期は、現在の版では有効になっていません。",
+        "a5": "設定から端末内の完全バックアップ（暗号化されていないZIP。原本と認識した文字を含む）を作成できます。保護された場所に保管してください。端末間のiCloud同期は、現在の版では有効になっていません。",
         "q6": "アプリロックは何をしますか？",
         "a6": "オンにすると、バックグラウンドから戻るときにFace ID / Touch IDまたはパスコードが必要です。オンのあいだ、システム検索に書類の内容は出ません。",
         "proq_h": "MintScan Proと定期購入",
@@ -179,7 +179,7 @@ COPY["ko"] = {
     "h_org": "보정하고, 정리하고, 페이지 관리",
     "org": ["기울기 보정. 원본 / 강조 / 회색 / 흑백 필터.", "네 모서리를 직접 조정할 수 있습니다. 순서 변경, 삭제, 다시 찍기, 추가가 됩니다.", "폴더로 정리하고 제목이나 인식한 글로 검색할 수 있습니다."],
     "h_exp": "PDF나 이미지를 내보내고 기기에서 공유",
-    "exp": ["PDF, JPG, 긴 이미지 내보내기는 무료입니다. 시스템 공유 시트로 보낼 수 있습니다.", "워터마크와 열기 암호를 넣을 수 있습니다. 암호화 백업은 암호를 잊으면 복원할 수 없습니다.", "서명, 주석, 개인정보 가리기를 사용할 수 있습니다."],
+    "exp": ["PDF, JPG, 긴 이미지 내보내기는 무료입니다. 시스템 공유 시트로 보낼 수 있습니다.", "신분증 워터마크와 PDF 열기 암호를 넣을 수 있습니다. 기기 전체 백업(ZIP)도 지원합니다.", "서명, 주석, 개인정보 가리기를 사용할 수 있습니다."],
     "fig3": "PDF와 이미지 내보내기",
     "pro_p": "스캔과 내보내기는 무료입니다. 필요할 때만 추가 기능을 켭니다.",
     "pro_item": "선택 업그레이드",
@@ -195,7 +195,7 @@ COPY["ko"] = {
     "q3": "사진에서 가져올 수 있나요?", "a3": "가능합니다. 가져온 뒤에도 같은 자르기와 필터를 사용합니다. 시스템 사진 선택기를 쓰므로 전체 보관함 접근을 요구하지 않습니다.",
     "q4": "무료로 내보낼 수 있는 형식은?", "a4": "PDF, JPG, 긴 이미지를 시스템 공유 시트로 보낼 수 있습니다. 검색 가능한 PDF와 Word / Excel / PPT 변환은 MintScan Pro입니다.",
     "bak_h": "백업과 앱 잠금",
-    "q5": "백업은 어떻게 하나요?", "a5": "설정에서 기기 백업을 만들 수 있습니다. 암호화를 켰다면 암호를 기억하세요. 잊으면 그 백업은 복원할 수 없습니다. 기기 간 iCloud 동기화는 현재 버전에서 켜져 있지 않습니다.",
+    "q5": "백업은 어떻게 하나요?", "a5": "설정에서 기기 전체 백업(암호화되지 않은 ZIP, 원본과 인식한 글 포함)을 만들 수 있습니다. 보호된 위치에 보관하세요. 기기 간 iCloud 동기화는 현재 버전에서 켜져 있지 않습니다.",
     "q6": "앱 잠금은 무엇을 하나요?", "a6": "켜면 백그라운드에서 돌아올 때 Face ID / Touch ID 또는 기기 암호가 필요합니다. 켜져 있는 동안 시스템 검색에 문서 내용이 나오지 않습니다.",
     "proq_h": "MintScan Pro와 구독",
     "q7": "기기를 바꾼 뒤 Pro를 어떻게 되돌리나요?", "a7": "같은 Apple 계정으로 로그인한 뒤 구매 화면이나 설정의 구입 항목 복원을 사용합니다.",
@@ -226,7 +226,7 @@ COPY["de"] = latin_pack(
     h_org="Begradigen, verbessern, Seiten verwalten",
     org=["Perspektivkorrektur; Original / Verbessert / Graustufen / Schwarzweiß.", "Ecken manuell anpassen; sortieren, löschen, neu aufnehmen oder ergänzen.", "Ordner sowie Suche nach Titel und erkanntem Text."],
     h_exp="PDF oder Bilder exportieren und lokal teilen",
-    exp=["Kostenloser Export als PDF, JPG und langes Bild über das Teilen-Menü.", "Optionale Wasserzeichen und Öffnungspasswörter. Ein verschlüsseltes Backup lässt sich ohne Passwort nicht wiederherstellen.", "Unterschriften, Anmerkungen und Schwärzungen sind enthalten."],
+    exp=["Kostenloser Export als PDF, JPG und langes Bild über das Teilen-Menü.", "Optionale Ausweis-Wasserzeichen und PDF-Öffnungspasswörter; lokale Vollbackups als ZIP.", "Unterschriften, Anmerkungen und Schwärzungen sind enthalten."],
     fig3="PDF und Bilder exportieren",
     pro_p="Scannen und Export bleiben kostenlos. Zusätze nur, wenn Sie sie brauchen.",
     pro_item="Optionales Upgrade",
@@ -242,7 +242,7 @@ COPY["de"] = latin_pack(
     q3="Kann ich aus Fotos importieren?", a3="Ja. Importe nutzen denselben Zuschnitt und dieselben Filter. Die App verwendet die Systemauswahl und erhält keinen Zugriff auf die gesamte Mediathek.",
     q4="Welche Exporte sind kostenlos?", a4="PDF, JPG und langes Bild über das Teilen-Menü. Durchsuchbares PDF und Office-Umwandlung brauchen MintScan Pro.",
     bak_h="Backup und App-Sperre",
-    q5="Wie sichere ich?", a5="Unter Einstellungen können Sie ein lokales Backup erstellen. Wenn Sie die Verschlüsselung einschalten, merken Sie sich das Passwort — ohne Passwort lässt sich dieses Backup nicht öffnen. iCloud-Sync zwischen Geräten ist in der aktuellen Version nicht aktiv.",
+    q5="Wie sichere ich?", a5="Unter Einstellungen können Sie ein lokales Vollbackup erstellen (unverschlüsseltes ZIP mit Originalen und erkanntem Text). Bewahren Sie es an einem geschützten Ort auf. iCloud-Sync zwischen Geräten ist in der aktuellen Version nicht aktiv.",
     q6="Was macht die App-Sperre?", a6="Ist sie an, verlangt die Rückkehr aus dem Hintergrund Face ID / Touch ID oder den Gerätecode. Solange sie aktiv ist, zeigt die Systemsuche keine Dokumentinhalte.",
     proq_h="MintScan Pro und Abos",
     q7="Wie stelle ich Pro auf einem neuen Gerät wieder her?", a7="Mit demselben Apple Account anmelden und Käufe wiederherstellen auf der Kaufseite oder in den Einstellungen verwenden.",
@@ -267,7 +267,7 @@ COPY["fr"] = latin_pack(
     h_org="Redresser, améliorer, gérer les pages",
     org=["Correction de perspective ; original / amélioré / niveaux de gris / noir et blanc.", "Coins réglables à la main ; réordonner, supprimer, reprendre ou ajouter.", "Dossiers et recherche par titre ou texte reconnu."],
     h_exp="Exporter en PDF ou image et partager depuis l’appareil",
-    exp=["Export PDF, JPG et image longue gratuit, via la feuille de partage.", "Filigrane et mot de passe d’ouverture facultatifs. Une sauvegarde chiffrée ne se restaure pas si le mot de passe est oublié.", "Signatures, annotations et masquage sont inclus."],
+    exp=["Export PDF, JPG et image longue gratuit, via la feuille de partage.", "Filigrane d’identité et mot de passe d’ouverture du PDF facultatifs ; sauvegarde locale complète (ZIP).", "Signatures, annotations et masquage sont inclus."],
     fig3="Export PDF et images",
     pro_p="Le scan et l’export restent gratuits. Les extras s’activent seulement si vous en avez besoin.",
     pro_item="Mise à niveau facultative",
@@ -283,7 +283,7 @@ COPY["fr"] = latin_pack(
     q3="Puis-je importer depuis Photos ?", a3="Oui. L’import utilise le même recadrage et les mêmes filtres. L’app passe par le sélecteur système et n’accède pas à toute la photothèque.",
     q4="Quels exports sont gratuits ?", a4="PDF, JPG et image longue via la feuille de partage. Le PDF consultable et la conversion Office demandent MintScan Pro.",
     bak_h="Sauvegarde et verrouillage",
-    q5="Comment sauvegarder ?", a5="Créez une sauvegarde locale dans Réglages. Si vous activez le chiffrement, retenez le mot de passe : sans lui, cette sauvegarde ne peut pas être restaurée. La synchro iCloud entre appareils n’est pas activée dans la version actuelle.",
+    q5="Comment sauvegarder ?", a5="Créez une sauvegarde locale complète dans Réglages (ZIP non chiffré contenant les originaux et le texte reconnu), puis rangez-la dans un endroit protégé. La synchro iCloud entre appareils n’est pas activée dans la version actuelle.",
     q6="À quoi sert le verrouillage ?", a6="Une fois activé, le retour depuis l’arrière-plan demande Face ID / Touch ID ou le code de l’appareil. Tant qu’il est actif, la recherche système n’affiche pas le contenu des documents.",
     proq_h="MintScan Pro et abonnements",
     q7="Comment récupérer Pro sur un nouvel appareil ?", a7="Connectez-vous avec le même compte Apple, puis utilisez Restaurer les achats sur l’écran d’achat ou dans Réglages.",
@@ -308,7 +308,7 @@ COPY["es"] = latin_pack(
     h_org="Enderezar, mejorar y gestionar páginas",
     org=["Corrección de perspectiva; original / mejorado / escala de grises / blanco y negro.", "Esquinas ajustables a mano; reordenar, borrar, repetir o añadir.", "Carpetas y búsqueda por título o texto reconocido."],
     h_exp="Exportar PDF o imágenes y compartir desde el dispositivo",
-    exp=["La exportación a PDF, JPG e imagen larga es gratis, con la hoja de compartir.", "Marca de agua y contraseña de apertura opcionales. Una copia cifrada no se puede restaurar si olvidas la contraseña.", "Firmas, anotaciones y ocultación de datos están incluidas."],
+    exp=["La exportación a PDF, JPG e imagen larga es gratis, con la hoja de compartir.", "Marca de agua de identidad y contraseña de apertura del PDF opcionales; copia de seguridad local completa (ZIP).", "Firmas, anotaciones y ocultación de datos están incluidas."],
     fig3="Exportar PDF e imágenes",
     pro_p="El escaneo y la exportación siguen gratis. Los extras se activan solo si los necesitas.",
     pro_item="Mejora opcional",
@@ -324,7 +324,7 @@ COPY["es"] = latin_pack(
     q3="¿Puedo importar desde Fotos?", a3="Sí. La importación usa el mismo recorte y los mismos filtros. La app usa el selector del sistema y no accede a toda la fototeca.",
     q4="¿Qué exportaciones son gratis?", a4="PDF, JPG e imagen larga con la hoja de compartir. El PDF con búsqueda y la conversión a Office requieren MintScan Pro.",
     bak_h="Copia de seguridad y bloqueo",
-    q5="¿Cómo hago una copia?", a5="Crea una copia local en Ajustes. Si activas el cifrado, recuerda la contraseña: sin ella esa copia no se puede restaurar. La sincronización de iCloud entre dispositivos no está activada en la versión actual.",
+    q5="¿Cómo hago una copia?", a5="Crea una copia local completa en Ajustes (ZIP sin cifrar con los originales y el texto reconocido) y guárdala en un lugar protegido. La sincronización de iCloud entre dispositivos no está activada en la versión actual.",
     q6="¿Qué hace el bloqueo de la app?", a6="Si está activo, al volver desde segundo plano pide Face ID / Touch ID o el código del dispositivo. Mientras está activo, la búsqueda del sistema no muestra el contenido de los documentos.",
     proq_h="MintScan Pro y suscripciones",
     q7="¿Cómo recupero Pro en un dispositivo nuevo?", a7="Inicia sesión con la misma cuenta de Apple y usa Restaurar compras en la pantalla de compra o en Ajustes.",
@@ -349,7 +349,7 @@ COPY["pt-BR"] = latin_pack(
     h_org="Alinhar, melhorar e gerenciar páginas",
     org=["Correção de perspectiva; original / aprimorado / tons de cinza / preto e branco.", "Cantos ajustáveis à mão; reordenar, apagar, refazer ou acrescentar.", "Pastas e busca por título ou texto reconhecido."],
     h_exp="Exportar PDF ou imagens e compartilhar pelo aparelho",
-    exp=["Exportar PDF, JPG e imagem longa é grátis, pela folha de compartilhamento.", "Marca d’água e senha de abertura opcionais. Um backup criptografado não pode ser restaurado se a senha for esquecida.", "Assinaturas, anotações e ocultação de dados estão incluídas."],
+    exp=["Exportar PDF, JPG e imagem longa é grátis, pela folha de compartilhamento.", "Marca d’água de documento e senha de abertura do PDF opcionais; backup local completo (ZIP).", "Assinaturas, anotações e ocultação de dados estão incluídas."],
     fig3="Exportar PDF e imagens",
     pro_p="Digitalizar e exportar continua grátis. Os extras entram só quando você precisar.",
     pro_item="Upgrade opcional",
@@ -365,7 +365,7 @@ COPY["pt-BR"] = latin_pack(
     q3="Posso importar do app Fotos?", a3="Sim. A importação usa o mesmo recorte e os mesmos filtros. O app usa o seletor do sistema e não acessa a fototeca inteira.",
     q4="Quais exportações são grátis?", a4="PDF, JPG e imagem longa pela folha de compartilhamento. PDF pesquisável e conversão para Office exigem o MintScan Pro.",
     bak_h="Backup e bloqueio do app",
-    q5="Como faço backup?", a5="Crie um backup local em Ajustes. Se ativar a criptografia, guarde a senha: sem ela esse backup não pode ser restaurado. A sincronização do iCloud entre aparelhos não está ativa na versão atual.",
+    q5="Como faço backup?", a5="Crie um backup local completo em Ajustes (ZIP sem criptografia, com os originais e o texto reconhecido) e guarde-o em um local protegido. A sincronização do iCloud entre aparelhos não está ativa na versão atual.",
     q6="O que o bloqueio do app faz?", a6="Quando está ligado, voltar do segundo plano pede Face ID / Touch ID ou o código do aparelho. Enquanto estiver ligado, a busca do sistema não mostra o conteúdo dos documentos.",
     proq_h="MintScan Pro e assinaturas",
     q7="Como recupero o Pro em um aparelho novo?", a7="Entre com a mesma Conta Apple e use Restaurar compras na tela de compra ou em Ajustes.",
@@ -481,6 +481,7 @@ def write_home(code: str) -> None:
     c = COPY[code]
     row = locale_row(code)
     shot = "zh" if code.startswith("zh") else "en"
+    ui = shot
     html = head(code, "home", c["title"], c["desc"], f"{SITE}/{row[3]}") + header(code, "home", c) + f"""
 <main id="main">
   <section class="wrap opening" aria-labelledby="title">
@@ -508,7 +509,7 @@ def write_home(code: str) -> None:
 {items(c["scan"])}
         </ul></div>
         <figure class="plate">
-          <img src="assets/camera-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig2"]}">
+          <img src="assets/camera-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig2"]}">
           <figcaption><b>2</b>{c["fig2"]}</figcaption>
         </figure>
       </article>
@@ -524,7 +525,7 @@ def write_home(code: str) -> None:
 {items(c["exp"])}
         </ul></div>
         <figure class="plate">
-          <img src="assets/export-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig3"]}">
+          <img src="assets/export-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig3"]}">
           <figcaption><b>3</b>{c["fig3"]}</figcaption>
         </figure>
       </article>
@@ -539,7 +540,7 @@ def write_home(code: str) -> None:
 {items(c["pro"])}
         </ul></div>
         <figure class="plate">
-          <img src="assets/pro-zh.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig4"]}">
+          <img src="assets/pro-{ui}.webp" width="331" height="720" loading="lazy" decoding="async" alt="{c["fig4"]}">
           <figcaption><b>4</b>{c["fig4"]}</figcaption>
         </figure>
       </article>
@@ -673,7 +674,7 @@ def legal_sections(code: str, kind: str) -> str:
     <li><strong>簽名與標註</strong>：手寫簽名、頁面標註、隱私遮擋區域等編輯內容。</li>
     <li><strong>證件照結果</strong>：你選擇規格後在本機去背、換底產生的證件照預覽與匯出檔。</li>
     <li><strong>本機偏好</strong>：預設紙張與畫質、浮水印文案、App 鎖開關、最近用途詞等設定。</li>
-    <li><strong>加密備份密碼</strong>：若你建立加密備份，密碼由你本人保管；忘記密碼後本 App 無法復原備份內容。</li>
+    <li><strong>PDF 開啟密碼與本機備份</strong>：若你為匯出的 PDF 設定開啟密碼，密碼由你本人保管；本機完整備份為未加密 ZIP 檔，建議存放在受保護的位置。</li>
   </ul>
   <p>以上資料保存在本 App 的沙盒與應用支援目錄中。<strong>本 App 不會將這些內容上傳到開發者自有伺服器，也不會用於任何廣告或行銷用途。</strong></p>
   <h3>1.2 關於 iCloud 同步與分享連結</h3>
@@ -704,11 +705,11 @@ def legal_sections(code: str, kind: str) -> str:
   </ul>
   <p>本 App 不請求位置、麥克風、通訊錄、健康等其他權限。</p>
   <h2>二、資料的使用</h2>
-  <p>你的掃描檔、辨識文字與本機設定僅用於提供 App 功能：拍攝與匯入、找邊矯正、濾鏡增強、多頁整理、OCR、匯出與分享、簽名標註、證件照產生、浮水印與開啟密碼、本機加密備份，以及薄荷 Pro 權益校驗。</p>
+  <p>你的掃描檔、辨識文字與本機設定僅用於提供 App 功能：拍攝與匯入、找邊矯正、濾鏡增強、多頁整理、OCR、匯出與分享、簽名標註、證件照產生、浮水印與 PDF 開啟密碼、本機完整備份，以及薄荷 Pro 權益校驗。</p>
   <h2>三、資料的儲存與保留</h2>
   <ul>
     <li><strong>本機儲存</strong>：App 沙盒與應用支援目錄中的文件庫、頁面圖片、簽名與偏好設定。</li>
-    <li><strong>匯出與備份</strong>：你可隨時匯出 PDF / 圖片，或建立本機（可加密）備份。加密備份只能用你記下的密碼在薄荷掃描中復原。</li>
+    <li><strong>匯出與備份</strong>：你可隨時匯出 PDF / 圖片，或建立本機完整備份（未加密 ZIP，含原件與辨識原文），建議存放在受保護的位置。</li>
     <li><strong>保留期限</strong>：本機資料保留到你刪除文件或解除安裝 App 為止。解除安裝會刪除本機全部掃描資料。</li>
   </ul>
   <h2>四、資訊共享</h2>
@@ -802,7 +803,7 @@ def translated_legal(code: str, kind: str) -> str:
     <li><strong>署名と注釈</strong>：手書き署名、ページ注釈、プライバシー用の塗りつぶし。</li>
     <li><strong>証明写真</strong>：選んだサイズで端末内に切り抜き、背景を替えたプレビューと書き出しファイル。</li>
     <li><strong>設定</strong>：用紙と画質、透かし文、アプリロック、最近使った用途の文言など。</li>
-    <li><strong>暗号化バックアップのパスワード</strong>：暗号化バックアップを作った場合、パスワードは利用者本人が保管します。忘れると本アプリは復元できません。</li>
+    <li><strong>PDFの開封パスワードと端末内バックアップ</strong>：書き出したPDFに開封パスワードを付けた場合、パスワードは利用者本人が保管します。端末内の完全バックアップは暗号化されていないZIPで、保護された場所に保管してください。</li>
   </ul>
   <p>これらのデータは本アプリのサンドボックスと Application Support に保存されます。<strong>開発者のサーバーへアップロードせず、広告やマーケティングにも使いません。</strong></p>
   <h3>1.2 iCloud同期と共有リンク</h3>
@@ -833,11 +834,11 @@ def translated_legal(code: str, kind: str) -> str:
   </ul>
   <p>位置情報、マイク、連絡先、ヘルスケアなどの権限は求めません。</p>
   <h2>2. データの使い道</h2>
-  <p>スキャン、認識文字、端末内の設定は、撮影と読み込み、端の検出と補正、フィルター、ページ管理、OCR、書き出しと共有、署名と注釈、証明写真、透かしと開封パスワード、端末内の暗号化バックアップ、MintScan Proの権利確認にだけ使います。</p>
+  <p>スキャン、認識文字、端末内の設定は、撮影と読み込み、端の検出と補正、フィルター、ページ管理、OCR、書き出しと共有、署名と注釈、証明写真、透かしとPDFの開封パスワード、端末内の完全バックアップ、MintScan Proの権利確認にだけ使います。</p>
   <h2>3. 保存と保持</h2>
   <ul>
     <li><strong>端末内保存</strong>：ライブラリ、ページ画像、署名、設定。</li>
-    <li><strong>書き出しとバックアップ</strong>：いつでもPDFや画像を書き出すか、端末内のバックアップ（暗号化可）を作成できます。暗号化バックアップは、設定したパスワードでのみMintScan内で復元できます。</li>
+    <li><strong>書き出しとバックアップ</strong>：いつでもPDFや画像を書き出すか、端末内の完全バックアップ（暗号化されていないZIP。原本と認識した文字を含む）を作成できます。バックアップは保護された場所に保管してください。</li>
     <li><strong>保持期間</strong>：書類を削除するかアプリを削除するまで残ります。アプリを削除すると、端末内のスキャンデータはすべて消えます。</li>
   </ul>
   <h2>4. 共有</h2>
