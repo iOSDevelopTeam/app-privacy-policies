@@ -18,17 +18,18 @@
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="home.css?v=2303">
+  <link rel="stylesheet" href="home.css?v=2304">
   <script src="language.js?v=2304" defer></script>
-  <script defer src="home.js?v=2301"></script>
+  <script defer src="home.js?v=2302"></script>
   <noscript><style>#read{height:auto;min-height:0}.tour{position:static;height:auto;padding:48px 0}.craft,.motion,.chapters,.subtabs,.mobileTour,.zoom,.burger,.pager,.tools{display:none}.screen{height:70vh}header nav{display:flex;position:static;flex-wrap:wrap}header .wrap{height:auto;flex-wrap:wrap}header{position:static}</style></noscript>
 <link rel="preload" as="image" href="assets/hills.webp">
+  <link rel="stylesheet" href="chapters.css?v=2201">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
 <a class="brand" href="#opening"><img src="assets/site-icon.webp" alt="">InkReads</a>
-<nav id="navigation"><a href="#read" >The app</a><a href="#studio" >Card studio</a><a href="#features" >Features & privacy</a><a href="support-en.html" >Help</a></nav>
+<nav id="navigation"><a href="#read" >The app</a><a href="#capture">Capture</a><a href="#studio" >Share studio</a><a href="#evening">At night</a><a href="#features" >Features & privacy</a><a href="support-en.html" >Help</a></nav>
 <details class="language-picker notranslate" translate="no">
     <summary aria-label="Language · English">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
@@ -49,24 +50,81 @@
 <div id="use"></div>
 <section id="read" aria-label="The app"><div class="tour wrap">
 <div class="chapters"><button onclick="go(selected[0])"><small>01</small>Read</button><button onclick="go(selected[1])"><small>02</small>Note</button><button onclick="go(selected[2])"><small>03</small>Collect</button><button onclick="go(selected[3])"><small>04</small>Review</button></div>
-<div class="story"><div class="num"></div><h2>Pick up where you left off.</h2><p>Open InkReads to find your current books and latest notes together. Return to the page you left yesterday.</p><div class="subtabs"><button onclick="go(0)">Home</button><button onclick="go(1)">Library</button><button onclick="go(2)">Reader</button><button onclick="go(3)">Notes</button><button onclick="go(4)">Notebook</button><button onclick="go(5)">Stats</button><button onclick="go(6)">Year in review</button></div></div>
+<div class="story"><div class="num"></div><h2>Pick up where you left off.</h2><p>Open InkReads and return to the page you left yesterday. Add a note, create a quote or scan a page from the same screen.</p><div class="subtabs"><button onclick="go(0)">Home</button><button onclick="go(1)">Library</button><button onclick="go(2)">Reader</button><button onclick="go(3)">Notes</button><button onclick="go(4)">Notebook</button><button onclick="go(5)">Stats</button><button onclick="go(6)">Year in review</button></div></div>
 <div class="mobileTour"><button aria-label="Previous" onclick="go(step-1)">←</button><span aria-live="polite"></span><button aria-label="Next" onclick="go(step+1)">→</button></div>
 <div class="screen"><button class="phone" onclick="enlarge(this.querySelector('img'))"><img src="assets/en-home.webp" alt="Home"><i class="leaf" aria-hidden="true"></i></button><button class="zoom" aria-label="Enlarge" onclick="enlarge($('.phone img'))">⤢</button></div>
 </div></section>
-<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　Dusk　·　Card studio</div><h2>Give a line its own page.</h2><p>Choose a paper and add a seal. Save your card to Photos or share it with someone.</p><a class="craft" href="#make">Make a card ↓</a><div class="tools"><button onclick="turn(0)">Pure white</button><button onclick="turn(1)">Jade night</button><button onclick="turn(2)">Warm parchment</button></div></div>
-<div class="deck"><div class="stack"><button class="card front" aria-label="Enlarge · Pure white" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" src="assets/en-card0.webp" alt="Pure white"></button><button class="card right" aria-label="Enlarge · Jade night" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" src="assets/en-card1.webp" alt="Jade night"></button><button class="card left" aria-label="Enlarge · Warm parchment" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" src="assets/en-card2.webp" alt="Warm parchment"></button></div><div class="pager"><button aria-label="Previous" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="Next" onclick="turn(card+1)">→</button></div></div></div></section>
-<section class="wrap" id="features"><div class="num">Features & privacy</div><h2>Your books stay with you.</h2><div class="pair"><article id="formats"><h3>File formats</h3><p>PDF preserves the original layout. Adjust the text size in DRM-free EPUB, TXT, HTML and Markdown files.</p></article><article id="privacy"><h3>On your device</h3><p>No registration or ads. Books and notes stay on your device by default. Back up and restore them manually at any time.</p></article></div>
-<div id="pro" class="plans"><article class="plan"><h3>Free</h3><small>iPhone　/　iPad</small><ul><li>Read all five formats</li><li>Clips, tags and full-text search</li><li>Quote cards and annual reports</li><li>Standard PDF and per-book Markdown export</li><li>Manual backup and restore</li></ul></article><article class="plan"><h3>InkReads Pro</h3><small>Lifetime purchase or annual plan</small><ul><li>Everything in Free</li><li>Premium designs, custom backgrounds and signatures</li><li>Notebook covers and automatic contents</li><li>Export all notes to Markdown</li><li>Automatic iCloud backup with the latest five snapshots</li></ul></article></div><p class="fine">Eligible annual plans include a 7-day trial. See the App Store for pricing. When your plan ends, local content and restoration of existing cloud backups remain free.</p></section>
+<section id="capture" class="chapterBand">
+  <div class="wrap">
+    <div class="num">17:00　 /　Afternoon notes</div>
+    <h2>From page to screen.</h2>
+    <div class="leaves">
+      <article id="paper"><h3>Scan a page, pick a passage</h3><p>Scan the ISBN or photograph the cover to add a book. Take a photo of a page, select the passages you want and note the page number. Text recognition happens on your device.</p><div class="sample"><button type="button" class="plate scan" aria-label="Enlarge · Two passages selected from a scanned page" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-scan.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Two passages selected from a scanned page"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+      <article id="collect"><h3>Keep your notes with your highlights</h3><p>Import Kindle clippings or WeRead notes by book. You can also share text from other apps. Passages without a book wait in your Inbox.</p><div class="sample"><button type="button" class="plate import" aria-label="Enlarge · Notes grouped by book before import" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-import.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Notes grouped by book before import"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+    </div>
+    <a class="further" href="support-en.html#reading">How to import books and notes <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　Dusk　·　Share studio</div><h2>Give a line its own page.</h2><p>Choose a paper, add a seal, or sign by hand. Save full-size prints to your reading gallery or share them with someone.</p><a class="craft" href="#make">Make a card ↓</a><a class="toGallery" href="#gallery">Reading gallery <span aria-hidden="true">↓</span></a><div class="tools"><button onclick="turn(0)">Pure white</button><button onclick="turn(1)">Jade night</button><button onclick="turn(2)">Warm parchment</button></div></div>
+<div class="deck"><div class="stack"><button class="card front" aria-label="Enlarge · Pure white" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/en-card0.webp" alt="Pure white"></button><button class="card right" aria-label="Enlarge · Jade night" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/en-card1.webp" alt="Jade night"></button><button class="card left" aria-label="Enlarge · Warm parchment" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/en-card2.webp" alt="Warm parchment"></button></div><div class="pager"><button aria-label="Previous" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="Next" onclick="turn(card+1)">→</button></div></div></div></section>
+<section id="gallery" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">19:30　 /　Reading gallery</div>
+      <h2>A collection of your own.</h2>
+      <p>Choose a paper and layout in Share studio, then save your card to the gallery. A series can bring together passages about the same place from different books.</p><p class="credit">Three themes are free. Some styles shown, batch styling, original image packs and keepsake PDFs require Pro.</p>
+      <a class="further" href="support-en.html#studio">Where to find your cards and drafts <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="proofs"><button type="button" class="plate studio" aria-label="Enlarge · Theme picker and card preview in Share studio" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-studio.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Theme picker and card preview in Share studio"><span aria-hidden="true">⤢</span>
+      </button><button type="button" class="plate gallery" aria-label="Enlarge · Series and saved quote cards in Reading gallery" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-gallery.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Series and saved quote cards in Reading gallery"><span aria-hidden="true">⤢</span>
+      </button></div>
+  </div>
+</section>
+<section id="evening"><div class="wrap row"><figure class="inkPage"><img loading="lazy" decoding="async" width="900" height="755" src="assets/en-calendar.webp" alt="Days in Ink in Stats: a December 2026 calendar with darker and lighter ink on the days you read or took notes"></figure><div class="nightNotes"><div class="num">22:30　 /　Night reading</div><h2>Close the book. Keep the day.</h2><p>InkReads holds on to the days you read and the lines you wrote.</p><dl><div><dt>Days in Ink</dt><dd>Each day you read or write leaves a little ink on the calendar, darker when you read or write more. Empty days stay empty. There are no streaks to keep.</dd></div><div><dt>A line as you close the book</dt><dd>Read for three minutes or more and you’ll see something like “Read for 18 min · page 30 to 42.”</dd></div><div><dt>Reminders from your own shelf</dt><dd>A reminder mentions the book you’re reading or a line you saved. If you’ve already read today, it stays quiet.</dd></div></dl></div></div></section>
+<section id="revisit" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">05:00　 /　The next morning</div>
+      <h2>Meet a favourite line again.</h2>
+      <p>Add Daily Excerpt to your Home Screen or Lock Screen. In InkReads, tap Revisit an Excerpt on Home to write a new thought beside an old passage.</p>
+      <a class="further" href="support-en.html#days">Setting up reading reminders <span aria-hidden="true">→</span></a>
+    </div>
+    <button type="button" class="plate widget" aria-label="Enlarge · Daily Excerpt on the Home Screen" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-widget.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Daily Excerpt on the Home Screen"><span aria-hidden="true">⤢</span>
+      </button>
+  </div>
+</section>
+<section class="wrap" id="features"><div class="vault"><div><div class="num">Features & privacy</div><h2>Your books stay with you.</h2>
+   <p>Moving devices? Export a local backup. Restoring keeps existing items and saves conflicting versions separately. Signatures and personal seals are excluded by default. You can include each separately.</p>
+   <a class="further" href="support-en.html#backup">Backup and restore guide <span aria-hidden="true">→</span></a></div>
+   <div class="sample"><button type="button" class="plate backup" aria-label="Enlarge · Signature and seal options in a local backup" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/en-backup.webp" width="900" height="1955" loading="lazy" decoding="async" alt="Signature and seal options in a local backup"><span aria-hidden="true">⤢</span>
+      </button></div>
+ </div><div class="pair"><article id="formats"><h3>File formats</h3><p>PDF preserves the original layout. Adjust the text size in DRM-free EPUB, TXT, HTML and Markdown files.</p></article><article id="privacy"><h3>On your device</h3><p>No registration or ads. Books and notes stay on your device by default. Back up manually and restore with a non-destructive merge at any time.</p></article></div>
+<div id="pro" class="plans"><article class="plan"><h3>Free</h3><small>iPhone　/　iPad</small><ul><li>Read all five formats</li><li>Clips, on-device page OCR, external imports and excerpt widget</li><li>Days in Ink, reading reminders and rereading notes</li><li>Share studio (3 free themes, single-character seal, reading gallery, first Pro print free) and annual reports</li><li>Standard PDF and per-book Markdown export</li><li>Local backup and non-destructive merge restore</li></ul></article><article class="plan"><h3>InkReads Pro</h3><small>Lifetime purchase or annual plan</small><ul><li>Everything in Free</li><li>15 themes, 5 canvases, custom photos and fonts, handwritten signature and personal seal box</li><li>Reading gallery batch restyling, full-size ZIP archive and album PDF</li><li>Notebook covers, automatic contents and full-library Markdown export</li><li>Automatic iCloud backup with the latest five snapshots</li></ul></article></div><p class="fine">Eligible annual plans include a 7-day trial. See the App Store for pricing. When your plan ends, local content and restoration of existing cloud backups remain free.</p></section>
 <section class="scene finish" id="closing"><div class="eyebrow">05:30　 /　First light</div><h2>Turn the page.<br>Meet your past self.</h2><a class="cta" target="_blank" rel="noopener" href="https://apps.apple.com/app/id6743938509">View on the App Store<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M4 4h12v12"/></svg></a></section></main>
-<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-en.html">Help</a><a href="privacy-policy-en.html">Privacy</a><a href="terms-of-use-en.html">Terms of use</a><a href="#updates">What’s new</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>What’s new</h2><h3>2.2.0</h3><div class="qa">
-      <p>Japanese and Traditional Chinese are now available. <a href="support-en.html#language">Change the app language</a></p>
-    </div><h3>2.1.0</h3><ol>
+<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-en.html">Help</a><a href="privacy-policy-en.html">Privacy</a><a href="terms-of-use-en.html">Terms of use</a><a href="#updates">What’s new</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>What’s new</h2><h3>2.2.0</h3><ol>
+        <li><span><strong>Bookshelf, imports and privacy. </strong>Ebooks now appear in Books after you add them to your shelf. Importing WeRead notes again keeps thoughts added later. Erase all data now removes local feedback drafts too.</span></li>
+        <li><span><strong>Share studio and Reading gallery.</strong> 15 themes (3 free, 12 Pro) and 5 canvases, plus custom photos and fonts, handwritten signatures, personal book seals, and reusable styles. Public sharing hides signatures, seals, and personal notes by default with per-share toggles. Saved full-size prints stay in your Reading gallery with series organization and Pro batch restyling, original ZIP, and album PDF export; your first Pro print is free to save without subscribing.</span></li>
+        <li><span><strong>Five appearance themes.</strong> Choose Soot, Indigo, Chestnut, Vermilion, or Type with Light, Dark, or System mode in Settings → Display → Appearance.</span></li>
+        <li><span><strong>Page OCR, external imports, and widgets.</strong> Scan printed book pages on device, scan ISBN barcodes, share text from other apps to InkReads, import Kindle clippings and WeRead notes, revisit excerpts on Home, and add the Daily Excerpt Home Screen or Lock Screen widget.</span></li>
+        <li><span><strong>Days in Ink and a closing line.</strong> A new calendar in Stats marks the days you read or took notes. Close a book after three minutes or more to see how long you read and where you got to. Reading time stays on your device.</span></li>
+        <li><span><strong>Rewritten reading reminders.</strong> Reminders mention your current book or a line you saved, and tapping one takes you back to the page. They stay quiet on days you’ve already read, and you can hide titles and excerpts.</span></li>
+        <li><span><strong>Better for paper books.</strong> Photograph the copyright page or cover to fill in the details, and update your page as you read. Excerpts without a book go to the Inbox, where you can sort them in batches.</span></li>
+        <li><span><strong>A tidier Home.</strong> Add note, Create quote and Scan page now sit in one row, and a new note is no longer linked to your current book by default.</span></li>
+        <li><span><strong>Non-destructive merge restore and gallery backup controls.</strong> Local and iCloud restores now merge without erasing existing books, notes, works, drafts, or Recycle Bin, saving conflicts as separate copies. Works and drafts are included in backups, while signatures and seals stay excluded by default and can be toggled separately in Settings → Backup &amp; Restore → Gallery and personal assets.</span></li>
+        <li><span><strong>Japanese and Traditional Chinese are now available.</strong> <a href="support-en.html#language">Change the app language</a></span></li>
+      </ol><h3>2.1.0</h3><ol>
         <li><span><strong>EPUB reading.</strong> DRM-free EPUB 2 and EPUB 3 books can be imported and read in the app, with their images and table of contents.</span></li>
         <li><span><strong>Your 2026 Year in Review.</strong> How many notes you wrote, the books you read, the book you noted most and your line of the year, on one shareable card. Find it on Home and in Stats during December and January. It is made on your device and does not need Pro.</span></li>
         <li><span><strong>A new app icon.</strong></span></li>
         <li><span>In Stats, “Books finished” now counts books with reading activity this year.</span></li>
         <li><span>Fixed missing English text in several places.</span></li>
       </ol></div></footer><dialog><button aria-label="Close" onclick="this.parentNode.close()">×</button><img alt=""></dialog>
-<script type="application/json" id="screens">{"tabs": ["Home", "Library", "Reader", "Notes", "Notebook", "Stats", "Year in review"], "steps": [["Pick up where you left off.", "Open InkReads to find your current books and latest notes together. Return to the page you left yesterday."], ["One shelf for every book.", "Import a file or enter the title and author of a paper book. See what you’ve started and what’s almost finished."], ["A page that feels right.", "Choose a paper tone and adjust the type size. Select the line you want to keep."], ["Keep the line and the thought.", "Add a reflection and a few tags. Tap a passage saved in the reader to return to the source."], ["Many books, one notebook.", "Collect passages from different books, rearrange them, and add a foreword. Export a PDF to read again."], ["A closer look at your reading.", "Browse your reading history and note counts to rediscover the books that made you pause."], ["A year on one page.", "In December and January, revisit the books you read, the notes you wrote, and a line that stayed with you."]], "zoom": "Enlarge"}</script>
+<script type="application/json" id="screens">{"tabs": ["Home", "Library", "Reader", "Notes", "Notebook", "Stats", "Year in review"], "steps": [["Pick up where you left off.", "Open InkReads and return to the page you left yesterday. Add a note, create a quote or scan a page from the same screen."], ["One shelf for paper and ebooks.", "In the reader, tap More → Add to Bookshelf. Your ebook appears alongside paper books in Books. Tap its cover to resume."], ["A page that feels right.", "Choose a paper tone and adjust the type size. Select the line you want to keep."], ["Keep the line and the thought.", "Add a reflection and a few tags. Tap a passage saved in the reader to return to the source."], ["Many books, one notebook.", "Collect passages from different books, rearrange them, and add a foreword. Export a PDF to read again."], ["A little ink for every reading day.", "Days in Ink marks the days you read or took notes. Tap one to see what you wrote and how long you read."], ["A year on one page.", "In December and January, revisit the books you read, the notes you wrote, and a line that stayed with you."]], "zoom": "Enlarge"}</script>
 </body>
 </html>

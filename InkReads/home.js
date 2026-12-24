@@ -151,7 +151,20 @@ const words = [
 ];
 const w = (i) => words[lang][i],
   inkImage = new Image();
-inkImage.src = 'assets/hills.webp';
+// Local file previews need a same-origin data URL to keep the export canvas readable.
+function loadLandscape() {
+  if (location.protocol !== 'file:') {
+    inkImage.src = 'assets/hills.webp';
+    return inkImage.decode();
+  }
+  return new Promise((resolve, reject) => {
+    const offline = document.createElement('script');
+    offline.src = 'assets/offline-hills.js';
+    offline.onload = () => resolve(inkImage.decode());
+    offline.onerror = reject;
+    document.head.appendChild(offline);
+  });
+}
 const observer = new IntersectionObserver((entries) =>
   entries.forEach((e) => e.target.classList.toggle('sleep', !e.isIntersecting)),
 );
@@ -254,8 +267,7 @@ function initCard() {
   };
   c.onpointerleave = () => (c.style.transform = '');
   draw();
-  inkImage
-    .decode()
+  loadLandscape()
     .then(draw)
     .catch(() => {
       if (!inkImage.naturalWidth) $('.edit small').textContent = w(26);
@@ -542,7 +554,7 @@ try {
     document.documentElement.classList.toggle('still', paused);
   }
 } catch {}
-$('#features').insertAdjacentHTML('beforebegin', editor());
+$('#evening').insertAdjacentHTML('beforebegin', editor());
 initCard();
 motionButton();
 update();

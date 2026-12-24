@@ -18,17 +18,18 @@
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="home.css?v=2303">
+  <link rel="stylesheet" href="home.css?v=2304">
   <script src="language.js?v=2304" defer></script>
-  <script defer src="home.js?v=2301"></script>
+  <script defer src="home.js?v=2302"></script>
   <noscript><style>#read{height:auto;min-height:0}.tour{position:static;height:auto;padding:48px 0}.craft,.motion,.chapters,.subtabs,.mobileTour,.zoom,.burger,.pager,.tools{display:none}.screen{height:70vh}header nav{display:flex;position:static;flex-wrap:wrap}header .wrap{height:auto;flex-wrap:wrap}header{position:static}</style></noscript>
 <link rel="preload" as="image" href="assets/hills.webp">
+  <link rel="stylesheet" href="chapters.css?v=2201">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
 <header><div class="wrap">
 <a class="brand" href="#opening"><img src="assets/site-icon.webp" alt="">墨読<span>InkReads</span></a>
-<nav id="navigation"><a href="#read" >使い方</a><a href="#studio" >カード工房</a><a href="#features" >機能とプライバシー</a><a href="support-ja.html" >ヘルプ</a></nav>
+<nav id="navigation"><a href="#read" >使い方</a><a href="#capture">抜き書き</a><a href="#studio" >共有スタジオ</a><a href="#evening">夜の読書</a><a href="#features" >機能とプライバシー</a><a href="support-ja.html" >ヘルプ</a></nav>
 <details class="language-picker notranslate" translate="no">
     <summary aria-label="言語 · 日本語">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
@@ -49,24 +50,81 @@
 <div id="use"></div>
 <section id="read" aria-label="使い方"><div class="tour wrap">
 <div class="chapters"><button onclick="go(selected[0])"><small>01</small>読む</button><button onclick="go(selected[1])"><small>02</small>記す</button><button onclick="go(selected[2])"><small>03</small>まとめる</button><button onclick="go(selected[3])"><small>04</small>振り返る</button></div>
-<div class="story"><div class="num"></div><h2>昨日の続きから。</h2><p>墨読を開くと、読んでいる本と最近のノートが並びます。前回の続きから、すぐに読み始められます。</p><div class="subtabs"><button onclick="go(0)">ホーム</button><button onclick="go(1)">本棚</button><button onclick="go(2)">読書画面</button><button onclick="go(3)">抜き書き</button><button onclick="go(4)">ノートブック</button><button onclick="go(5)">統計</button><button onclick="go(6)">年間レポート</button></div></div>
+<div class="story"><div class="num"></div><h2>昨日の続きから。</h2><p>墨読を開けば、前回の続きからすぐに読めます。メモ、書き抜き、ページの読み取りも同じ画面から。</p><div class="subtabs"><button onclick="go(0)">ホーム</button><button onclick="go(1)">本棚</button><button onclick="go(2)">読書画面</button><button onclick="go(3)">抜き書き</button><button onclick="go(4)">ノートブック</button><button onclick="go(5)">統計</button><button onclick="go(6)">年間レポート</button></div></div>
 <div class="mobileTour"><button aria-label="前へ" onclick="go(step-1)">←</button><span aria-live="polite"></span><button aria-label="次へ" onclick="go(step+1)">→</button></div>
 <div class="screen"><button class="phone" onclick="enlarge(this.querySelector('img'))"><img src="assets/ja-home.webp" alt="ホーム"><i class="leaf" aria-hidden="true"></i></button><button class="zoom" aria-label="拡大" onclick="enlarge($('.phone img'))">⤢</button></div>
 </div></section>
-<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　夕暮れ　·　カード工房</div><h2>一節を、<br>一枚のカードに。</h2><p>紙を選び、印を添えて。好きな言葉を写真に保存したり、友だちに贈ったりできます。</p><a class="craft" href="#make">カードを作る ↓</a><div class="tools"><button onclick="turn(0)">シンプルな白</button><button onclick="turn(1)">翡翠の夜</button><button onclick="turn(2)">羊皮紙</button></div></div>
-<div class="deck"><div class="stack"><button class="card front" aria-label="拡大 · シンプルな白" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" src="assets/ja-card0.webp" alt="シンプルな白"></button><button class="card right" aria-label="拡大 · 翡翠の夜" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" src="assets/ja-card1.webp" alt="翡翠の夜"></button><button class="card left" aria-label="拡大 · 羊皮紙" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" src="assets/ja-card2.webp" alt="羊皮紙"></button></div><div class="pager"><button aria-label="前へ" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="次へ" onclick="turn(card+1)">→</button></div></div></div></section>
-<section class="wrap" id="features"><div class="num">機能とプライバシー</div><h2>本もノートも、手元に。</h2><div class="pair"><article id="formats"><h3>対応形式</h3><p>PDF は元のレイアウトで表示。DRM のない EPUB、TXT、HTML、Markdown では文字サイズを変更できます。</p></article><article id="privacy"><h3>端末に保存</h3><p>登録不要で広告もありません。初期設定では本とノートを端末に保存し、いつでも手動でバックアップ・復元できます。</p></article></div>
-<div id="pro" class="plans"><article class="plan"><h3>無料版</h3><small>iPhone　/　iPad</small><ul><li>全5形式の読み込みと閲覧</li><li>抜き書き、タグ、全文検索</li><li>抜き書きカードと年間レポート</li><li>標準 PDF と一冊ごとの Markdown 出力</li><li>手動バックアップと復元</li></ul></article><article class="plan"><h3>墨読 Pro</h3><small>買い切りまたは年額プラン</small><ul><li>無料版の全機能</li><li>限定テンプレート、背景変更、手書き署名</li><li>表紙と自動生成の目次</li><li>全ノートを Markdown で一括出力</li><li>iCloud 自動バックアップは最新5件を保持</li></ul></article></div><p class="fine">対象の年額プランは7日間無料でお試しいただけます。価格は App Store でご確認ください。契約終了後も端末内のデータは利用でき、保存済みの iCloud バックアップも無料で復元できます。</p></section>
+<section id="capture" class="chapterBand">
+  <div class="wrap">
+    <div class="num">17:00　 /　午後の抜き書き</div>
+    <h2>紙の本からも、画面からも。</h2>
+    <div class="leaves">
+      <article id="paper"><h3>ページを撮って、好きな行だけ</h3><p>ISBN や表紙を読み取って、本を登録。ページを撮影したら、残したい段落を選んでページ番号を添えます。文字の認識は端末内で行います。</p><div class="sample"><button type="button" class="plate scan" aria-label="拡大 · 読み取ったページから二つの段落を選択" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-scan.webp" width="900" height="1955" loading="lazy" decoding="async" alt="読み取ったページから二つの段落を選択"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+      <article id="collect"><h3>ハイライトも感想も、一緒に</h3><p>Kindle や WeChat読書のメモを本ごとに取り込めます。ほかのアプリで選んだ文章も墨読に共有。どの本に入れるか迷ったら、ひとまず受信箱へ。</p><div class="sample"><button type="button" class="plate import" aria-label="拡大 · 読み込むノートを本ごとに確認" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-import.webp" width="900" height="1955" loading="lazy" decoding="async" alt="読み込むノートを本ごとに確認"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+    </div>
+    <a class="further" href="support-ja.html#reading">本やノートの取り込み方 <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　夕暮れ　·　共有スタジオ</div><h2>一節を、<br>一枚のカードに。</h2><p>紙を選び、印を押し、手書きの署名を添えて。好きな言葉を読書作品館に収めたり、友だちに贈ったりできます。</p><a class="craft" href="#make">カードを作る ↓</a><a class="toGallery" href="#gallery">読書作品館 <span aria-hidden="true">↓</span></a><div class="tools"><button onclick="turn(0)">シンプルな白</button><button onclick="turn(1)">翡翠の夜</button><button onclick="turn(2)">羊皮紙</button></div></div>
+<div class="deck"><div class="stack"><button class="card front" aria-label="拡大 · シンプルな白" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/ja-card0.webp" alt="シンプルな白"></button><button class="card right" aria-label="拡大 · 翡翠の夜" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/ja-card1.webp" alt="翡翠の夜"></button><button class="card left" aria-label="拡大 · 羊皮紙" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" width="900" height="1020" src="assets/ja-card2.webp" alt="羊皮紙"></button></div><div class="pager"><button aria-label="前へ" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="次へ" onclick="turn(card+1)">→</button></div></div></div></section>
+<section id="gallery" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">19:30　 /　読書作品館</div>
+      <h2>一枚ずつ、一冊に。</h2>
+      <p>共有スタジオで紙の色とレイアウトを選び、作品館に保存。別々の本に出てくる同じ街の描写を、ひとつのシリーズにまとめられます。</p><p class="credit">無料テーマは3種類。画面には Pro テーマも含まれます。一括着せ替え、原寸画像の一括書き出し、記念冊子 PDF には Pro が必要です。</p>
+      <a class="further" href="support-ja.html#studio">作品と下書きの保存先 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="proofs"><button type="button" class="plate studio" aria-label="拡大 · 共有スタジオのテーマとプレビュー" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-studio.webp" width="900" height="1955" loading="lazy" decoding="async" alt="共有スタジオのテーマとプレビュー"><span aria-hidden="true">⤢</span>
+      </button><button type="button" class="plate gallery" aria-label="拡大 · 読書作品館のシリーズと保存したカード" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-gallery.webp" width="900" height="1955" loading="lazy" decoding="async" alt="読書作品館のシリーズと保存したカード"><span aria-hidden="true">⤢</span>
+      </button></div>
+  </div>
+</section>
+<section id="evening"><div class="wrap row"><figure class="inkPage"><img loading="lazy" decoding="async" width="900" height="755" src="assets/ja-calendar.webp" alt="統計画面の「落墨の日々」。2026年12月のカレンダーに、読んだ日や書いた日の墨の跡が濃淡で並ぶ"></figure><div class="nightNotes"><div class="num">22:30　 /　夜の読書</div><h2>本を閉じても、<br>その日は残る。</h2><p>読んだ日も、書き留めた一節も、墨読が残しておきます。</p><dl><div><dt>落墨の日々</dt><dd>読んだ日や書いた日は、カレンダーに墨の跡が残ります。たくさん読んだり書いたりした日ほど濃くなります。空白の日はそのままで、連続日数は数えません。</dd></div><div><dt>本を閉じるときのひとこと</dt><dd>3分以上読んで本を閉じると、「今回は 18 分読みました（30 ページから 42 ページまで）」のように表示されます。</dd></div><div><dt>自分の本からのお知らせ</dt><dd>お知らせに載るのは、読みかけの本や書き留めた一節。その日にもう読んでいれば届きません。</dd></div></dl></div></div></section>
+<section id="revisit" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">05:00　 /　翌朝</div>
+      <h2>あの一節を、もう一度。</h2>
+      <p>ホーム画面やロック画面に「毎日のひとこと」を。墨読のホームで「抜き書きを読み返す」をタップすれば、以前の一節に今の感想を書き添えられます。</p>
+      <a class="further" href="support-ja.html#days">読書リマインダーの設定方法 <span aria-hidden="true">→</span></a>
+    </div>
+    <button type="button" class="plate widget" aria-label="拡大 · ホーム画面の「毎日のひとこと」ウィジェット" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-widget.webp" width="900" height="1955" loading="lazy" decoding="async" alt="ホーム画面の「毎日のひとこと」ウィジェット"><span aria-hidden="true">⤢</span>
+      </button>
+  </div>
+</section>
+<section class="wrap" id="features"><div class="vault"><div><div class="num">機能とプライバシー</div><h2>本もノートも、手元に。</h2>
+   <p>機種変更の前にローカルバックアップを書き出せます。復元時は今あるデータを残し、競合する内容は別に保存。署名と個人の印は初期設定では対象外で、個別に追加できます。</p>
+   <a class="further" href="support-ja.html#backup">バックアップと機種変更 <span aria-hidden="true">→</span></a></div>
+   <div class="sample"><button type="button" class="plate backup" aria-label="拡大 · バックアップに署名と印を含める設定" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/ja-backup.webp" width="900" height="1955" loading="lazy" decoding="async" alt="バックアップに署名と印を含める設定"><span aria-hidden="true">⤢</span>
+      </button></div>
+ </div><div class="pair"><article id="formats"><h3>対応形式</h3><p>PDF は元のレイアウトで表示。DRM のない EPUB、TXT、HTML、Markdown では文字サイズを変更できます。</p></article><article id="privacy"><h3>端末に保存</h3><p>登録不要で広告もありません。初期設定では本とノートを端末に保存し、いつでも手動バックアップやデータを残す結合復元ができます。</p></article></div>
+<div id="pro" class="plans"><article class="plan"><h3>無料版</h3><small>iPhone　/　iPad</small><ul><li>全5形式の読み込みと閲覧</li><li>抜き書き、ページ文字認識、外部取り込み、ウィジェット</li><li>落墨の日々、読書のお知らせ、読み返しの感想</li><li>共有スタジオ（無料テーマ3種、一字印、読書作品館、初回 Pro 原画は無料保存）と年間レポート</li><li>標準 PDF と一冊ごとの Markdown 出力</li><li>端末バックアップとデータを残す結合復元</li></ul></article><article class="plan"><h3>墨読 Pro</h3><small>買い切りまたは年額プラン</small><ul><li>無料版の全機能</li><li>15種のテーマ、5種の画角、背景・フォント変更、手書き署名と蔵書印</li><li>読書作品館の一括着せ替え、原画 ZIP、アルバム PDF</li><li>ノートブックの表紙と自動目次、全ノートの一括 Markdown 出力</li><li>iCloud 自動バックアップは最新5件を保持</li></ul></article></div><p class="fine">対象の年額プランは7日間無料でお試しいただけます。価格は App Store でご確認ください。契約終了後も端末内のデータは利用でき、保存済みの iCloud バックアップも無料で復元できます。</p></section>
 <section class="scene finish" id="closing"><div class="eyebrow">05:30　 /　夜明け</div><h2>次のページで、<br>あの日の自分に出会う。</h2><a class="cta" target="_blank" rel="noopener" href="https://apps.apple.com/jp/app/id6743938509">App Store で見る<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M4 4h12v12"/></svg></a></section></main>
-<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-ja.html">ヘルプ</a><a href="privacy-policy-ja.html">プライバシー</a><a href="terms-of-use-ja.html">利用規約</a><a href="#updates">更新履歴</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>更新履歴</h2><h3>2.2.0</h3><div class="qa">
-      <p>日本語と繁体字中国語に対応しました。<a href="support-ja.html#language">表示言語の変更方法</a></p>
-    </div><h3>2.1.0</h3><ol>
+<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-ja.html">ヘルプ</a><a href="privacy-policy-ja.html">プライバシー</a><a href="terms-of-use-ja.html">利用規約</a><a href="#updates">更新履歴</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>更新履歴</h2><h3>2.2.0</h3><ol>
+        <li><span><strong>本棚、読み込み、データ消去の修正。</strong>本棚に追加した電子書籍が「書籍」に表示されるようになりました。WeChat読書のノートを再度読み込むと、後から追加した感想も残ります。「すべてのデータを消去」でフィードバックの下書きも削除されます。</span></li>
+        <li><span><strong>共有スタジオと読書作品館。</strong>15種のテーマ（無料3種・Pro 12種）と5種の画角に対応し、背景画像やフォント変更、手書き署名、蔵書印、スタイルの保存が使えます。共有時は署名・印章・私語のプレビュー表示が初期設定でオフになっており、都度切り替えられます。保存した高解像度の原画は読書作品館に集まり、シリーズ整理や Pro の一括着せ替え、原画 ZIP・アルバム PDF 書き出しに対応。契約前でも Pro 原画を初回1枚無料で保存できます。</span></li>
+        <li><span><strong>5つの外観テーマ。</strong>松煙、藍色、栗色、朱印、活字の5配色とライト／ダーク／システム連動を「設定 → 表示 → 外観」から選べます。</span></li>
+        <li><span><strong>ページ撮影の文字認識、外部取り込み、ウィジェット。</strong>端末上での紙面 OCR、ISBN バーコード読み取り、他アプリから墨読への共有、Kindle メモ・WeChat読書のノートの取り込み、ホーム画面の「抜き書きを読み返す」、ホーム・ロック画面ウィジェットを追加しました。</span></li>
+        <li><span><strong>落墨の日々と、本を閉じるときのひとこと。</strong>統計画面のカレンダーに、読んだ日や書いた日の墨の跡が残ります。3分以上読んで本を閉じると、読んだ時間と位置を表示します。読書時間はこの端末にのみ記録します。</span></li>
+        <li><span><strong>読書のお知らせを刷新。</strong>読みかけの本や書き留めた一節をお知らせし、タップすると続きが開きます。読んだ日は届きません。書名と抜き書きを隠すこともできます。</span></li>
+        <li><span><strong>紙の本がもっと記録しやすく。</strong>奥付や表紙を撮って書誌情報を入力し、読んだページ番号を更新できます。本が決まっていない抜き書きは受信箱に入り、まとめて整理できます。</span></li>
+        <li><span><strong>ホームを整理。</strong>「メモする」「書き抜く」「読み取る」を一列に並べました。新しいノートが読書中の本に自動で紐づくことはなくなりました。</span></li>
+        <li><span><strong>データを残す結合復元と作品館のプライバシー設定。</strong>端末・iCloud バックアップの復元が結合方式になり、既存の書籍・ノート・作品・下書き・ゴミ箱を残したまま競合分を別保存します。作品と下書きはバックアップに含まれ、署名と印章は初期設定で除外され、「設定 → バックアップと復元 → 作品館と個人素材」から個別に切り替えられます。</span></li>
+        <li><span><strong>日本語と繁体字中国語に対応しました。</strong><a href="support-ja.html#language">表示言語の変更方法</a></span></li>
+      </ol><h3>2.1.0</h3><ol>
         <li><span><strong>EPUB に対応。</strong>DRM のない EPUB 2 と EPUB 3 を、挿絵と目次を残したまま、画面幅に合わせて読めます。</span></li>
         <li><span><strong>2026年の読書振り返り。</strong>ノートの数や読んだ冊数、最も多く書き込んだ本、心に残った一節を一枚に。12月と1月にホームと統計画面から開けます。端末上で作成でき、Pro は不要です。</span></li>
         <li><span>アプリアイコンを新しくしました。</span></li>
         <li><span>統計の読書冊数に、今年読書記録を付けた本の数が表示されるようになりました。</span></li>
         <li><span>英語版で一部表示されなかった文言を補いました。</span></li>
       </ol></div></footer><dialog><button aria-label="閉じる" onclick="this.parentNode.close()">×</button><img alt=""></dialog>
-<script type="application/json" id="screens">{"tabs": ["ホーム", "本棚", "読書画面", "抜き書き", "ノートブック", "統計", "年間レポート"], "steps": [["昨日の続きから。", "墨読を開くと、読んでいる本と最近のノートが並びます。前回の続きから、すぐに読み始められます。"], ["紙の本も、電子書籍も。", "ファイルを取り込んだり、紙の本の書名と著者を登録したり。読み始めた本も、もうすぐ読み終える本も同じ本棚に。"], ["読みやすい一ページに。", "紙の色や文字の大きさを調整できます。心に留まった文章を選んで、そのまま抜き書きに。"], ["言葉と、その日の気持ちを。", "抜き書きに感想やタグを添えて。読書画面から保存した一節をタップすると、元の箇所に戻れます。"], ["何冊もの本から、一冊を編む。", "複数の本から集めた文章を並べ替え、序文を添えてテーマノートブックに。PDF に書き出して読み返せます。"], ["読書の足跡をたどる。", "読書記録とノートの数を見ながら、思わず手を止めて考えた本をもう一度探せます。"], ["一年を一枚に。", "毎年12月と翌年1月に、読んだ本、書き留めたノート、心に残った一節を年間レポートで振り返れます。"]], "zoom": "拡大"}</script>
+<script type="application/json" id="screens">{"tabs": ["ホーム", "本棚", "読書画面", "抜き書き", "ノートブック", "統計", "年間レポート"], "steps": [["昨日の続きから。", "墨読を開けば、前回の続きからすぐに読めます。メモ、書き抜き、ページの読み取りも同じ画面から。"], ["紙の本も電子書籍も、同じ本棚に。", "リーダーで「その他 → 本棚に追加」を選ぶと、紙の本と一緒に「書籍」に並びます。表紙をタップして続きを読めます。"], ["読みやすい一ページに。", "紙の色や文字の大きさを調整できます。心に留まった文章を選んで、そのまま抜き書きに。"], ["言葉と、その日の気持ちを。", "抜き書きに感想やタグを添えて。読書画面から保存した一節をタップすると、元の箇所に戻れます。"], ["何冊もの本から、一冊を編む。", "複数の本から集めた文章を並べ替え、序文を添えてテーマノートブックに。PDF に書き出して読み返せます。"], ["読んだ日には、墨の跡。", "「落墨の日々」は、読んだ日や書いた日をカレンダーに残します。日付をタップすると、その日のノートと読書時間が見られます。"], ["一年を一枚に。", "毎年12月と翌年1月に、読んだ本、書き留めたノート、心に残った一節を年間レポートで振り返れます。"]], "zoom": "拡大"}</script>
 </body>
 </html>

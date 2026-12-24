@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>InkReads Privacy Policy</title>
-  <meta name="description" content="InkReads Privacy Policy (updated December 8, 2026): local-first, ad-free, no account system, and no developer servers.">
+  <meta name="description" content="InkReads Privacy Policy (updated December 24, 2026): local-first, ad-free, no account system, and no developer servers.">
   <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151614" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://justdoios.top/InkReads/privacy-policy-en.html">
@@ -47,9 +47,9 @@
 
 <main id="main" class="wrap">
 <article class="legal">
-  <p class="meta">Privacy · Version 2.1.0 and later</p>
+  <p class="meta">Privacy · Version 2.2.0 and later</p>
     <h1>InkReads Privacy Policy</h1>
-    <p class="dated">Last updated: December 8, 2026</p>
+    <p class="dated">Last updated: December 24, 2026</p>
 
   <div class="summary">
     <p><strong>Core promise:</strong> InkReads is a <strong>local-first, ad-free</strong> reading and note-taking app. There is no account system and no developer-owned backend server. Your notes, books, and Year in Review stay on your device. The App goes online only when you import a file from a download link, purchase/restore InkReads Pro, or enable optional Pro iCloud automatic backup.</p>
@@ -67,13 +67,14 @@
     <li><strong>Reading bookmarks</strong>: reading positions in local books.</li>
     <li><strong>PDF passwords</strong>: passwords you enter for encrypted PDFs are stored in this device’s Keychain (this device only) so the file unlocks next time. They are not included in backups and are never uploaded.</li>
     <li><strong>Reading stats and Year in Review</strong>: in-app statistics and the seasonal Year in Review card (shown in December and January, such as the 2026 Year in Review) are computed live from your local library and notes—<strong>100% on-device with no server upload</strong>.</li>
-    <li><strong>Share history and preferences</strong>: local records of generated share cards, card templates, fonts, paper-and-ink themes, and notification settings.</li>
+    <li><strong>Reading time and usage counts</strong>: reading time totalled by day (used for Days in Ink in Stats) and the creation and backup counts shown on the InkReads Pro page. They stay on this device, are not included in backups, and are never uploaded.</li>
+    <li><strong>Share studio, Reading gallery and preferences</strong>: saved full-size prints, drafts, series, reusable styles, custom backgrounds and fonts, handwritten signatures, personal book seals, appearance themes, and notification settings—all stored on your device. Public sharing hides signatures, seals, and personal notes by default, with per-share toggles.</li>
   </ul>
   <p>This data is stored with Apple Core Data and the app documents directory, and is shared inside the App Group for features such as reading progress. <strong>The App does not upload this content to developer-owned servers, and does not use it for advertising or marketing.</strong></p>
 
   <h3>1.2 Optional Pro iCloud automatic backup (your own iCloud only)</h3>
   <ul>
-    <li>If you unlock InkReads Pro and turn on “iCloud automatic backup,” the App saves reading-data snapshots (books, notes, images, bookmarks, topic notebooks, and optionally local book files you include) directly to <strong>your Apple account’s private iCloud Drive container</strong> (<code>iCloud.com.shavekevin.InkReads</code>), keeping up to the 5 most recent snapshots.</li>
+    <li>If you unlock InkReads Pro and turn on “iCloud automatic backup,” the App saves reading-data snapshots (books, notes, images, bookmarks, topic notebooks, Reading gallery works and drafts, and optionally local book files you include) directly to <strong>your Apple account’s private iCloud Drive container</strong> (<code>iCloud.com.shavekevin.InkReads</code>), keeping up to the 5 most recent snapshots. Handwritten signatures and personal seals are excluded from cloud snapshots by default and are included only if you explicitly enable them in Settings → Backup &amp; Restore → Gallery and personal assets.</li>
     <li>That private container belongs to your Apple account and is protected by Apple iCloud security and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. The developer cannot view, access, or export your cloud snapshots.</li>
     <li>You can turn automatic backup off at any time. Even after a subscription ends, you can still browse and restore existing cloud snapshots for free.</li>
   </ul>
@@ -104,7 +105,7 @@
   <ul>
     <li><strong>Camera</strong>: capture book covers or note images, recognize text from a book page on your device, or scan a book's ISBN barcode. Page photos are used only for recognition and are never saved or uploaded.</li>
     <li><strong>Photos</strong>: choose images for covers, notes, or card backgrounds; save quote cards, book share cards, and Year in Review cards to Photos.</li>
-    <li><strong>Notifications</strong>: reading reminders. You can turn these off in system Settings at any time.</li>
+    <li><strong>Notifications</strong>: reading reminders. They are scheduled on your device and by default show the title you are reading or a line you saved, so this text may appear on your Lock Screen. You can turn off “Show titles and excerpts in reminders” in Settings → Reading, or turn off notifications in system Settings at any time.</li>
   </ul>
   <p>The App does not request location, microphone, contacts, health, or other permissions.</p>
 
@@ -113,9 +114,9 @@
 
   <h2>3. Storage and retention</h2>
   <ul>
-    <li><strong>On-device storage</strong>: Core Data (App Group), documents directory (note images and local books), application support (topic notebooks), and preferences (lightweight settings and bookmarks). Text you share to InkReads from other apps is held briefly in the App Group directory on your device and deleted once the App turns it into a note; Home Screen and Lock Screen widgets read only an excerpt snapshot generated on your device and never go online.</li>
-    <li><strong>Local backup and export</strong>: You can export a full local JSON backup or per-book Markdown for free at any time, and Pro users can export a full Markdown vault package. Local restore replaces all data; the App creates a rollback snapshot first and restores it automatically if restore fails.</li>
-    <li><strong>Retention</strong>: Local data remains until you delete it, clear all data, or uninstall the App. Cloud snapshots remain in your iCloud Drive until you remove them or they roll past the 5-snapshot limit.</li>
+    <li><strong>On-device storage</strong>: Core Data (App Group), documents directory (note images and local books), application support (topic notebooks, Reading gallery works, drafts, and personal assets such as signatures and seals), and preferences (lightweight settings and bookmarks). Text you share to InkReads from other apps is held briefly in the App Group directory on your device and deleted once the App turns it into a note; Home Screen and Lock Screen widgets read only an excerpt snapshot generated on your device and never go online.</li>
+    <li><strong>Local backup and export</strong>: You can export a full local JSON backup or per-book Markdown for free at any time, and Pro users can export a full Markdown vault package. Handwritten signatures and personal seals are excluded from backups by default and can be toggled separately in Settings → Backup &amp; Restore → Gallery and personal assets. Local restore performs a <strong>non-destructive merge</strong>: existing local books, notes, images, works, drafts, and Recycle Bin are kept, duplicates are skipped, conflicts are saved as separate copies, and you can preview changes before confirming; the App creates a rollback snapshot first and restores it automatically if merging fails.</li>
+    <li><strong>Retention</strong>: Local data remains until you delete it, erase all data, or uninstall the App. Using “Erase all data” removes books, notes, images, topic notebooks, Reading gallery works, drafts, personal assets, unsaved note drafts, unsent feedback drafts, encrypted PDF Keychain passwords, pending Share Inbox items, and widget snapshots on this device. Cloud snapshots remain in your iCloud Drive until you remove them or they roll past the 5-snapshot limit.</li>
   </ul>
 
   <h2>4. Sharing</h2>

@@ -18,17 +18,18 @@
   <link rel="alternate" hreflang="x-default" href="https://justdoios.top/InkReads/">
   <link rel="icon" href="assets/site-icon.webp">
   <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="home.css?v=2303">
+  <link rel="stylesheet" href="home.css?v=2304">
   <script src="language.js?v=2304" defer></script>
-  <script defer src="home.js?v=2301"></script>
+  <script defer src="home.js?v=2302"></script>
   <noscript><style>#read{height:auto;min-height:0}.tour{position:static;height:auto;padding:48px 0}.craft,.motion,.chapters,.subtabs,.mobileTour,.zoom,.burger,.pager,.tools{display:none}.screen{height:70vh}header nav{display:flex;position:static;flex-wrap:wrap}header .wrap{height:auto;flex-wrap:wrap}header{position:static}</style></noscript>
 <link rel="preload" as="image" href="assets/hills.webp">
+  <link rel="stylesheet" href="chapters.css?v=2201">
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
 <header><div class="wrap">
 <a class="brand" href="#opening"><img src="assets/site-icon.webp" alt="">墨讀<span>InkReads</span></a>
-<nav id="navigation"><a href="#read" >閱讀體驗</a><a href="#studio" >書摘工作室</a><a href="#features" >功能與隱私</a><a href="support-zh-hant.html" >說明</a></nav>
+<nav id="navigation"><a href="#read" >閱讀體驗</a><a href="#capture">摘錄與匯入</a><a href="#studio" >分享工作室</a><a href="#evening">夜讀</a><a href="#features" >功能與隱私</a><a href="support-zh-hant.html" >說明</a></nav>
 <details class="language-picker notranslate" translate="no">
     <summary aria-label="語言 · 繁體中文">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
@@ -49,24 +50,81 @@
 <div id="use"></div>
 <section id="read" aria-label="閱讀體驗"><div class="tour wrap">
 <div class="chapters"><button onclick="go(selected[0])"><small>01</small>閱讀</button><button onclick="go(selected[1])"><small>02</small>記錄</button><button onclick="go(selected[2])"><small>03</small>整理</button><button onclick="go(selected[3])"><small>04</small>回顧</button></div>
-<div class="story"><div class="num"></div><h2>接著昨天，<span>往下讀。</span></h2><p>開啟墨讀，在讀的書和最近的筆記都在手邊。從上次停下的地方，接著讀。</p><div class="subtabs"><button onclick="go(0)">首頁</button><button onclick="go(1)">書架</button><button onclick="go(2)">閱讀器</button><button onclick="go(3)">摘錄</button><button onclick="go(4)">筆記冊</button><button onclick="go(5)">統計</button><button onclick="go(6)">年報</button></div></div>
+<div class="story"><div class="num"></div><h2>接著昨天，<span>往下讀。</span></h2><p>開啟墨讀，從上次停下的地方接著讀。寫筆記、製作書摘、拍書摘錄，也都在這一頁。</p><div class="subtabs"><button onclick="go(0)">首頁</button><button onclick="go(1)">書架</button><button onclick="go(2)">閱讀器</button><button onclick="go(3)">摘錄</button><button onclick="go(4)">筆記冊</button><button onclick="go(5)">統計</button><button onclick="go(6)">年報</button></div></div>
 <div class="mobileTour"><button aria-label="上一張" onclick="go(step-1)">←</button><span aria-live="polite"></span><button aria-label="下一張" onclick="go(step+1)">→</button></div>
 <div class="screen"><button class="phone" onclick="enlarge(this.querySelector('img'))"><img src="assets/zh-Hant-home.webp" alt="首頁"><i class="leaf" aria-hidden="true"></i></button><button class="zoom" aria-label="放大檢視" onclick="enlarge($('.phone img'))">⤢</button></div>
 </div></section>
-<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　暮色　·　書摘工作室</div><h2>這一句，<span>值得單獨一頁。</span></h2><p>換一張紙，落一枚印。把喜歡的段落存進相簿，或分享給朋友。</p><a class="craft" href="#make">製作書摘 ↓</a><div class="tools"><button onclick="turn(0)">簡約白</button><button onclick="turn(1)">墨玉夜讀</button><button onclick="turn(2)">羊皮暖調</button></div></div>
-<div class="deck"><div class="stack"><button class="card front" aria-label="放大檢視 · 簡約白" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" src="assets/zh-Hant-card0.webp" alt="簡約白"></button><button class="card right" aria-label="放大檢視 · 墨玉夜讀" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" src="assets/zh-Hant-card1.webp" alt="墨玉夜讀"></button><button class="card left" aria-label="放大檢視 · 羊皮暖調" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" src="assets/zh-Hant-card2.webp" alt="羊皮暖調"></button></div><div class="pager"><button aria-label="上一張" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="下一張" onclick="turn(card+1)">→</button></div></div></div></section>
-<section class="wrap" id="features"><div class="num">功能與隱私</div><h2>你的書，留在你手裡。</h2><div class="pair"><article id="formats"><h3>可讀格式</h3><p>PDF 保留原版面。EPUB、TXT、HTML 和 Markdown 可以調整字號。僅支援無 DRM 保護的 EPUB。</p></article><article id="privacy"><h3>本機儲存</h3><p>無需註冊，沒有廣告。書和筆記預設儲存在裝置上，可隨時手動備份與還原。</p></article></div>
-<div id="pro" class="plans"><article class="plan"><h3>免費</h3><small>iPhone　/　iPad</small><ul><li>匯入與閱讀五種格式</li><li>摘錄、標籤、全文搜尋</li><li>書摘卡片與年度報告</li><li>基礎 PDF 與單本 Markdown 匯出</li><li>手動備份與恢復</li></ul></article><article class="plan"><h3>墨讀 Pro</h3><small>永久買斷或年繳訂閱</small><ul><li>包含全部免費功能</li><li>進階範本、自訂背景與親筆落款</li><li>筆記冊封面與自動目錄</li><li>全部筆記批次匯出 Markdown</li><li>iCloud 自動備份，保留最近 5 份快照</li></ul></article></div><p class="fine">符合條件的年費方案可免費試用 7 天，價格以 App Store 為準。訂閱到期後，本機內容仍可使用，已有云端快照也能免費恢復。</p></section>
+<section id="capture" class="chapterBand">
+  <div class="wrap">
+    <div class="num">17:00　 /　午後摘錄</div>
+    <h2>從紙頁到螢幕，隨手摘錄。</h2>
+    <div class="leaves">
+      <article id="paper"><h3>拍一頁，挑幾行</h3><p>掃 ISBN 或拍下封面，先把書加進來。再拍一頁，勾選想摘的段落，記下頁碼。文字辨識就在裝置上完成。</p><div class="sample"><button type="button" class="plate scan" aria-label="放大檢視 · 拍書辨識後選取兩段原文" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-scan.webp" width="900" height="1955" loading="lazy" decoding="async" alt="拍書辨識後選取兩段原文"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+      <article id="collect"><h3>畫線和想法，一起帶來</h3><p>匯入 Kindle 剪貼或微信讀書筆記，按書整理。也可以從其他 App 分享文字到墨讀，還沒選好書的摘錄先放進收集箱。</p><div class="sample"><button type="button" class="plate import" aria-label="放大檢視 · 依書籍預覽要匯入的筆記" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-import.webp" width="900" height="1955" loading="lazy" decoding="async" alt="依書籍預覽要匯入的筆記"><span aria-hidden="true">⤢</span>
+      </button></div></article>
+    </div>
+    <a class="further" href="support-zh-hant.html#reading">如何匯入書和筆記 <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<section id="studio"><div class="wrap row"><div class="nightText"><div class="num">17:30　 /　暮色　·　分享工作室</div><h2>這一句，<span>值得單獨一頁。</span></h2><p>換一張紙，落一枚印，添一筆手寫簽名。把喜歡的段落存進閱讀作品館，或分享給朋友。</p><a class="craft" href="#make">製作書摘 ↓</a><a class="toGallery" href="#gallery">閱讀作品館 <span aria-hidden="true">↓</span></a><div class="tools"><button onclick="turn(0)">簡約白</button><button onclick="turn(1)">墨玉夜讀</button><button onclick="turn(2)">羊皮暖調</button></div></div>
+<div class="deck"><div class="stack"><button class="card front" aria-label="放大檢視 · 簡約白" onclick="card===0?enlarge(this.querySelector('img')):turn(0)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/zh-Hant-card0.webp" alt="簡約白"></button><button class="card right" aria-label="放大檢視 · 墨玉夜讀" onclick="card===1?enlarge(this.querySelector('img')):turn(1)"><img loading="lazy" decoding="async" width="900" height="900" src="assets/zh-Hant-card1.webp" alt="墨玉夜讀"></button><button class="card left" aria-label="放大檢視 · 羊皮暖調" onclick="card===2?enlarge(this.querySelector('img')):turn(2)"><img loading="lazy" decoding="async" width="900" height="1020" src="assets/zh-Hant-card2.webp" alt="羊皮暖調"></button></div><div class="pager"><button aria-label="上一張" onclick="turn(card-1)">←</button><span aria-live="polite"></span><button aria-label="下一張" onclick="turn(card+1)">→</button></div></div></div></section>
+<section id="gallery" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">19:30　 /　閱讀作品館</div>
+      <h2>一張張，收成一冊。</h2>
+      <p>為摘錄選好紙色和版式，存進作品館。幾本書裡寫到的同一座城，可以收在一個系列裡。</p><p class="credit">3 套主題免費。圖中含 Pro 樣式，批次換裝、原圖打包與紀念冊 PDF 需開通 Pro。</p>
+      <a class="further" href="support-zh-hant.html#studio">作品與草稿在哪裡 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="proofs"><button type="button" class="plate studio" aria-label="放大檢視 · 分享工作室的主題和卡片預覽" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-studio.webp" width="900" height="1955" loading="lazy" decoding="async" alt="分享工作室的主題和卡片預覽"><span aria-hidden="true">⤢</span>
+      </button><button type="button" class="plate gallery" aria-label="放大檢視 · 閱讀作品館裡的系列與書摘卡片" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-gallery.webp" width="900" height="1955" loading="lazy" decoding="async" alt="閱讀作品館裡的系列與書摘卡片"><span aria-hidden="true">⤢</span>
+      </button></div>
+  </div>
+</section>
+<section id="evening"><div class="wrap row"><figure class="inkPage"><img loading="lazy" decoding="async" width="900" height="755" src="assets/zh-Hant-calendar.webp" alt="統計頁「落墨的日子」：2026 年 12 月的月曆，讀過或記過的日子落著深淺不一的墨點"></figure><div class="nightNotes"><div class="num">22:30　 /　夜讀</div><h2>闔上書，<span>這一天還在。</span></h2><p>讀過的日子和寫下的句子，墨讀都替你留著。</p><dl><div><dt>落墨的日子</dt><dd>讀過或記過的日子，在月曆上落一點墨，讀的、記的越多，墨色越深。空白的日子就讓它空著，不算連續天數。</dd></div><div><dt>闔上書時的一句話</dt><dd>讀滿三分鐘再闔上書，會看到「這次讀了 18 分鐘，從第 30 頁到第 42 頁」。</dd></div><div><dt>用你自己的書提醒你</dt><dd>提醒裡是在讀的那本書，或你記下的一句話。今天讀過，就不再提醒。</dd></div></dl></div></div></section>
+<section id="revisit" class="chapterBand">
+  <div class="wrap spread">
+    <div><div class="num">05:00　 /　再次相遇</div>
+      <h2>再讀一遍，想法變了嗎？</h2>
+      <p>把「每日一句」放到主畫面或鎖定畫面。想再寫幾句，就回到墨讀首頁，點「重讀一條」，在原來的摘錄旁寫下今天的想法。</p>
+      <a class="further" href="support-zh-hant.html#days">設定閱讀提醒 <span aria-hidden="true">→</span></a>
+    </div>
+    <button type="button" class="plate widget" aria-label="放大檢視 · 主畫面上的「每日一句」小工具" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-widget.webp" width="900" height="1955" loading="lazy" decoding="async" alt="主畫面上的「每日一句」小工具"><span aria-hidden="true">⤢</span>
+      </button>
+  </div>
+</section>
+<section class="wrap" id="features"><div class="vault"><div><div class="num">功能與隱私</div><h2>你的書，<span>留在你手裡。</span></h2>
+   <p>換裝置時，匯出一份本機備份。還原時會保留已有內容，衝突的版本另存。手寫簽名和私人印章預設不備份，可以分別開啟。</p>
+   <a class="further" href="support-zh-hant.html#backup">備份與換機指南 <span aria-hidden="true">→</span></a></div>
+   <div class="sample"><button type="button" class="plate backup" aria-label="放大檢視 · 匯出本機備份時的簽名與印章選項" onclick="enlarge(this.querySelector('img'))">
+        <img src="assets/zh-Hant-backup.webp" width="900" height="1955" loading="lazy" decoding="async" alt="匯出本機備份時的簽名與印章選項"><span aria-hidden="true">⤢</span>
+      </button></div>
+ </div><div class="pair"><article id="formats"><h3>可讀格式</h3><p>PDF 保留原版面。EPUB、TXT、HTML 和 Markdown 可以調整字號。僅支援無 DRM 保護的 EPUB。</p></article><article id="privacy"><h3>本機儲存</h3><p>無需註冊，沒有廣告。書和筆記預設儲存在裝置上，可隨時手動備份並無損合併還原。</p></article></div>
+<div id="pro" class="plans"><article class="plan"><h3>免費</h3><small>iPhone　/　iPad</small><ul><li>匯入與閱讀五種格式</li><li>摘錄、拍書頁識字、外部匯入與桌面小工具</li><li>落墨的日子、閱讀提醒與再讀感悟</li><li>分享工作室（3 套免費主題、單字印、作品館，首張 Pro 原作免費儲存）與年度報告</li><li>基礎 PDF 與單本 Markdown 匯出</li><li>本機備份與無損合併恢復</li></ul></article><article class="plan"><h3>墨讀 Pro</h3><small>永久買斷或年繳訂閱</small><ul><li>包含全部免費功能</li><li>15 套主題、5 種畫幅、自訂背景與字型、手寫簽名與私人印匣</li><li>閱讀作品館批次換裝、高畫質原圖包與紀念冊 PDF</li><li>筆記冊封面與自動目錄、全部筆記批次匯出 Markdown</li><li>iCloud 自動備份，保留最近 5 份快照</li></ul></article></div><p class="fine">符合條件的年費方案可免費試用 7 天，價格以 App Store 為準。訂閱到期後，本機內容仍可使用，已有雲端快照也能免費恢復。</p></section>
 <section class="scene finish" id="closing"><div class="eyebrow">05:30　 /　破曉</div><h2>下一次翻開，<br>遇見曾經的自己。</h2><a class="cta" target="_blank" rel="noopener" href="https://apps.apple.com/tw/app/id6743938509">在 App Store 下載<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4M4 4h12v12"/></svg></a></section></main>
-<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-zh-hant.html">使用說明</a><a href="privacy-policy-zh-hant.html">隱私權政策</a><a href="terms-of-use-zh-hant.html">使用條款</a><a href="#updates">版本更新</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>版本更新</h2><h3>2.2.0</h3><div class="qa">
-      <p>新增日語和繁體中文介面。 <a href="support-zh-hant.html#language">如何切換介面語言</a></p>
-    </div><h3>2.1.0</h3><ol>
+<footer class="wrap foot"><b>© 2026 InkReads</b><a href="support-zh-hant.html">使用說明</a><a href="privacy-policy-zh-hant.html">隱私權政策</a><a href="terms-of-use-zh-hant.html">使用條款</a><a href="#updates">版本更新</a><a href="mailto:inkreads@163.com">inkreads@163.com</a><small>InkReads 2.2.0　·　iOS 16.6+</small><div class="versions" id="updates"><h2>版本更新</h2><h3>2.2.0</h3><ol>
+        <li><span><strong>書架、匯入與清除資料。</strong>修正電子書加入書架後未顯示的問題。再次匯入微信讀書筆記時，後來補寫的想法也能保留。「清除所有資料」會一併刪除本機的意見回饋草稿。</span></li>
+        <li><span><strong>分享工作室與閱讀作品館。</strong>提供 15 套主題（免費 3 套、Pro 12 套）與 5 種畫幅，支援自訂背景與字型、手寫簽名、私人藏書印和樣式復用；對外分享預設隱藏簽名、印章與私語並可逐項切換。收藏的高畫質原作存入閱讀作品館，支援按系列整理及 Pro 批次換裝、原圖包與紀念冊 PDF；無需訂閱即可免費儲存首張 Pro 原作。</span></li>
+        <li><span><strong>五套介面外觀。</strong>新增松煙、靛青、栗殼、朱印、鉛字五套配色，並支援淺色、深色與跟隨系統，可在「設定 → 顯示 → 外觀」切換。</span></li>
+        <li><span><strong>拍書頁識字、外部匯入與小工具。</strong>支援本機拍攝書頁辨識文字、掃描 ISBN 條碼、從其他應用「分享到墨讀」、匯入 Kindle 剪貼與微信讀書筆記，並新增「每日一句」桌面與鎖定畫面小工具及首頁「重讀一條」。</span></li>
+        <li><span><strong>落墨的日子與闔書一句。</strong>統計頁新增月曆，讀過或記過的日子留下墨跡；讀滿 3 分鐘闔上書，會告訴你這次讀了多久、讀到哪裡。閱讀時長只記在本機。</span></li>
+        <li><span><strong>閱讀提醒重寫。</strong>提醒裡是在讀的書或你記下的一句，點按直接接著讀；當天讀過就不再提醒，也可以關閉書名和摘句。</span></li>
+        <li><span><strong>紙本書更好記。</strong>拍版權頁或封面填寫書目，隨手更新讀到的頁碼；沒有歸到書裡的摘錄先進收集箱，可以批量整理。</span></li>
+        <li><span><strong>首頁整理。</strong>「寫筆記」「製作書摘」「拍書摘錄」放在一排，寫筆記不再預設關聯在讀的書。</span></li>
+        <li><span><strong>無損合併恢復與作品館隱私備份。</strong>從本機或 iCloud 備份恢復改為無損合併，保留本機已有書籍、筆記、作品、草稿與回收站，衝突自動另存。備份包含作品與草稿，簽名與印章預設不備份，可在「設定 → 備份與恢復 → 作品館與私人素材」分別開關。</span></li>
+        <li><span><strong>新增繁體中文和日語介面。</strong><a href="support-zh-hant.html#language">如何切換介面語言</a></span></li>
+      </ol><h3>2.1.0</h3><ol>
         <li><span><strong>可以讀 EPUB 了。</strong>沒有 DRM 保護的 EPUB 2 和 EPUB 3 可以匯入，在墨讀裡重排閱讀，插圖和目錄都保留。</span></li>
         <li><span><strong>2026 閱讀年報。</strong>這一年記了多少筆記、讀過幾本書、哪本書筆記最多、哪句話最打動你，生成一張圖。12 月和 1 月在首頁和統計頁可以開啟，在本機生成，不需要 Pro。</span></li>
         <li><span><strong>新的應用圖示。</strong></span></li>
         <li><span>統計頁的「已讀書籍」，改為顯示今年有閱讀記錄的書的數量。</span></li>
         <li><span>補上了英文介面裡缺失的幾處文字。</span></li>
       </ol></div></footer><dialog><button aria-label="關閉" onclick="this.parentNode.close()">×</button><img alt=""></dialog>
-<script type="application/json" id="screens">{"tabs": ["首頁", "書架", "閱讀器", "摘錄", "筆記冊", "統計", "年報"], "steps": [["接著昨天，往下讀。", "開啟墨讀，在讀的書和最近的筆記都在手邊。從上次停下的地方，接著讀。"], ["紙書和電子書，同架。", "匯入檔案，也可以手動新增書名和作者。在同一座書架上，看看哪本還沒開始，哪本快要讀完。"], ["把書頁調得舒服些。", "換一種紙色，調大字號。遇到喜歡的一句，選中文字就能摘錄。"], ["摘一句，寫下此刻。", "給摘錄添一段想法，打上標籤。以後重讀，還能從閱讀器摘錄跳回原文。"], ["幾本書，也能編成一冊。", "把不同書裡的段落放在一起，調換順序，補一篇前言。最後匯出 PDF，留給自己慢慢翻。"], ["看看最近在讀什麼。", "翻看閱讀記錄和筆記數量，找回那些曾經讓你停筆思考的書。"], ["把一年，翻成一頁。", "每年十二月和次年一月，把讀過的書、寫下的筆記和最喜歡的一句留在年度報告裡。"]], "zoom": "放大檢視"}</script>
+<script type="application/json" id="screens">{"tabs": ["首頁", "書架", "閱讀器", "摘錄", "筆記冊", "統計", "年報"], "steps": [["接著昨天，往下讀。", "開啟墨讀，從上次停下的地方接著讀。寫筆記、製作書摘、拍書摘錄，也都在這一頁。"], ["紙書和電子書，放在一起。", "在閱讀器裡點「更多 → 加入書架」，電子書就會和紙書一起出現在「書籍」。點封面，接著讀。"], ["把書頁調得舒服些。", "換一種紙色，調大字號。遇到喜歡的一句，選中文字就能摘錄。"], ["摘一句，寫下此刻。", "給摘錄添一段想法，打上標籤。以後重讀，還能從閱讀器摘錄跳回原文。"], ["幾本書，也能編成一冊。", "把不同書裡的段落放在一起，調換順序，補一篇前言。最後匯出 PDF，留給自己慢慢翻。"], ["哪天讀過，都有墨跡。", "「落墨的日子」把讀過、記過的日子標在月曆上。點開一天，看看那天寫下了什麼、讀了多久。"], ["把一年，翻成一頁。", "每年十二月和次年一月，把讀過的書、寫下的筆記和最喜歡的一句留在年度報告裡。"]], "zoom": "放大檢視"}</script>
 </body>
 </html>

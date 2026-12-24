@@ -61,10 +61,13 @@
   </section>
 
   <section class="wrap chapter" aria-labelledby="language">
-    <header><h2 id="language">App language</h2></header>
+    <header><h2 id="language">App language &amp; appearance</h2></header>
     <div class="qa">
       <h3>How do I change the app language?</h3>
       <p>InkReads follows your device language by default. In InkReads, open <span class="path">Settings → Display → Language</span> and choose from Simplified Chinese, Traditional Chinese, English and Japanese. Select Follow System to use your device language again.</p>
+
+      <h3>How do I change the appearance theme?</h3>
+      <p>Open <span class="path">Settings → Display → Appearance</span> to pick from five palettes—Soot, Indigo, Chestnut, Vermilion and Type—along with Light, Dark or System mode.</p>
     </div>
   </section>
 
@@ -91,7 +94,53 @@
       <p>While reading, tap Aa in the bottom bar and change Encoding to Simplified GBK or Traditional Big5.</p>
 
       <h3>Can I take notes on a paper book?</h3>
-      <p>Yes. Add the book to your bookshelf by hand with its title and author, then link your notes to it and add page numbers.</p>
+      <p>Yes. Add the book by hand, scan its ISBN barcode, or photograph the copyright page or cover to fill in the details, then update your page number as you read. To capture a printed passage, use on-device page text recognition and record the page number; page photos are used only for recognition and are never saved or uploaded.</p>
+
+      <h3>How do I import excerpts from other apps or platforms?</h3>
+      <ul>
+        <li>Select text in another app and choose Share → InkReads; it will be ready to save as a note the next time you open InkReads.</li>
+        <li>Open <span class="path">Settings → Excerpts &amp; Export</span> to import Kindle clippings (My Clippings.txt) and WeRead notes.</li>
+        <li>Add the Daily Excerpt widget to your Home Screen or Lock Screen, or tap “Revisit an Excerpt” on Home. Widgets read only a local snapshot and never go online.</li>
+      </ul>
+
+      <h3>What is the Inbox?</h3>
+      <p>Excerpts you share from other apps, or scan from a page without choosing a book, wait in the Inbox at the top of Notes. Open it to link them to books one at a time, or select several and organize them together.</p>
+      <h3>Where is my imported ebook?</h3>
+      <p>Open the file in Bookshelf → Local files. In the reader, tap More → Add to Bookshelf. Your ebook appears alongside paper books in Books. Tap its cover to resume.</p>
+
+      <h3>How do I bring in a thought added later in WeRead?</h3>
+      <p>Export your notes from WeRead again with both highlights and thoughts, then import the updated notes. InkReads keeps later thoughts even on highlights you imported before.</p>
+    </div>
+  </section>
+
+  <section class="wrap chapter" aria-labelledby="studio">
+    <header><h2 id="studio">Share studio &amp; Reading gallery</h2></header>
+    <div class="qa">
+      <h3>What is free in Share studio and what requires Pro?</h3>
+      <p>Free includes 3 themes, a single-character seal and the Reading gallery, plus <strong>saving your first Pro full-size print for free without subscribing</strong>. InkReads Pro unlocks all 15 themes, 5 canvases, custom photos and fonts, handwritten signatures, the personal seal box, reusable styles, and gallery batch restyling, full-size ZIP archives and album PDFs.</p>
+
+      <h3>Are my signature, seal and personal note shown when I share?</h3>
+      <p>Not by default. Public sharing hides handwritten signatures, personal seals and personal notes unless you turn them on individually for that share.</p>
+
+      <h3>Where do saved prints and drafts live?</h3>
+      <p>Saved full-size prints appear in your Reading gallery (accessible from Settings or Share studio), where you can organize them into series. Unfinished layouts stay in drafts so you can pick up later.</p>
+    </div>
+  </section>
+
+  <section class="wrap chapter" aria-labelledby="days">
+    <header><h2 id="days">Looking back and reminders</h2></header>
+    <div class="qa">
+      <h3>How does Days in Ink work?</h3>
+      <p>The calendar in Stats marks the days you read or took notes. The more you read and wrote that day, the darker the ink. Tap a day to see its notes and reading time. InkReads doesn’t count streaks.</p>
+
+      <h3>How is reading time measured?</h3>
+      <p>InkReads counts time while you turn pages, scroll or tap. If you stay on one page without touching it, it counts at most 5 minutes, and it pauses in the background. Recording starts with version 2.2.0. Reading time stays on this device, is not included in backups, and starts again on a new device.</p>
+
+      <h3>How do I set a reading reminder?</h3>
+      <p>Go to <span class="path">Settings → Reading → Daily reading reminder</span> and choose a time. Reminders mention your current book or a line you saved, and tapping one takes you back to reading. If you’ve already read that day, no reminder is sent. To keep details off your Lock Screen, turn off “Show titles and excerpts in reminders”.</p>
+
+      <h3>Where is the Year in Review?</h3>
+      <p>Every December and January, once you have at least one book or note, the 2026 Year in Review appears on Home and in Stats. It is made on your device, can be saved or shared as an image, and does not need Pro.</p>
     </div>
   </section>
 
@@ -99,7 +148,10 @@
     <header><h2 id="backup">Backups and new devices</h2></header>
     <div class="qa">
       <h3>How do I move my notes to a new phone?</h3>
-      <p>On the old device, go to <span class="path">Settings → Backup &amp; Restore → Export Full Backup</span>. The backup includes your books, notes, bookmarks and topic notebooks. Move the file to the new device and use Restore from Backup. Restoring replaces what is already on that device, and you can preview the backup first.</p>
+      <p>On the old device, go to <span class="path">Settings → Backup &amp; Restore → Export Full Backup</span>. The backup includes your books, notes, images, bookmarks, topic notebooks, and Reading gallery works and drafts. Move the file to the new device and use Restore from Backup. Restoring performs a <strong>non-destructive merge</strong>: existing books, notes, works, drafts and Recycle Bin on the new device are kept, duplicates are skipped, and conflicts are saved as separate copies. You can preview the merge before confirming, and InkReads creates an automatic rollback snapshot in case anything fails.</p>
+
+      <h3>Are gallery works, signatures and personal seals included in backups?</h3>
+      <p>Works, drafts, series, saved styles, favorite themes and background photos are included in full local backups and iCloud snapshots. <strong>Handwritten signatures and personal seals are excluded by default</strong> and can be toggled separately for local backup and iCloud snapshots in <span class="path">Settings → Backup &amp; Restore → Gallery and personal assets</span>. Custom imported fonts need to be reimported separately on a new device.</p>
 
       <h3>Is iCloud auto-backup the same as sync?</h3>
       <p>No. It is a Pro feature that saves a snapshot to your own iCloud Drive when your data changes and keeps the last 5, for moving devices and recovering data. If your subscription ends, you can still restore existing snapshots for free.</p>
@@ -109,9 +161,8 @@
         <li>One book: on the book's page, tap “…” → Export notes. Free.</li>
         <li>All notes: <span class="path">Settings → Excerpts &amp; Export</span>, with Pro. You get a .zip archive to unpack into Obsidian or Notion.</li>
       </ul>
-
-      <h3>Where is the Year in Review?</h3>
-      <p>Every December and January, once you have at least one book or note, the 2026 Year in Review appears on Home and in Stats. It is made on your device, can be saved or shared as an image, and does not need Pro.</p>
+      <h3>Does Erase all data remove feedback drafts too?</h3>
+      <p>Yes. This also deletes unsent feedback drafts on this device. Save anything you need first. This action cannot be undone.</p>
     </div>
   </section>
 

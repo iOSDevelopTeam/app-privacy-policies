@@ -1809,3 +1809,71 @@ canvas {
 html.still,html:has(#make:target){scroll-behavior:auto}
 
 .language-picker:lang(en) .lang { width: min(236px, calc(100vw - 80px)); white-space: nowrap; }
+
+/* 22:30 夜读：接在 #make 的深色之后，月历是应用统计页的截图。 */
+#evening {
+  background: linear-gradient(#0d2a25, #1d4338);
+  color: #fff6da;
+  padding: 90px 0 100px;
+}
+#evening .row {
+  display: grid;
+  grid-template-columns: 46% 47%;
+  gap: 7%;
+  align-items: center;
+}
+.inkPage {
+  background: #f5f4ef;
+  border-radius: 20px;
+  padding: 14px 6px 10px;
+  box-shadow: 0 26px 50px #001b1880;
+}
+.inkPage img {
+  width: 100%;
+  height: auto;
+}
+#evening .num {
+  color: #f7c994;
+}
+#evening h2 {
+  margin: 8px 0 14px;
+}
+#evening .nightNotes > p {
+  color: #d2ded1;
+}
+#evening h2:lang(zh) span {
+  display: block;
+}
+.nightNotes dl {
+  margin: 26px 0 0;
+}
+.nightNotes dl div {
+  border-top: 1px solid #ffffff2b;
+  padding: 16px 0;
+}
+.nightNotes dt {
+  font: 600 20px/1.5 var(--serif);
+}
+.nightNotes dd {
+  margin: 4px 0 0;
+  font-size: 15px;
+  color: #d2ded1;
+}
+#features .pair {
+  row-gap: 44px;
+}
+@media (max-width: 800px) {
+  #evening {
+    padding: 56px 0 64px;
+  }
+  #evening .row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+  .nightNotes {
+    order: -1;
+  }
+  #features .pair {
+    row-gap: 24px;
+  }
+}
